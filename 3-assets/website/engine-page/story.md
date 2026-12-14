@@ -223,3 +223,12 @@ Kofo: copy was not about the platform or its features ("know what AI is worth an
 - Platform purpose used: it reads how people use AI, shows whether that is changing the work that matters and moving results, and steps in where it is not (measurement-model.md).
 - Headline = what the platform does in that direction's frame; line under it = how.
 - A = jobs you get done, B = capabilities, C = who it is built for. All 12 rewritten.
+
+## Round 17 (14 Dec 2026): rebuilt on Kofo's product explanation
+
+Source: Kofo's explanation in chat plus her doc "Transformation Engine: 4-Pillar MECE Framework & Work Graph Architecture V6" (internal thinking, not copy; read in full).
+- Measurement exists so you can step in the right way. Usage telemetry shows who uses AI, not how well.
+- Measurement now has 4 features: quality of use (search engine vs handing AI whole tasks), changed work (people only / with AI's help / AI on its own, a measure of stickiness), return (cost of a workflow in people's time plus AI vs before), business outcomes (goals linked to changed work).
+- No comparison with similar-sized companies.
+- Intervention separates what Mindstone does itself (skills into AI tools) from what needs a person (coaching, Champion check-ins), then checks it worked.
+- Vision vs built: execution split, workflow cost and return, goal progress and in-tool skill delivery are from the framework doc, not confirmed as built.
