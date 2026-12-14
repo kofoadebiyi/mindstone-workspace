@@ -554,3 +554,17 @@ Kofo: QC means end to end. The Rebel logo was missing, and "How we handle your d
   - Section backgrounds now separate.
   - On phones: 44px tap targets, bigger mock text and wider slides.
 - qc-checklist.md now has an end-to-end section.
+
+## Round 39b: function QC fixes (14 Dec 2026)
+- **Forms:** they post to HubSpot (portal 146597480) once the form GUID is set. The spec is in hubspot-form.md; the connector can't create forms, so this needs doing in HubSpot. The AI-tools question is hidden until HubSpot has a property for it.
+- **Dialogs:** focus now goes back to the right button after moving from the data drawer to the form, and quickly closing and reopening no longer leaves an empty dialog.
+- **Tabs (layout 1):** visible focus rings, tab roles and states, arrow-key navigation, and auto-advance pauses on hover and focus.
+- **Contrast:** fixed inactive tab text, small grey mock text, coloured chips, the dimmed How it works screens and data link, and the FAQ topic links.
+- **Motion:** with reduced motion on, nothing waits for scroll to appear, and the floating chips stop after three loops.
+- **Phones:** the feature carousel is keyboard reachable, and the FAQ keeps "Book a walkthrough".
+- **Build:** stops on any syntax error, so a broken part can't blank the page.
+- The hero headline is announced as the page heading.
+- **Left for the production build:**
+  - Page title, meta description and share tags.
+  - Removing the test board.
+  - Real links in place of the span buttons.

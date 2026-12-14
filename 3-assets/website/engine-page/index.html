@@ -2982,6 +2982,27 @@ html.r39-lock{overflow:hidden}
 .zyf-demo{display:none!important}
 .zv-ex:empty{display:none}
 
+/* focus */
+.fmi-tabs button:focus-visible,.f7-ls button:focus-visible,.ar-tabs button:focus-visible,.ar-tl button:focus-visible,.how-rail button:focus-visible,.f7-trk:focus-visible{outline:2px solid #4F46E5;outline-offset:4px;border-radius:12px}
+.dark .how-rail button:focus-visible{outline-color:#A5B4FC}
+/* contrast: inactive tabs, small mock text, chips, labels */
+.f7-ls button:not(.on) h3,.f7-ls button:not(.on) p,.ar-tl button:not(.on),.ar-tl button:not(.on) *{color:#64748B!important}
+.fmi-k small,.fmi-hd small,.fco small,.fco span,.xw small,.mg-k small{color:#475569}
+.x-tag[style*="F59E0B"],.fmi-tag[style*="D97706"]{color:#92400E!important}
+.x-tag[style*="0EA5E9"],.fmi-tag[style*="0284C7"]{color:#0369A1!important}
+.x-tag[style*="16A34A"]{color:#166534!important}
+.fq-nav a{color:#475569}
+.zm-cap{color:#475569}
+/* How it works layout 1: inactive screens stay readable */
+.how-b .how-fw:not(.on),.how-b .how-fw:not(.on) *{opacity:1!important;filter:none!important}
+.how-b .how-fw.on .hv{box-shadow:0 0 0 2px #A5B4FC}
+.how-b .zm-pl{opacity:1!important;color:#E0E7FF!important}
+/* motion */
+@media (prefers-reduced-motion:reduce),print{.hide{opacity:1!important;transform:none!important}}
+.fmi-ch,.mg-chip,.fco-mini,.mg-cur{animation-iteration-count:3!important}
+/* FAQ: keep the walkthrough route on phones */
+@media(max-width:900px){.fq-more{display:block!important;margin-top:4px}}
+
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
 <div class="top">
@@ -4870,7 +4891,7 @@ const R39_FORM=m=>{const M=R39_MODE[m];return `<div class="r39-fh"><small>${M.k}
  <label>Work email<input name="email" type="email" autocomplete="email" required></label>
  <div class="r39-row"><label>Company<input name="company" autocomplete="organization" required></label><label>Job title<input name="title" autocomplete="organization-title" required></label></div>
  <label>Company size<select name="size" required><option value="">Select</option><option value="under-100">Under 100 people</option><option value="100-500">100 to 500</option><option value="500-1000">500 to 1,000</option><option value="1000+">More than 1,000</option></select></label>
- <fieldset><legend>AI tools you use today <span>(optional)</span></legend><div class="r39-ch">${['Claude','ChatGPT','Microsoft 365 Copilot','Rebel','None yet'].map(t=>`<label><input type="checkbox" name="tools" value="${t}"><span>${t}</span></label>`).join('')}</div></fieldset>
+ ${R39_HS.sendTools?'':'<!--'}<fieldset><legend>AI tools you use today <span>(optional)</span></legend><div class="r39-ch">${['Claude','ChatGPT','Microsoft 365 Copilot','Rebel','None yet'].map(t=>`<label><input type="checkbox" name="tools" value="${t}"><span>${t}</span></label>`).join('')}</div></fieldset>${R39_HS.sendTools?'':'-->'}
  <p class="r39-err" role="alert" hidden></p>
  <button class="btn2 r39-sub" type="submit">${M.b}</button>
  <p class="r39-fine">We use these details only to contact you about this request. See the <a href="https://transformation.mindstone.com/privacy" target="_blank" rel="noopener">privacy notice</a>.</p>
@@ -4892,7 +4913,7 @@ const R39_HS={portal:'146597480',form:'',sendTools:false,
 const R39={last:null,
  hidden(){const q=new URLSearchParams(location.search),o={te_direction:dir,te_layout:typeof pk==='function'?pk('faq'):''};
   ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k=>{if(q.get(k))o[k]=q.get(k)});return o},
- open(kind){this.last=document.activeElement;let o=document.getElementById('r39');
+ open(kind){clearTimeout(this.t);const ae=document.activeElement;if(ae&&!ae.closest('#r39'))this.last=ae;let o=document.getElementById('r39');
   if(!o){o=document.createElement('div');o.id='r39';document.body.appendChild(o)}
   const drawer=kind==='data';
   o.className='r39 '+(drawer?'r39-drawer':'r39-modal');
@@ -4901,7 +4922,7 @@ const R39={last:null,
   requestAnimationFrame(()=>{o.classList.add('on');(o.querySelector('input,select')||o.querySelector('.r39-x')).focus()});
   const f=o.querySelector('form');if(f)f.addEventListener('submit',e=>{e.preventDefault();this.submit(f)})},
  close(){const o=document.getElementById('r39');if(!o)return;o.classList.remove('on');document.documentElement.classList.remove('r39-lock');
-  setTimeout(()=>{o.innerHTML='';o.className='r39'},200);if(this.last&&this.last.focus)this.last.focus()},
+  this.t=setTimeout(()=>{o.innerHTML='';o.className='r39'},200);if(this.last&&this.last.focus)this.last.focus()},
  submit(f){const E=f.querySelector('.r39-err'),bad=[];
   f.querySelectorAll('[required]').forEach(i=>{const ok=i.value.trim()!==''&&(i.type!=='email'||/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(i.value.trim()));i.setAttribute('aria-invalid',!ok);if(!ok)bad.push(i)});
   const em=f.email.value.trim().toLowerCase(),free=/@(gmail|googlemail|yahoo|hotmail|outlook|live|icloud|aol|proton|protonmail)\./.test(em);
@@ -4946,6 +4967,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('.fq-it button');
   if(g){g.scrollIntoView({behavior:'smooth',block:'start'});const f=g.querySelector('.fq-it:not(.on) button');if(f&&!g.querySelector('.fq-it.on'))f.click()}}});
 const R39_TIDY=()=>{document.querySelectorAll('.k').forEach(k=>{if(!k.textContent.trim())k.remove()});
  document.querySelectorAll('span.btn,span.btn2,span.nb').forEach(s=>{if(!s.hasAttribute('role')&&R39_KIND(s)){s.setAttribute('role','button');s.tabIndex=0;s.setAttribute('data-r39-btn','')}});
+ const hh=document.querySelector('.page .hero h2, .page section h2');if(hh&&!hh.hasAttribute('aria-level')){hh.setAttribute('role','heading');hh.setAttribute('aria-level','1')}
  if(document.querySelector('.fq'))R39_LD()};
 new MutationObserver(()=>{clearTimeout(R39_TIDY.t);R39_TIDY.t=setTimeout(R39_TIDY,30)}).observe(document.body,{childList:true,subtree:true});
 setTimeout(R39_TIDY,0);
@@ -4954,6 +4976,28 @@ PROOF_COPY.caseLabel='Epignosis, with a Mindstone AI Champion program';
 
 /* part: zz_trim.js */
 HOW_COPY.ui.example='';
+
+/* part: zzz_a11y.js */
+/* ===== zzz_a11y (round 39, function QC): tabs pause on hover/focus and carry ARIA; carousel reachable by keyboard. Loads last. ===== */
+const A11Y_TABS=(r,bSel,pSel,ms,onSet,extra)=>{const B=[...r.querySelectorAll(bSel)],P=[...r.querySelectorAll(pSel)];if(!B.length)return;
+ let k=0,auto=!RM;const sec=r.closest('section')||r,id='t'+Math.random().toString(36).slice(2,7);
+ const list=B[0].parentElement;list.setAttribute('role','tablist');
+ B.forEach((b,j)=>{b.setAttribute('role','tab');b.id=`${id}-b${j}`;if(P[j]){P[j].id=`${id}-p${j}`;b.setAttribute('aria-controls',P[j].id);P[j].setAttribute('role','tabpanel');P[j].setAttribute('aria-labelledby',b.id)}});
+ const tick=n=>{if(!auto||k!==n)return;if(sec.matches(':hover,:focus-within'))return TO(()=>tick(n),1200);set((n+1)%B.length)};
+ const set=n=>{k=n;B.forEach((b,j)=>{const on=j===n;b.classList.toggle('on',on);b.classList.toggle('hold',!auto);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+  P.forEach((p,j)=>{p.classList.toggle('on',j===n);p.toggleAttribute('inert',j!==n)});if(onSet)onSet(n,B,P);if(auto)TO(()=>tick(n),ms)};
+ B.forEach((b,j)=>{b.onclick=()=>{auto=false;set(j)};
+  b.onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();const n=(j+d+B.length)%B.length;auto=false;set(n);B[n].focus()}});
+ sec.addEventListener('focusin',e=>{if(B.includes(e.target))auto=false},{once:false});
+ if(extra)extra(B,P);set(0)};
+RUN.f7a=r=>A11Y_TABS(r,'.f7-ls button','.f7-sv',7000,(n,B,P)=>{P.forEach((p,j)=>{if(j!==n)p.classList.remove('go')});f7play(P[n])});
+RUN.arTab=r=>A11Y_TABS(r,'.ar-tl button','.ar-pane',5200);
+RUN.howB=r=>A11Y_TABS(r,'.how-rail button','.how-fw',5000,(n,B)=>B.forEach((b,j)=>b.classList.toggle('done',j<n)),
+ (B,P)=>{P.forEach(p=>p.removeAttribute('inert'));r.querySelectorAll('.how-fw').forEach((f,j)=>f.addEventListener('click',()=>B[j]&&B[j].click()))});
+/* How it works layout 1 shows all four screens at once, so none is inert */
+{const _s=RUN.howB;RUN.howB=r=>{_s(r);const fix=()=>r.querySelectorAll('.how-fw[inert]').forEach(p=>p.removeAttribute('inert'));fix();new MutationObserver(fix).observe(r,{subtree:true,attributes:true,attributeFilter:['inert']})}}
+/* mobile feature carousel: keyboard reachable */
+new MutationObserver(()=>document.querySelectorAll('.f7-trk:not([tabindex])').forEach(t=>{t.tabIndex=0;t.setAttribute('role','region');t.setAttribute('aria-label','Features')})).observe(document.body,{childList:true,subtree:true});
 
 /* ---------- render ---------- */
 const dirsEl=document.getElementById('dirs'),desEl=document.getElementById('des'),board=document.getElementById('board');
