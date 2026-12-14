@@ -602,6 +602,7 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .vws{min-height:540px}
 @media(max-width:900px){.mr5{grid-template-columns:90px minmax(0,1fr) 40px}.ocs{grid-template-columns:1fr 1fr}.vws{min-height:900px}}
 .vws{min-height:570px}@media(max-width:900px){.vws{min-height:900px}}
+.tab2 span:empty{display:none}.tab2 b{font-size:15px}
 
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
@@ -1058,7 +1059,7 @@ const VIEWS=[
  <div class="bub"><span class="ya">Worked</span><span class="xa">How often sent →</span>${[50,75,100].map(v=>`<span class="yg" style="bottom:${(v-50)*2}%">${v}%</span>`).join('')}
   ${[['Guidance',84,210,46,'#A5B4FC','#6366F1'],['Guardrails',76,140,36,'#93C5FD','#3B82F6'],['Enablement',70,64,24,'#7DD3FC','#0284C7'],['Cross-pollination',57,37,18,'#FDBA74','#EA580C']].map(([n,y,x,r,f,s],i)=>`<span class="bb" style="left:${x/250*100}%;bottom:${(y-50)*2}%;--r:${r}px;--f:${f};--s:${s};--d:${i*.15}s"><i></i>${n}</span>`).join('')}</div>
  <div class="hum"><small>Where your people are needed</small><div>${[['Workflow barriers','w','Finance','Fix the close checklist with a coach'],['Culture & trust','','Sales','A Champion to show call prep'],['Governance','g','People','Agree what data AI may use']].map(([a,k,t,n])=>`<div><span class="zpl ${k}">${a}</span><b>${t}</b><p>${n}</p></div>`).join('')}</div></div>`}];
-const TABS=[['Who’s stuck, who’s flying','How deep AI goes in each team, and how much of it lands on the work that matters.'],['What’s changing, what’s stuck','Every workflow mapped, and where the move to AI has stalled.'],['What’s paying back','Each goal against its target. Busy work that doesn’t move the number gets flagged.'],['Where your people go next','What the platform handles on its own, and where people need to step in.']];
+const TABS=[['Who’s ahead, who’s stuck',''],['Which work has changed',''],['What’s paying back',''],['Where to step in','']];
 const app=()=>`<div class="app"><aside class="sb"><div class="zws"><b>T</b>Tarrowline<em>⌄</em></div>
  <div class="nv">${ICON.home}Overview</div>${VIEWS.map((v,i)=>`<div class="nv" data-n="${i}">${ICON[v.ic]}${v.nav}</div>`).join('')}<div class="nv">${ICON.ch}Champions</div>
  <div class="sbh">Connected</div>${['Claude','ChatGPT','Copilot'].map(s=>`<div class="src"><i></i>${s}<em>Live</em></div>`).join('')}</aside>
@@ -1066,26 +1067,26 @@ const app=()=>`<div class="app"><aside class="sb"><div class="zws"><b>T</b>Tarro
  <div class="vws">${VIEWS.map((v,i)=>`<div class="vw" data-i="${i}">${v.html()}</div>`).join('')}</div></div></div>`;
 
 /* ---------- sections ---------- */
-const S1=()=>`<section class="zs"><div class="in prob"><div><h2>Usage is up. The bill is up. <span class="mu">What changed is anyone’s guess.</span></h2>
- <p class="lds">Seat counts prove people use AI. They don’t prove it changed anything.</p></div>
+const S1=()=>`<section class="zs"><div class="in prob"><div><h2>AI adoption is up. <span class="mu">Is the business better for it?</span></h2>
+ <p class="lds">Most companies can count seats and prompts. Few can show what changed: work done faster, costs down, goals hit.</p></div>
  <div class="zstage" data-run="usage"><div class="usage">
   <div class="uh"><b>AI usage</b><span>Last 12 weeks · demo</span></div>
   <div class="uk"><div><span>Seats</span><b>1,500</b></div><div><span>Weekly active</span><b class="ct" data-v="1204">1,204</b><em>▲ 8%</em></div><div><span>Prompts this week</span><b class="ct" data-v="48310">48,310</b><em>▲ 12%</em></div></div>
   <div class="uchart"><svg viewBox="0 0 400 110" preserveAspectRatio="none"><path d="${smooth([[0,95],[40,90],[80,86],[120,80],[160,74],[200,70],[240,60],[280,52],[320,46],[360,34],[400,24]])}"/></svg></div>
   <div class="uq"><div>Which teams is it changing?<em>No data</em></div><div>Is the spend paying back?<em>No data</em></div><div>Where should we step in?<em>No data</em></div></div></div></div></div></section>`;
-const BAND=()=>`<section class="zband"><div class="in"><span>Companies already working with Mindstone</span><div class="zlogos">${['qima','devolutions','epignosis','memrise','risk-ledger'].map(f=>`<img class="lg-${f}" src="img/${f}.svg" alt="${f}">`).join('')}</div></div></section>`;
+const BAND=()=>`<section class="zband"><div class="in"><span>Trusted by teams at</span><div class="zlogos">${['qima','devolutions','epignosis','memrise','risk-ledger'].map(f=>`<img class="lg-${f}" src="img/${f}.svg" alt="${f}">`).join('')}</div></div></section>`;
 const QUOTE=()=>`<section class="zs zq"><div class="in"><blockquote>“We are spending a lot of money on this. <span>What does it mean?</span>”</blockquote><cite>A leader we interviewed about their AI program</cite></div></section>`;
-const S2=()=>`<section class="zs"><div class="in"><div class="ctr"><div class="k"><i></i>The Transformation Engine</div><h2>${H.prod[dir]}</h2>
- <p class="lds">See where AI is accelerating and where it has stalled, which investments pay back, and where your people are needed most. Team by team, in one place.</p></div>
+const S2=()=>`<section class="zs"><div class="in"><div class="ctr"><div class="k"><i></i>The Transformation Engine</div><h2>Know where AI is working. <span class="mu">And where it isn’t.</span></h2>
+ <p class="lds">Every team in one view, tied to the goals that matter this quarter.</p></div>
  <div class="tour" data-run="tour"><div class="tabs2">${TABS.map(([a,b],i)=>`<button class="tab2" data-i="${i}"><span class="pg"></span><b>${a}</b><span>${b}</span></button>`).join('')}</div>
  <div class="zstage">${app()}</div>
  <div class="cur"><svg viewBox="0 0 22 22" width="22" height="22"><path d="M3 2l15 8-6.5 1.5L8.5 18z" fill="#111827" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><span class="tag3">You</span></div></div></div></section>`;
 const WK=[7.2,7.0,7.1,7.0,6.9,6.8,5.8,5.0,4.4,3.9,3.4,3.1];
 const px=(w,v)=>[(w-1)/11*1100,(8-v)/6*300];
-const STEPS=[['Measure','Reads the work, not just the logins.','How deep AI goes and where it lands, from the tools you already pay for. People, assistants and agents in one view.'],
- ['Diagnose','Finds the one step holding the number back.','Finance used AI every day, yet month-end close sat at seven days. The cause: reconciliations, a routine step, still done by hand.'],
- ['Intervene','Sends help to that step. Not a memo to everyone.','A prompt in the work for the nine people who reconcile. A coaching session to fix the checklist. A Champion on call.'],
- ['Result','Then holds itself to the number.','Twelve weeks on, close takes 3.1 days. Had it not moved, the Engine would have said so and gone after the next cause.']];
+const STEPS=[['','Connect the AI you already use.','Claude, ChatGPT, Copilot and your agents. Nothing new for your people to learn.'],
+ ['','See what’s holding a team back.','Finance used AI every day, but month-end close didn’t budge. The Engine found why: reconciliations still done by hand.'],
+ ['','Get help where the work happens.','A prompt for the people who reconcile. A coach to fix the checklist. A Champion on call.'],
+ ['','Watch the number move.','Close went from 7 days to 3.1. If it hadn’t moved, you’d know, and the Engine would go after the next cause.']];
 const FLOW=[['Collect statements','Changed','g'],['Bank reconciliations','By hand','r'],['Intercompany matching','In pilot','w'],['Variance commentary','Changed','g'],['Board pack','Changed','g']];
 const canvas=()=>{const P=WK.map((v,i)=>[i/11*520+20,(8-v)/6*190+10]);const d=smooth(P);
  return `<div class="zm-cv">
@@ -1106,12 +1107,12 @@ const canvas=()=>{const P=WK.map((v,i)=>[i/11*520+20,(8-v)/6*190+10]);const d=sm
    <line class="zm-mk" x1="${P[6][0]}" x2="${P[6][0]}" y1="10" y2="200"/><text class="zm-mt" x="${P[6][0]+6}" y="22">Help lands · week 7</text><circle class="zm-dot" cx="${P[11][0]}" cy="${P[11][1]}" r="5"/></svg>
   <div class="zm-big"><b>3.1 days</b><span>from 7.0 · same team, same tools</span></div></div>
  </div>`};
-const S3=()=>`<section class="zs dark"><div class="in"><div class="k"><i></i>How it works</div><h2>${H.steer[dir]}</h2>
- <div class="zm" data-run="steer"><div class="zm-list">${STEPS.map(([l,t,p],i)=>`<button class="zm-it" data-i="${i}"><span class="zm-bar"><i></i></span><small>${String(i+1).padStart(2,'0')} · ${l}</small><b>${t}</b><p>${p}</p></button>`).join('')}
-  <div class="ns"><svg viewBox="0 0 20 20"><path d="M10 2l6 2.5v5c0 4-2.7 6.7-6 8.5-3.3-1.8-6-4.5-6-8.5v-5z"/><path d="M7 10l2 2 4-4"/></svg><span><b>Steering, not surveillance.</b> Leaders see team totals and trends. Never a named person’s prompts.</span></div></div>
+const S3=()=>`<section class="zs dark"><div class="in"><div class="k"><i></i>How it works</div><h2>Don’t just report the problem. <span class="mu">Fix it.</span></h2>
+ <div class="zm" data-run="steer"><div class="zm-list">${STEPS.map(([l,t,p],i)=>`<button class="zm-it" data-i="${i}"><span class="zm-bar"><i></i></span><small>${String(i+1).padStart(2,'0')}</small><b>${t}</b><p>${p}</p></button>`).join('')}
+  </div>
   <div class="zm-stage">${canvas()}<div class="demo">Demo: Tarrowline Finance</div></div></div></div></section>`;
-const FIELD=()=>`<section class="zs zfield"><div class="in zf"><div><div class="k"><i></i>Where it comes from</div><h2>Learned in real programs. <span class="mu">Not in a lab.</span></h2>
- <p class="lds">The Engine grew out of Mindstone’s own transformation work. It knows which nudges people act on, where teams tend to stall and what a good Champion does next, because we’ve seen it happen in the programs we run. Every new program sharpens it.</p></div>
+const FIELD=()=>`<section class="zs zfield"><div class="in zf"><div><div class="k"><i></i>Why it works</div><h2>Built on real AI transformations.</h2>
+ <p class="lds">The Engine learns from the coaching programs, AI Champion networks and PACE sessions Mindstone runs with companies like yours. Every program makes it sharper.</p></div>
  <div class="zf-viz" data-run="field"><div class="zf-src">${[['Coaching programs','Cohorts of people learning to work with AI'],['AI Champion networks','Department leads driving adoption'],['PACE sessions','Facilitated sessions that build capability']].map(([t,p],i)=>`<div class="R hide" style="transition-delay:${i*.18}s"><b>${t}</b><span>${p}</span></div>`).join('')}</div>
   <svg class="zf-lines" viewBox="0 0 80 300" preserveAspectRatio="none">${[50,150,250].map(y=>`<path pathLength="1" d="M0 ${y} C40 ${y} 40 150 80 150"/>`).join('')}</svg>
   <div class="zf-pb R hide" style="transition-delay:.7s"><small>The Engine’s playbook</small>${['Which nudges people act on','Where teams stall, and why','What a Champion should do next','When to bring in a coach'].map((t,i)=>`<div class="R hide" style="transition-delay:${1+i*.25}s">${CK}${t}</div>`).join('')}<em><i></i>Sharpened by every program</em></div></div></div></section>`;
@@ -1122,19 +1123,19 @@ const S4=()=>`<section class="zs"><div class="in fu"><div><div class="k"><i></i>
  <div class="jobs" data-run="jobs"><div class="zjl">Runs every week</div>${JOBS.map(([t,s,h])=>`<div class="zjob"><span class="ck">${CK}</span><div><b>${t}</b><span>${s}</span></div></div>`).join('')}
  <div class="zjl">Yours</div><div class="zjob you"><span class="ck">→</span><div><b>Decide where to invest next</b><span>With the evidence in front of you</span></div></div></div></div>
  <div class="zstage feed" data-run="feed">${TOASTS.map(([k,a,t,m,p,b])=>`<div class="toast"><span class="ic ic-${k}">${a}</span><div><div class="hd"><b>${t}</b>· ${m}</div><p>${p}</p><div class="bt">${b.map(x=>`<span>${x}</span>`).join('')}</div></div></div>`).join('')}<div class="demo">Demo: Tarrowline. Where nudges appear (in-product, Slack or Teams) to confirm with product.</div></div></div></section>`;
-const S5=()=>`<section class="zs stone" style="background:#F7F7FA"><div class="in"><div class="ctr"><h2>Built to hold up <span class="mu">in the boardroom.</span></h2></div>
+const S5=()=>`<section class="zs stone" style="background:#F7F7FA"><div class="in"><div class="ctr"><h2>Ready for the boardroom.</h2></div>
  <div class="bento" data-run="bento">
- <div class="bx w4 zval"><small>Proof</small><h3>Every number shows its working.</h3><p>Hours saved times your own rate, against a baseline you set. When activity rises and the goal doesn’t move, it says so.</p>
+ <div class="bx w4 zval"><small>Proof</small><h3>ROI your CFO can check.</h3><p>Hours saved times your own rate, against baselines you set. Every number shows its working.</p>
   <div class="zeq R hide"><div><span>Hours saved</span><b>420 h</b></div><i>×</i><div><span>Your rate</span><b>$85/h</b></div><i>=</i><div class="tot"><span>Finance, this quarter</span><b class="cnt" data-to="35700">$35,700</b></div></div>
   <div class="zbase R hide"><span>Baseline you set <b>7 days</b></span><span>Now <b>3.1 days</b></span><span class="zpl g">Real change</span></div></div>
- <div class="bx w2 priv"><small>Privacy</small><h3>Totals leave. Names don’t.</h3><p>Only team totals leave your network. No leader sees a named person’s activity.</p>
+ <div class="bx w2 priv"><small>Privacy</small><h3>Private by design.</h3><p>Leaders see team totals. Never a named person’s prompts.</p>
   <div><div class="r"><span>Finance · 9 of 11 weekly</span><span class="zpl">Shown</span></div><div class="r"><span class="blur">Priya: reconciliation prompt, 09:42</span><span class="lock">Never shown</span></div><div class="r"><span class="blur">Tom: Copilot on forecast, 14:10</span><span class="lock">Never shown</span></div></div><span class="gap2">Gap: certifications, data residency, DPA</span></div>
- <div class="bx w3"><small>Build or buy</small><h3>You could build the chart. The work is everything after it.</h3>
+ <div class="bx w3"><small>Build or buy</small><h3>More than a dashboard.</h3>
   <div class="ih"><div class="h"></div><div class="h">In-house</div><div class="h">Engine</div>${[['Usage across tools','y','y'],['Tied to your goals','n','y'],['Finds where work is stuck','n','y'],['Help in the flow of work','n','y'],['Champions and coaching','n','y']].map(([a,b,c],i)=>`<div class="R hide" style="transition-delay:${i*.2}s">${a}</div><div class="${b} R hide" style="transition-delay:${i*.2}s">${b==='y'?'✓':'—'}</div><div class="${c} R hide" style="transition-delay:${i*.2+.1}s">✓</div>`).join('')}</div></div>
- <div class="bx w3 zsetup"><small>Setup</small><h3>It runs on the AI you already pay for.</h3><p>No new tool for your people. They keep working where they work.</p>
+ <div class="bx w3 zsetup"><small>Setup</small><h3>Works with the AI you already pay for.</h3><p>No new tool for your people to learn.</p>
   <div class="zorb R hide"><div class="hub">Engine</div>${[['Claude','People'],['ChatGPT','People'],['Copilot','Assistants'],['Agents','Agents']].map(([t,k],i)=>`<span class="sat zs${i}"><i></i>${t}</span>`).join('')}<svg viewBox="0 0 400 200" preserveAspectRatio="none">${[[70,40],[330,40],[70,160],[330,160]].map(([x,y])=>`<path pathLength="1" d="M200 100 L${x} ${y}"/>`).join('')}</svg></div></div>
  </div></div></section>`;
-const CLOSE=()=>`<section class="zs closer2"><div class="in"><h2>Find out what AI is <span class="mu" style="color:#C4B5FD">really</span> doing for you.</h2><p class="lds" style="margin-left:auto;margin-right:auto">Start a free trial. We set it up with you.</p><div style="margin-top:30px"><span class="btn2">Register for a free trial</span></div></div></section>`;
+const CLOSE=()=>`<section class="zs closer2"><div class="in"><h2>See what AI is <span class="mu" style="color:#C4B5FD">really</span> doing for your business.</h2><p class="lds" style="margin-left:auto;margin-right:auto">Start a free trial. We’ll set it up with you.</p><div style="margin-top:30px"><span class="btn2">Register for a free trial</span></div></div></section>`;
 
 /* ---------- motion ---------- */
 let TIM=[],OBS=[],GEN=0;const TO=(f,ms)=>TIM.push(setTimeout(f,ms));
@@ -1168,7 +1169,7 @@ const show=()=>{const d=HB.D.find(x=>x.id===MAP[dir]),hi=Math.min(HEROPICK[dir],
  document.body.classList.toggle('dc',des==='c');document.body.classList.toggle('notes',NOTES);
  board.innerHTML=`<div class="why2"><span class="nt"><b>One page, one story.</b> The problem leaders feel. The product, answering three questions in order: how deep AI goes, what work changed, whether the business moved. How it works, told through one stalled goal: what the Engine reads, the step it finds, the help it sends, the result. The follow-up the Engine does for you. Then the three objections. All product views are one fictional demo company (Tarrowline), so the story carries from section to section.</span>
  <div class="dirs" style="margin-top:10px"><span style="color:#64748B">Hero</span><span class="hsel">${d.opts.map((o,i)=>`<button data-h="${i}" class="${i===hi?'on':''}">${'ABC'[i]}</button>`).join('')}</span><span class="demo">Locked hero options for this direction.</span></div></div>
- <div class="page">${HB.frame(d,d.opts[hi])}${BAND()}${S1()}${QUOTE()}${S2()}${S3()}${FIELD()}${S4()}${S5()}${CLOSE()}</div>`;
+ <div class="page">${HB.frame(d,d.opts[hi])}${BAND()}${S1()}${S2()}${S3()}${FIELD()}${S5()}${CLOSE()}</div>`;
  HB.run();arm();try{history.replaceState(null,'','#'+dir+'-'+des)}catch(e){}};
 board.addEventListener('click',e=>{const b=e.target.closest('.hsel button');if(b){HEROPICK[dir]=+b.dataset.h;const y=scrollY;show();scrollTo(0,y)}});
 dirsEl.onclick=e=>{const b=e.target.closest('button');if(b){dir=b.dataset.d;show()}};

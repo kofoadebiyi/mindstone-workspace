@@ -15,21 +15,20 @@ Draft, 14 Dec 2026 (round 4). Rendered on `index.html`. Switches: Direction (hea
 - Round 4: plain question-style tab names ("Who's stuck, who's flying") beat category labels.
 - Round 4: the page read like an internal note answering a brief. It must feel like a website: credibility strip, proof, rhythm, no visible annotations.
 - Round 4: add credibility, and a sense the Engine was built from real transformation work.
+- Round 5: copy still wasn't website copy ("You can see who uses AI. Not what it changed" didn't make sense). Write like a strong SaaS site: short, benefit-first, plain. Drop the plugin process where it gets in the way.
 
 ## The story
-One page, one demo company (Tarrowline). Finance's stalled goal shows up in the tour, gets traced and fixed in "How it works", so the sections read as one story.
+Six sections under the locked hero. One idea, one line and one visual each. Section copy is the same in every direction; only the hero changes.
 
-| # | Section | Headline (Measurement direction) | What moves |
-|---|---|---|---|
-| — | Credibility strip | Companies already working with Mindstone | Logos from the hero set |
-| 1 | Problem | Usage is up. The bill is up. What changed is anyone's guess. | Usage numbers tick up; three "No data" rows |
-| 2 | Buyer quote | "We are spending a lot of money on this. What does it mean?" | — |
-| 3 | Product tour | Measure what AI changes. Not just who logs in. | Four tabs: journey by team (five stages + share on priority work), workflow upgrades (flow chart + delivery status), outcome targets (value, targets, "Activity, no lift"), interventions (platform bubble chart + human actions) |
-| 4 | How it works | From a stalled number to the step behind it. | One canvas, four states: what it reads, the step holding close back, help sent to that step, the result (7 → 3.1 days) |
-| 5 | Where it comes from | Learned in real programs. Not in a lab. | Coaching, Champion networks and PACE feed the Engine's playbook |
-| 6 | Follow-up | When a number stalls, help goes out. | Weekly jobs tick; "Yours" row; nudge, Champion, coaching and win cards |
-| 7 | Objections | Built to hold up in the boardroom. | Proof (420 h × $85 = $35,700), privacy (names blurred), build or buy, setup (Engine connected to Claude, ChatGPT, Copilot, agents) |
-| 8 | Close | Find out what AI is really doing for you. | |
+| # | Section | Headline | Line | Visual |
+|---|---|---|---|---|
+| — | Credibility strip | Trusted by teams at | | Five logos from the hero set |
+| 1 | Problem | AI adoption is up. Is the business better for it? | Most companies can count seats and prompts. Few can show what changed. | Usage climbing; three "No data" questions |
+| 2 | Product | Know where AI is working. And where it isn't. | Every team in one view, tied to the goals that matter this quarter. | Tour: Who's ahead, who's stuck · Which work has changed · What's paying back · Where to step in |
+| 3 | How it works | Don't just report the problem. Fix it. | Connect the AI you already use · See what's holding a team back · Get help where the work happens · Watch the number move | One Finance canvas that changes per step |
+| 4 | Why it works | Built on real AI transformations. | Learns from Mindstone's coaching programs, Champion networks and PACE sessions. | Programs feeding the Engine's playbook |
+| 5 | Boardroom | Ready for the boardroom. | ROI your CFO can check · Private by design · More than a dashboard · Works with the AI you already pay for | Bento |
+| 6 | Close | See what AI is really doing for your business. | Start a free trial. We'll set it up with you. | |
 
 **Kofo's five outcomes, where each lands.**
 1. Stalled vs accelerating: tour tabs 1–3 ("Racing ahead", "Real change", "Stuck", stalled upgrades) and How it works.
