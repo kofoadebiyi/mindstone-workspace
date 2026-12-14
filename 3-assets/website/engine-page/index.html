@@ -1384,6 +1384,104 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .st3 .f9-fr>.f9-as .f9-win2>.f9-bar{display:none}
 .st2 .f9-fl-c{bottom:auto;top:10%;left:auto;right:4%}
 .st3 .f9-cv>.f9-fr{width:126%!important}
+/* ===== round 27 grids ===== */
+.mg{display:grid;gap:20px;margin-top:56px}
+.mg-c{position:relative;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:#F4F7FB;border:1px solid #E8EDF5}
+.mg-v{position:relative;flex:1;min-height:320px}
+.mg .f7-cv.f9-cv{position:absolute;inset:0;height:auto!important;aspect-ratio:auto!important;background:transparent!important;box-shadow:none!important;border-radius:0;display:flex;align-items:center;justify-content:center;padding:28px}
+.mg .f9-fr{height:100%}
+.mg-t{padding:4px 30px 28px}.mg-t h3{margin:0 0 6px;font-size:20px;letter-spacing:-.01em}.mg-t p{margin:0;color:#64748B;font-size:15.5px;line-height:1.5;max-width:520px}
+/* A: clean cards, uneven widths */
+.mgg-a{grid-template-columns:repeat(5,1fr)}
+.mgg-a .c1{grid-column:span 3}.mgg-a .c2{grid-column:span 2}.mgg-a .c3{grid-column:span 2}.mgg-a .c4{grid-column:span 3}
+.mgg-a .mg-v{min-height:360px}
+/* B: collage, tall + stacked + full-width */
+.mgg-b{grid-template-columns:1fr 1fr;grid-template-areas:"n u" "n f" "i i"}
+.mgg-b .c1{grid-area:n}.mgg-b .c2{grid-area:u}.mgg-b .c3{grid-area:f}.mgg-b .c4{grid-area:i;flex-direction:row-reverse;align-items:stretch}
+.mgg-b .mg-c{background:#fff;flex-direction:column-reverse}
+.mgg-b .c4{flex-direction:row}.mgg-b .c4 .mg-t{order:-1;align-self:center;width:38%;padding:30px 0 30px 36px}.mgg-b .c4 .mg-v{min-height:300px}
+.mgg-b .mg-t{padding:28px 30px 0}
+.mgg-b .mg-v{min-height:280px}.mgg-b .c1 .mg-v{min-height:560px}
+.mgg-b .mg-c::after{content:"";position:absolute;inset:auto 0 0 0;height:60%;background:radial-gradient(60% 80% at 50% 100%,#EEF0FF,transparent);pointer-events:none;z-index:0}
+.mgg-b .mg-v{z-index:1}
+.mg-col{position:relative;width:100%;height:100%}
+.mg-chip{position:absolute;display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #E8EDF5;border-radius:999px;padding:8px 14px;font:600 13px Figtree,sans-serif;color:#0F172A;box-shadow:0 16px 32px -16px rgba(15,23,42,.3);white-space:nowrap;animation:f9fl 6s ease-in-out infinite}
+.mg-chip i{width:9px;height:9px;border-radius:50%}.mg-chip b{color:#64748B;font-weight:600}
+.mg-chip.g{background:#ECFDF5;border-color:#A7F3D0;color:#065F46}
+.mg-cu .p0{left:6%;top:10%}.mg-cu .p1{right:6%;top:6%;animation-delay:-1s}.mg-cu .p2{left:4%;bottom:14%;animation-delay:-2s}.mg-cu .p3{right:8%;bottom:22%;animation-delay:-3s}.mg-cu .p4{right:18%;bottom:2%;animation-delay:-4s}
+.mg-stat{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;border:1px solid #E8EDF5;border-radius:18px;padding:18px 22px;text-align:center;box-shadow:0 24px 48px -24px rgba(15,23,42,.35);min-width:220px}
+.mg-stat b{display:block;font-size:40px;letter-spacing:-.03em;line-height:1.1;margin-top:10px}.mg-stat span{font-size:12.5px;color:#64748B}
+.mg-stat .xstk{display:flex;justify-content:center}.mg-stat .xstk .xav{width:30px;height:30px;font-size:10px;margin-left:-8px;border:2px solid #fff}
+.mg-cf{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:0 8%}
+.mg-lv{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #E8EDF5;border-radius:16px;padding:12px 16px;width:78%;box-shadow:0 14px 30px -18px rgba(15,23,42,.3)}
+.mg-lv .xav{width:34px;height:34px;font-size:11px;flex:none}.mg-lv b{display:block;font-size:13.5px}.mg-lv span{font-size:12.5px;color:#64748B}
+.mg-lv.l0{margin-left:0;opacity:.75}.mg-lv.l1{margin-left:11%}.mg-lv.l2{margin-left:22%;border-color:#C7D2FE;box-shadow:0 18px 36px -16px rgba(99,102,241,.45)}.mg-lv.l2 span{color:#4338CA;font-weight:600}
+.mg-ci{display:flex;align-items:center;justify-content:center}
+.mg-big{background:#fff;border:1px solid #E8EDF5;border-radius:18px;padding:22px 24px 10px;width:min(420px,80%);box-shadow:0 24px 48px -24px rgba(15,23,42,.35)}
+.mg-big small{font-size:12.5px;color:#64748B}.mg-big b{display:block;font-size:48px;letter-spacing:-.03em;color:#065F46;margin:4px 0}.mg-big svg{width:100%;height:60px}
+.mg-ci .p5{left:4%;top:16%}.mg-ci .p5 .dn{color:#16A34A;font-size:10px}.mg-ci .p6{right:3%;bottom:12%;animation-delay:-2s}
+.mg-cn{display:flex;align-items:center;justify-content:center}
+.mg-chat{width:min(380px,86%);background:#fff;border:1px solid #E8EDF5;border-radius:18px;padding:18px;box-shadow:0 24px 48px -24px rgba(15,23,42,.35)}
+.mg-chat .u{margin-left:auto;width:fit-content;max-width:80%;background:#F1F5F9;border-radius:14px 14px 4px 14px;padding:10px 13px;font-size:13.5px}
+.mg-nd{margin-top:14px;border:1px solid #DDD6FE;background:linear-gradient(180deg,#F5F3FF,#fff);border-radius:14px;padding:13px}
+.mg-nd .h{display:flex;align-items:center;gap:6px;font:600 12px Figtree,sans-serif;color:#64748B}.mg-nd p{margin:8px 0 12px;font-size:13.5px}
+.mg-nd .bt{display:flex;gap:8px;justify-content:flex-end}.mg-nd .bt span{font:600 12px Figtree,sans-serif;padding:7px 12px;border-radius:9px;background:#7C3AED;color:#fff}.mg-nd .bt .g{background:#fff;color:#334155;border:1px solid #E2E8F0}
+.mg-cur{position:absolute;right:17%;top:62%;display:flex;align-items:flex-start;gap:2px;z-index:3;animation:f9fl 5s ease-in-out infinite}.mg-cur em{font:600 11px Figtree,sans-serif;font-style:normal;color:#fff;border-radius:6px;padding:2px 7px;margin-top:16px}
+.mg-cn .p7{left:8%;bottom:8%}
+/* C: cropped app windows */
+
+.mgg-c{grid-template-columns:repeat(3,1fr)}
+.mgg-c .c1{grid-column:span 3;flex-direction:row}
+.mgg-c .c1 .mg-t{order:-1;width:32%;align-self:center;padding:36px}
+.mgg-c .c1 .mg-v{min-height:420px}
+.mgg-c .mg-v{min-height:300px}
+.mgg-c .f7-cv.f9-cv{align-items:flex-start;justify-content:flex-start;padding:40px 0 0 40px}
+.mgg-c .c1 .f7-cv.f9-cv{padding:44px 0 0 0}
+.mg-win{width:130%;min-height:130%;background:#fff;border:1px solid #E2E8F0;border-radius:14px 0 0 0;box-shadow:0 30px 60px -30px rgba(15,23,42,.35);overflow:hidden;font-size:13px}
+.mg-win.wide{width:120%}
+.mg-wt{display:flex;gap:6px;padding:11px 14px;border-bottom:1px solid #EEF2F7;background:#FBFCFE}.mg-wt i{width:9px;height:9px;border-radius:50%;background:#E2E8F0}
+.mg-wb{display:flex}.mg-nav{width:150px;flex:none;border-right:1px solid #EEF2F7;padding:14px 10px;display:flex;flex-direction:column;gap:2px}
+.mg-nav span{padding:7px 10px;border-radius:8px;color:#64748B;font-weight:500}.mg-nav .on{background:#EEF2FF;color:#4338CA;font-weight:600}
+.mg-main{flex:1;padding:16px 20px}
+.mg-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}.mg-h b{font-size:15px}.mg-h span{color:#94A3B8;font-size:12px;margin-right:24%}
+.mg-tb .hd,.mg-tb .rw{display:grid;grid-template-columns:110px 150px 260px 110px;align-items:center;gap:16px;padding:10px 0;border-bottom:1px solid #F1F5F9}
+.mg-tb .hd{font-size:11.5px;color:#94A3B8;font-weight:600;padding-top:0}
+.mg-tb .ac{display:flex;align-items:center;gap:8px;color:#475569}.mg-tb .ac i{flex:1;height:7px;border-radius:9px;background:#F1F5F9;overflow:hidden}.mg-tb .ac em{display:block;height:100%;background:#22C55E;border-radius:9px}
+.mg-tb .mx{display:flex;height:10px;border-radius:9px;overflow:hidden;gap:2px}
+.m0{background:#CBD5E1}.m1{background:#A5B4FC}.m2{background:#6366F1}
+.mg-tb .rt{font-weight:600;color:#065F46}
+.mg-lg{display:flex;gap:16px;margin-top:12px;font-size:11.5px;color:#64748B}.mg-lg i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}
+.mg-pr{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #F1F5F9}.mg-pr .xav{width:28px;height:28px;font-size:10px;flex:none}.mg-pr b{font-weight:600;width:110px}
+.mg-pr .pl{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:99px;white-space:nowrap}.pl.m0{background:#F1F5F9;color:#475569}.pl.m1{background:#EEF2FF;color:#4338CA}.pl.m2{background:#6366F1;color:#fff}
+.mg-bb{display:flex;gap:28px;align-items:flex-end;height:150px;padding:0 6px}.mg-bb>div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;width:80px;gap:6px}
+.mg-bb small{font-size:11.5px;color:#94A3B8}.mg-bb i{display:block;border-radius:8px 8px 3px 3px;background:#6366F1}.mg-bb i.o{background:#CBD5E1}.mg-bb b{font-size:13px}
+.mg-ret{margin-top:14px;display:inline-block;background:#ECFDF5;color:#065F46;font-weight:700;border-radius:10px;padding:8px 12px}
+.mg-chat.sm{width:330px;box-shadow:none;border:0;padding:0}
+@media (max-width:760px){.mg{display:none}}
+.f7-mob .mg-win{width:100%;min-height:0;border-radius:14px}.f7-mob .mg-nav{display:none}.f7-mob .mg-tb .hd,.f7-mob .mg-tb .rw{grid-template-columns:70px 1fr 60px}.f7-mob .mg-tb .mx{display:none}.f7-mob .mg-tb .hd span:nth-child(3){display:none}
+.f7-mob .mg-col{min-height:300px}.f7-mob .mg-chip{font-size:11px;padding:6px 10px}
+/* r27 fixes */
+.mg-cn{flex-direction:column;gap:22px}
+.mg-row{display:flex;flex-direction:column;align-items:flex-start;gap:10px;width:min(380px,86%)}
+.mg-cn .mg-chip.p7,.mg-cn .mg-chip.p8{position:static}.mg-cn .p8{margin-left:18%}
+.mg-cur{top:44%}
+.mg-cu .p0{left:3%;top:4%}.mg-cu .p1{right:3%;top:4%}.mg-cu .p2{left:3%;bottom:6%}.mg-cu .p3{right:3%;bottom:28%}.mg-cu .p4{right:16%;bottom:4%}
+.mg-ci .p5{left:6%;top:6%}.mg-ci .p6{right:4%;bottom:8%}
+.mg-big svg path{stroke-dasharray:none!important;stroke-dashoffset:0!important}
+.mg-big svg{display:block;width:100%!important;height:60px!important;max-width:none!important}
+.mg-cn .mg-cur{right:auto;left:74%;top:53%}
+.mgg-c .c2 .mg-v,.mgg-c .c3 .mg-v,.mgg-c .c4 .mg-v{min-height:360px}
+.mgg-c .mg-t{position:relative;z-index:2;background:#F4F7FB;border-top:1px solid #E8EDF5;padding-top:22px}
+.mgg-c .c1 .mg-t{border-top:0}
+.mg-pr b{white-space:nowrap;width:auto;min-width:96px}
+.mgg-c .c3 .mg-h span{display:none}
+.mgg-c .c4 .mg-win{width:112%}
+.mg-ci .p6{right:2%;bottom:3%}
+.mgg-c .c2 .mg-v,.mgg-c .c3 .mg-v,.mgg-c .c4 .mg-v{min-height:320px}
+.mgg-c .c4 .mg-win{width:100%}.mgg-c .c2 .mg-win{width:108%}
+.mgg-c .c4 .mg-chat.sm{width:auto;margin-right:22px}
+.mgg-c .mg-pr .pl{font-size:10.5px;padding:3px 8px}
+.mgg-c .c2 .mg-t,.mgg-c .c3 .mg-t,.mgg-c .c4 .mg-t{min-height:134px;box-sizing:border-box}
 
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
@@ -1531,27 +1629,27 @@ const D=[
  {id:'measure',name:'1 · Measurement',bet:'Measure transformation progress: change that drives business outcomes. Diagnose where workflows and systems create friction. Intervene to support people in the flow of work.',fixed:'No product screen above the fold: words over the quiet motion background. Each frame shows a different background motion (A, B, C); headlines as before. The product screens move to the sections below. Nothing here counts usage, time saved or individuals: friction sits in the workflow, support lands in the work, and change is measured against the outcome. Same Tarrowline marketing objective in all three.',
   eb:'Transformation Engine by Mindstone',
   opts:[
-  {h:'Measure AI\'s impact on the business,<br>beyond usage.',s:'Take the guesswork out of AI change.<br>Deliver the outcomes that matter.',v:'amb',why:'Motion A: <b>converging lines</b>. Loose, wavy lines on the left settle and meet at one point on the right. Carries "steer the change toward an outcome". My pick.'},
-  {h:'Go beyond AI usage.<br>Measure the business impact.',s:'Take the guesswork out of AI change.<br>Deliver the outcomes that matter.',v:'amb2',pick:2,why:'Motion B: <b>calm current</b>. Even horizontal lines with a gentle wave rolling through them, like a current moving across the page. Calmest; least meaning.'},
-  {h:'Usage is where AI measurement starts.<br>Impact is where it counts.',s:'Take the guesswork out of AI change.<br>Deliver the outcomes that matter.',v:'amb3',why:'Motion C: <b>pulse through a grid</b>. A soft dot grid; a ring of light expands from the center and briefly connects the dots it passes. Suggests a signal moving through an organization.'}]},
+  {h:'Measure AI\'s impact on the business,<br>beyond usage.',s:'Take the guesswork out of AI change.',v:'amb',why:'Motion A: <b>converging lines</b>. Loose, wavy lines on the left settle and meet at one point on the right. Carries "steer the change toward an outcome". My pick.'},
+  {h:'Go beyond AI usage.<br>Measure the business impact.',s:'Take the guesswork out of AI change.',v:'amb2',pick:2,why:'Motion B: <b>calm current</b>. Even horizontal lines with a gentle wave rolling through them, like a current moving across the page. Calmest; least meaning.'},
+  {h:'Usage is where AI measurement starts.<br>Impact is where it counts.',s:'Take the guesswork out of AI change.',v:'amb3',why:'Motion C: <b>pulse through a grid</b>. A soft dot grid; a ring of light expands from the center and briefly connects the dots it passes. Suggests a signal moving through an organization.'}]},
  {id:'intervene',name:'2 · Intervention',bet:'The Engine moves the company toward its outcomes: it reads the evidence and says what to do next, tied to a goal.',fixed:'No product screen above the fold: words over background motion, each frame a different motion matched to this message. Rethought around "informed intervention connected to an outcome". The visual shows one objective with the next actions that move it. Linking actions to a specific objective is the roadmap direction, so it\'s logged as a bet.',
   eb:'Transformation Engine by Mindstone',
   opts:[
-  {h:'Agentic intelligence<br>for AI change and impact',s:'Steer AI change in the flow of work.<br>Drive the outcomes your business counts on.',v:'ambSteer',why:'Your option A.'},
-  {h:'The system for driving<br>AI change and ROI',s:'Steer AI change in the flow of work.<br>Drive the outcomes your business counts on.',v:'ambRipple',pick:2,why:'Your option B.'},
-  {h:'The intelligent way<br>to enable and deliver AI ROI',s:'Steer AI change in the flow of work.<br>Drive the outcomes your business counts on.',v:'amb',why:'Your option C.'}]},
+  {h:'Agentic intelligence<br>for AI change and impact',s:'Steer AI change in the flow of work to drive the outcomes your business counts on.',v:'ambSteer',why:'Your option A.'},
+  {h:'The system for driving<br>AI change and ROI',s:'Steer AI change in the flow of work to drive the outcomes your business counts on.',v:'ambRipple',pick:2,why:'Your option B.'},
+  {h:'The intelligent way<br>to enable and deliver AI ROI',s:'Steer AI change in the flow of work to drive the outcomes your business counts on.',v:'amb',why:'Your option C.'}]},
  {id:'caio',name:'3 · Chief AI Officer in a box',bet:'Buyers without a Chief AI Officer want the role\'s work done, not another hire to make.',fixed:'No product screen above the fold: words over background motion, each frame a different motion matched to this message. Headline A is fixed. These options differ in how the subheadline unpacks the box into the jobs a Chief AI Officer does, and the visual maps each job to the Engine.',
   eb:'Transformation Engine by Mindstone',
   opts:[
-  {h:'Your Chief AI Officer<br>in a box.',s:'Steer AI change in the flow of work.<br>Deliver the returns your business counts on.',v:'ambCube',pick:1,why:'Motion A: <b>the box</b>. A faint wireframe cube turns slowly with a smaller one inside, and points of light flow into it from all sides. Literal "in a box", kept quiet. My pick.'},
-  {h:'Your Chief AI Officer<br>in a box.',s:'Steer AI change in the flow of work.<br>Deliver the returns your business counts on.',v:'ambOrbit',why:'Motion B: <b>orchestration</b>. Three slow orbits with points moving at different speeds around a soft center: many things kept in motion by one role.'},
-  {h:'Your Chief AI Officer<br>in a box.',s:'Steer AI change in the flow of work.<br>Deliver the returns your business counts on.',v:'ambHub',why:'Motion C: <b>hub and spokes</b>. One center with lines out to many points; signals travel out and back. Coordination across the company.'}]},
+  {h:'Your Chief AI Officer<br>in a box.',s:'Steer AI change in the flow of work to deliver the returns your business counts on.',v:'ambCube',pick:1,why:'Motion A: <b>the box</b>. A faint wireframe cube turns slowly with a smaller one inside, and points of light flow into it from all sides. Literal "in a box", kept quiet. My pick.'},
+  {h:'Your Chief AI Officer<br>in a box.',s:'Steer AI change in the flow of work to deliver the returns your business counts on.',v:'ambOrbit',why:'Motion B: <b>orchestration</b>. Three slow orbits with points moving at different speeds around a soft center: many things kept in motion by one role.'},
+  {h:'Your Chief AI Officer<br>in a box.',s:'Steer AI change in the flow of work to deliver the returns your business counts on.',v:'ambHub',why:'Motion C: <b>hub and spokes</b>. One center with lines out to many points; signals travel out and back. Coordination across the company.'}]},
  {id:'owner',name:'4 · Enables the owner',bet:'The person who owns the AI goal needs to be equipped to deliver it, not replaced.',fixed:'No product screen above the fold: words over background motion, each frame a different motion matched to this message. Each option names one specific job the owner has, and the visual changes with it. The owner is accountable for making AI pay off and answering for it upward, while getting every team moving.',
   eb:'Transformation Engine by Mindstone',
   opts:[
-  {h:'Show your leadership team what AI is delivering,<br>and what comes next.',s:'Steer AI change in the flow of work.<br>Drive the outcomes your business counts on.',v:'ambWake',pick:1,why:'Motion A: <b>a team behind you</b>. One bright point moves forward; many lines gather in behind it and carry light toward it. The owner leads, the support follows. My pick.'},
-  {h:'Find out which teams need what<br>to make AI pay off.',s:'Steer AI change in the flow of work.<br>Drive the outcomes your business counts on.',v:'amb3',why:'Motion B: <b>signal through the organization</b>. A soft dot grid; a ring of light spreads from the center and briefly connects what it passes.'},
-  {h:'Run your company\'s AI program<br>on evidence, not guesswork.',s:'Steer AI change in the flow of work.<br>Drive the outcomes your business counts on.',v:'ambLift',why:'Motion C: <b>lift</b>. Lines rise from across the bottom of the page and merge into one line moving forward: many contributions becoming one result.'}]}
+  {h:'Show your leadership team what AI is delivering,<br>and what comes next.',s:'Steer AI change in the flow of work to drive the outcomes your business counts on.',v:'ambWake',pick:1,why:'Motion A: <b>a team behind you</b>. One bright point moves forward; many lines gather in behind it and carry light toward it. The owner leads, the support follows. My pick.'},
+  {h:'Find out which teams need what<br>to make AI pay off.',s:'Steer AI change in the flow of work to drive the outcomes your business counts on.',v:'amb3',why:'Motion B: <b>signal through the organization</b>. A soft dot grid; a ring of light spreads from the center and briefly connects what it passes.'},
+  {h:'Run your company\'s AI program<br>on evidence, not guesswork.',s:'Steer AI change in the flow of work to drive the outcomes your business counts on.',v:'ambLift',why:'Motion C: <b>lift</b>. Lines rise from across the bottom of the page and merge into one line moving forward: many contributions becoming one result.'}]}
 ];
 
 V.tarroww=V.tarrow.replace('data-anim="tarrow"','data-anim="tarroww"');
@@ -2259,9 +2357,34 @@ const F8={
     {h:'Built for whoever owns AI at your company.',l:'',f:[['nudge','Nudges that do the chasing for you','Every employee gets a pointer in their AI tool when there’s a better way.'],['interv','Interventions you can act on this week','Where to step in, who should run it, and why.'],['learn','Learning that happens in the work','Short lessons in the AI tool, on the task in front of them.']]}]};
 const F8CV=v=>`<div class="f7-cv f9-cv f9-v-${v}"><div class="f9-fr"><div class="f9-wb"><i></i><i></i><i></i><span>Mindstone</span></div>${V8[v]()}${FL[v]||''}</div></div>`;
 const F8M=F=>`<div class="f7-mob" data-run="f7m"><div class="f7-trk">${F.map(([v,t,p],i)=>`<div class="f7-sl" data-i="${i}">${F8CV(v)}<h3>${t}</h3><p>${p}</p></div>`).join('')}</div><div class="f7-nav"><span class="f7-ct"><b>1</b> / ${F.length}</span><span class="f7-dt">${F.map((x,i)=>`<i data-i="${i}"></i>`).join('')}</span></div></div>`;
+
+/* ===== round 27: Measurement grids, three approaches ===== */
+const TL=[['Claude',612,'#D97757'],['ChatGPT',488,'#10A37F'],['Copilot',391,'#2563EB'],['Gemini',96,'#8B5CF6']];
+const CUR=(n,c='#7C3AED')=>`<span class="mg-cur"><svg viewBox="0 0 22 22" width="20" height="20"><path d="M3 2l15 8-6.5 1.5L8.5 18z" fill="#111827" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><em style="background:${c}">${n}</em></span>`;
+/* B: collage */
+V8.cUse=()=>`<div class="mg-col mg-cu">${TL.map(([t,n,c],i)=>`<span class="mg-chip p${i}"><i style="background:${c}"></i>${t}<b>${n}</b></span>`).join('')}
+ <div class="mg-stat"><div class="xstk">${['priya','fin','mkt','rep','cs'].map(p=>av(p)).join('')}</div><b>1,104</b><span>people used AI this week</span></div><span class="mg-chip g p4">▲ 8% on last week</span></div>`;
+V8.cFlu=()=>`<div class="mg-col mg-cf">${[['fin','Asks it quick questions','l0'],['mkt','Drafts and thinks with it','l1'],['priya','Hands it whole tasks','l2']].map(([p,t,c],i)=>`<div class="mg-lv ${c}" style="--i:${i}">${av(p)}<div><b>${PE[p][0]}</b><span>${t}</span></div></div>`).join('')}</div>`;
+V8.cImp=()=>`<div class="mg-col mg-ci"><div class="mg-big"><small>Back each month · month-end close</small><b>$16,600</b><svg viewBox="0 0 200 50" preserveAspectRatio="none"><path d="M0 40 C40 38 60 36 90 28 S150 12 200 8 V50 H0Z" fill="#6366F1" fill-opacity=".08" stroke="none"/><path d="M0 40 C40 38 60 36 90 28 S150 12 200 8" fill="none" stroke="#6366F1" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg></div>
+ <span class="mg-chip p5"><span class="dn">▼</span> Cost down 40%</span><span class="mg-chip g p6">Close the books in 3 days · on track</span></div>`;
+V8.cNud=()=>`<div class="mg-col mg-cn"><div class="mg-chat"><div class="u">Match these bank lines to the ledger</div><div class="mg-nd"><div class="h">${MK9}<span>Mindstone</span></div><p>Priya built a skill that does this in one step.</p><div class="bt"><span class="g">Not now</span><span>Use skill</span></div></div></div>${CUR('Felix')}<div class="mg-row"><span class="mg-chip g p7">✓ 212 lines matched in 4 minutes</span><span class="mg-chip p8">Skill now used by 10 people</span></div></div>`;
+/* C: cropped app windows */
+const WIN=(nav,body,cls='')=>`<div class="mg-win ${cls}"><div class="mg-wt"><i></i><i></i><i></i></div><div class="mg-wb">${nav?`<div class="mg-nav">${nav.map((n,i)=>`<span class="${i===0?'on':''}">${n}</span>`).join('')}</div>`:''}<div class="mg-main">${body}</div></div></div>`;
+V8.aTeams=()=>WIN(['Overview','Teams','Workflows','Nudges','Reports'],`<div class="mg-h"><b>Teams</b><span>Last 30 days</span></div><div class="mg-tb"><div class="hd"><span>Team</span><span>Active</span><span>How they use AI</span><span>Back / month</span></div>
+ ${[['Finance',93,[30,40,30],'$16,600'],['Sales',81,[45,40,15],'$9,200'],['Marketing',72,[50,38,12],'$7,400'],['Support',64,[60,32,8],'$5,100'],['Legal',38,[80,18,2],'$900']].map(([t,a,m,r],i)=>`<div class="rw" style="--i:${i}"><b>${t}</b><span class="ac"><i><em style="width:${a}%"></em></i>${a}%</span><span class="mx">${m.map((w,j)=>`<i class="m${j}" style="width:${w}%"></i>`).join('')}</span><span class="rt">${r}</span></div>`).join('')}</div>
+ <div class="mg-lg"><span><i class="m0"></i>Quick questions</span><span><i class="m1"></i>Thinking with it</span><span><i class="m2"></i>Whole tasks</span></div>`,'wide');
+V8.aFlu=()=>WIN(null,`<div class="mg-h"><b>Finance · 14 people</b></div>${[['priya','Hands it whole tasks','m2'],['mkt','Drafts and thinks with it','m1'],['fin','Asks it quick questions','m0'],['cs','Asks it quick questions','m0']].map(([p,t,c])=>`<div class="mg-pr">${av(p)}<b>${PE[p][0]}</b><span class="pl ${c}">${t}</span></div>`).join('')}`);
+V8.aImp=()=>WIN(null,`<div class="mg-h"><b>Month-end close</b><span>Cost per month</span></div><div class="mg-bb"><div><small>Before</small><i style="height:100%" class="o"></i><b>$41,200</b></div><div><small>Now</small><i style="height:60%"></i><b>$24,600</b></div></div><div class="mg-ret">$16,600 back each month</div>`);
+V8.aNud=()=>WIN(null,`<div class="mg-h"><b>Claude</b></div><div class="mg-chat sm"><div class="u">Match these bank lines to the ledger</div><div class="mg-nd"><div class="h">${MK9}<span>Mindstone</span></div><p>Priya built a skill that does this in one step.</p><div class="bt"><span class="g">Not now</span><span>Use skill</span></div></div></div>`);
+const MG={a:[['worth','Put a dollar figure on AI','What each workflow costs now, in people’s time and AI spend, next to what it cost before.'],['usage','See where AI is taking hold','Every team and every AI tool in one view. Spot who’s active and who hasn’t started.'],['depth','Know who’s getting real value','Some people hand AI whole tasks. Others only ask it quick questions. You’ll see which is which.'],['nudge','Help people right where they work','When someone could work smarter, a nudge appears in the AI tool they already use.']],
+ b:[['cNud','Help people right where they work','When someone could work smarter, a nudge appears in the AI tool they already use.'],['cUse','See where AI is taking hold','Every team, every AI tool, every week.'],['cFlu','Know who’s getting real value','From quick questions to whole tasks handed over.'],['cImp','Put a dollar figure on AI','What changed work saves, linked to the goals you already track.']],
+ c:[['aTeams','See where AI is taking hold, and what it’s worth','Every team in one view: who’s active, how they use AI, and what it gives back each month.'],['aFlu','Know who’s getting real value','See who hands AI whole tasks and who is still at quick questions.'],['aImp','Put a dollar figure on AI','Cost before and now, for every workflow.'],['aNud','Help people where they work','A nudge in the AI tool they already use.']]};
+const MFEAT=k=>{const {h,l}=F8.m[k],L='abc'[k],F=MG[L],M=F8M(F);
+ const card=([v,t,p],i)=>`<div class="mg-c c${i+1}" data-run="f7"><div class="mg-v">${F8CV(v)}</div><div class="mg-t"><h3>${t}</h3><p>${p}</p></div></div>`;
+ return `<section class="zs f7 mgs">${SEL('feat','Features')}<div class="in"><div class="ctr"><h2>${h}</h2>${LD(l)}</div>${M}<div class="mg mgg-${L} f7-dk">${F.map(card).join('')}</div></div></section>`};
 const FEAT=()=>{const k=pk('feat'),{h,l,f:F}=F8[dir][k];const hd=`<h2>${h}</h2>${LD(l)}`,M=F8M(F);
- const fu=PICK[dir+'.fui']||0,FS=`<div class="xsel" data-s="fui"><span>Floating UI</span>${['1','2','3'].map((x,j)=>`<button data-k="${j}" class="${j===fu?'on':''}">${x}</button>`).join('')}</div>`;
- if(F8[dir][k].g)return `<section class="zs f7 f9-g4 st${fu+1}">${FS}<div class="in"><div class="ctr">${hd}</div>${M}<div class="f7-3 f7-dk f7-4">${F.map(([v,t,p])=>`<div class="f7-card" data-run="f7">${F8CV(v)}<h3>${t}</h3><p>${p}</p></div>`).join('')}</div></div></section>`;
+
+ if(dir==='m')return MFEAT(k);
  if(k===0)return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div>${M}<div class="f7-3 f7-dk${F.length===4?' f7-4':''}">${F.map(([v,t,p])=>`<div class="f7-card" data-run="f7">${F8CV(v)}<h3>${t}</h3><p>${p}</p></div>`).join('')}</div></div></section>`;
  if(k===1)return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div>${M}<div class="f7-ac f7-dk" data-run="f7a"><div class="f7-ls">${F.map(([v,t,p],i)=>`<button data-i="${i}"><h3>${t}</h3><p>${p}</p><i><b></b></i></button>`).join('')}</div>
   <div class="f7-stg">${F.map(([v],i)=>`<div class="f7-sv" data-i="${i}">${F8CV(v)}</div>`).join('')}</div></div></div></section>`;
@@ -2326,7 +2449,7 @@ dirsEl.insertAdjacentHTML('beforeend',DIRS.map(([k,n])=>`<button data-d="${k}">$
 const show=()=>{const d=HB.D.find(x=>x.id===MAP[dir]),hi=Math.min(HEROPICK[dir],d.opts.length-1);
  dirsEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.d===dir));desEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===des));
  document.body.classList.toggle('dc',des==='c');document.body.classList.toggle('notes',NOTES);
- board.innerHTML=`<div class="why2"><span class="nt"><b>Round 26.</b> Fresh pass as a website copywriter: buyer-outcome headlines, one-line subs, feature titles that state the value, bodies that say how. A: jobs, B: capabilities, C: who it’s for. Demo company: Tarrowline (fictional).</span>
+ board.innerHTML=`<div class="why2"><span class="nt"><b>Round 27.</b> Fresh pass as a website copywriter: buyer-outcome headlines, one-line subs, feature titles that state the value, bodies that say how. A: jobs, B: capabilities, C: who it’s for. Demo company: Tarrowline (fictional).</span>
  <div class="dirs" style="margin-top:10px"><span style="color:#64748B">Hero</span><span class="hsel">${d.opts.map((o,i)=>`<button data-h="${i}" class="${i===hi?'on':''}">${'ABC'[i]}</button>`).join('')}</span><span class="demo">Locked hero options for this direction.</span></div></div>
  <div class="page">${HB.frame(d,d.opts[hi])}${BAND()}${FEAT()}${S3()}${FLOWW()}${FIELD()}${S5()}${CLOSE()}</div>`;
  HB.run();arm();try{history.replaceState(null,'','#'+dir+'-'+des)}catch(e){}};

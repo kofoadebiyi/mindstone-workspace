@@ -327,3 +327,19 @@ Kofo set the headline, "The intelligent way to prove and scale AI ROI", and the 
   2. the card plus floating chips and a cursor
   3. an app window cropped off the card edge
 - Demo numbers match How it works: 612 / 488 / 391 / 96 people by tool.
+
+## Round 27: Measurement grids, one approach per hero, and one-sentence hero subtext
+
+**What Kofo asked:** each hero letter should get its own floating-UI approach. The visuals should show usage, fluency, impact and intervention without naming them. Grids should vary in size. Also, make the hero subtext one sentence so it doesn't read as two headlines.
+
+**What changed**
+- Measurement features (Kofo's headline and sub kept):
+  - **A, clean product cards:** bento grid with mixed card widths (3/2, then 2/3). It covers return per workflow, AI tools in use, how deeply each person uses AI, and a nudge inside their AI tool.
+  - **B, floating fragments:** a tall nudge card with a cursor and outcome chips, an "AI tool chips around 1,104 people" collage, staggered person pills from quick questions to whole tasks, and a full-width $16,600 card with a trend line.
+  - **C, cropped app windows:** a full-width teams view (active %, how they use AI), then three windows: Finance people by depth, cost before and now, and the nudge in Claude.
+  - Card titles name the benefit, not the metric: "See where AI is taking hold", "Know who's getting real value", "Put a dollar figure on AI", "Help people right where they work".
+- Hero subtext is now one sentence:
+  - Measurement: "Take the guesswork out of AI change."
+  - Intervention and Owner: "Steer AI change in the flow of work to drive the outcomes your business counts on."
+  - Chief AI Officer: "…to deliver the returns your business counts on."
+- Fixed: the C grid rendered as a single column because of a class-name clash. The grids are now `.mgg-a/b/c`.
