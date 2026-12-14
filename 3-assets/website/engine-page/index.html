@@ -4778,8 +4778,7 @@ ORDER=ARCH_ORDER.filter(n=>SEC[n]&&n!=='STACK');
 /* part: zz_r39.js */
 /* ===== zz_r39: working CTAs (trial form, walkthrough, data drawer), full FAQ, eyebrow cuts.
    Facts: parts/FACTS_V2.md, r38/answers.md, privacy.md (transformation.mindstone.com/privacy, 14 Dec 2026).
-   The form is NOT wired to HubSpot: submit validates and shows the confirmation only. TODO before launch:
-   post to the HubSpot form, with hidden fields te_direction, te_layout, utm_* (see R39.hidden()). ===== */
+   Form posts to HubSpot's form submission endpoint once R39_HS.form has a GUID (see hubspot-form.md). ===== */
 
 /* ---------- eyebrows the headings already cover ---------- */
 Object.keys(ARCH_COPY).forEach(k=>{if(ARCH_COPY[k]&&typeof ARCH_COPY[k]==='object'&&'whoK' in ARCH_COPY[k])ARCH_COPY[k].whoK=''});
@@ -4870,12 +4869,25 @@ const R39_FORM=m=>{const M=R39_MODE[m];return `<div class="r39-fh"><small>${M.k}
  <div class="r39-row"><label>First name<input name="first" autocomplete="given-name" required></label><label>Last name<input name="last" autocomplete="family-name" required></label></div>
  <label>Work email<input name="email" type="email" autocomplete="email" required></label>
  <div class="r39-row"><label>Company<input name="company" autocomplete="organization" required></label><label>Job title<input name="title" autocomplete="organization-title" required></label></div>
- <label>Company size<select name="size" required><option value="">Select</option><option>Under 250 people</option><option>250 to 999</option><option>1,000 to 4,999</option><option>5,000 or more</option></select></label>
+ <label>Company size<select name="size" required><option value="">Select</option><option value="under-100">Under 100 people</option><option value="100-500">100 to 500</option><option value="500-1000">500 to 1,000</option><option value="1000+">More than 1,000</option></select></label>
  <fieldset><legend>AI tools you use today <span>(optional)</span></legend><div class="r39-ch">${['Claude','ChatGPT','Microsoft 365 Copilot','Rebel','None yet'].map(t=>`<label><input type="checkbox" name="tools" value="${t}"><span>${t}</span></label>`).join('')}</div></fieldset>
  <p class="r39-err" role="alert" hidden></p>
  <button class="btn2 r39-sub" type="submit">${M.b}</button>
  <p class="r39-fine">We use these details only to contact you about this request. See the <a href="https://transformation.mindstone.com/privacy" target="_blank" rel="noopener">privacy notice</a>.</p>
 </form>`};
+
+
+/* ---------- HubSpot: portal 146597480. Set R39_HS.form to the new form's GUID (spec: hubspot-form.md). Empty = nothing is sent. ---------- */
+const R39_HS={portal:'146597480',form:'',sendTools:false,
+ payload(d,mode){const F=[],add=(n,v)=>{if(v!==undefined&&v!==null&&String(v).trim()!=='')F.push({objectTypeId:'0-1',name:n,value:String(v).trim()})};
+  add('firstname',d.first);add('lastname',d.last);add('email',d.email);add('company',d.company);add('jobtitle',d.title);
+  if(d.size&&d.size!=='under-100')add('numemployees',d.size);
+  add('company_size',{'under-100':'Under 100','100-500':'100-500','500-1000':'500-1000','1000+':'1000+'}[d.size]);
+  add('form_source',`Engine page | ${mode==='walk'?'Walkthrough':'Free trial'} | ${d.te_direction}${d.te_layout}`);
+  if(this.sendTools)add('ai_tools_in_use',d.tools);
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k=>add(k,d[k]));
+  const hutk=(document.cookie.match(/(?:^|; )hubspotutk=([^;]+)/)||[])[1];
+  return {fields:F,context:Object.assign({pageUri:location.href,pageName:document.title},hutk?{hutk}:{})}}};
 
 const R39={last:null,
  hidden(){const q=new URLSearchParams(location.search),o={te_direction:dir,te_layout:typeof pk==='function'?pk('faq'):''};
@@ -4895,9 +4907,15 @@ const R39={last:null,
   const em=f.email.value.trim().toLowerCase(),free=/@(gmail|googlemail|yahoo|hotmail|outlook|live|icloud|aol|proton|protonmail)\./.test(em);
   if(!bad.length&&free){bad.push(f.email);f.email.setAttribute('aria-invalid','true')}
   if(bad.length){E.textContent=free&&bad.length===1?'Please use your work email address.':'Please fill in the highlighted fields.';E.hidden=false;bad[0].focus();return}
-  /* not sent anywhere yet: see TODO at the top of this file */
-  const data=Object.assign(Object.fromEntries(new FormData(f)),{tools:[...f.querySelectorAll('[name=tools]:checked')].map(x=>x.value).join(', ')},this.hidden());
-  window.R39_LAST_SUBMIT=data;console.warn('[r39] form not wired to HubSpot yet',data);
+  const data=Object.assign(Object.fromEntries(new FormData(f)),{tools:[...f.querySelectorAll('[name=tools]:checked')].map(x=>x.value).join(';')},this.hidden());
+  window.R39_LAST_SUBMIT=data;
+  const done=()=>this.thanks(f);
+  if(!R39_HS.form){console.warn('[r39] no HubSpot form id set: submission not sent',data);return done()}
+  const sb=f.querySelector('.r39-sub');sb.disabled=true;sb.textContent='Sending…';
+  fetch(`https://api.hsforms.com/submissions/v3/integration/submit/${R39_HS.portal}/${R39_HS.form}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(R39_HS.payload(data,f.dataset.mode))})
+   .then(r=>{if(!r.ok)throw r;done()})
+   .catch(()=>{sb.disabled=false;sb.textContent=R39_MODE[f.dataset.mode].b;E.textContent='Something went wrong. Please try again in a moment.';E.hidden=false})},
+ thanks(f){
   const M=R39_MODE[f.dataset.mode],c=f.closest('.r39-c');
   c.innerHTML=`<div class="r39-ok"><span class="r39-tick" aria-hidden="true"></span><h2 id="r39-t" tabindex="-1">${M.ok(f.first.value.trim())}</h2><button type="button" class="btn2" data-r39="close">Done</button></div>`;
   c.querySelector('h2').focus()}};
