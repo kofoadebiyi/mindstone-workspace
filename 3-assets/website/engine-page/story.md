@@ -16,6 +16,7 @@ Draft, 14 Dec 2026 (round 4). Rendered on `index.html`. Switches: Direction (hea
 - Round 4: the page read like an internal note answering a brief. It must feel like a website: credibility strip, proof, rhythm, no visible annotations.
 - Round 4: add credibility, and a sense the Engine was built from real transformation work.
 - Round 5: copy still wasn't website copy ("You can see who uses AI. Not what it changed" didn't make sense). Write like a strong SaaS site: short, benefit-first, plain. Drop the plugin process where it gets in the way.
+- Round 6: her suggestions (mocks, labels) were followed too closely; design our own expression. "Leaders see team totals, never a named person's prompts" didn't make sense. Show intervening in the flow of work happening inside the tools people use. Logos looked broken in the preview (now embedded).
 
 ## The story
 Six sections under the locked hero. One idea, one line and one visual each. Section copy is the same in every direction; only the hero changes.
@@ -26,6 +27,7 @@ Six sections under the locked hero. One idea, one line and one visual each. Sect
 | 1 | Problem | AI adoption is up. Is the business better for it? | Most companies can count seats and prompts. Few can show what changed. | Usage climbing; three "No data" questions |
 | 2 | Product | Know where AI is working. And where it isn't. | Every team in one view, tied to the goals that matter this quarter. | Tour: Who's ahead, who's stuck · Which work has changed · What's paying back · Where to step in |
 | 3 | How it works | Don't just report the problem. Fix it. | Connect the AI you already use · See what's holding a team back · Get help where the work happens · Watch the number move | One Finance canvas that changes per step |
+| 3b | In the flow of work | Help shows up where your people already work. | A tip, a skill or a better prompt inside ChatGPT, Copilot or Claude; a coach or Champion when it takes more. | A chat window per tool with Mindstone help appearing inline |
 | 4 | Why it works | Built on real AI transformations. | Learns from Mindstone's coaching programs, Champion networks and PACE sessions. | Programs feeding the Engine's playbook |
 | 5 | Boardroom | Ready for the boardroom. | ROI your CFO can check · Private by design · More than a dashboard · Works with the AI you already pay for | Bento |
 | 6 | Close | See what AI is really doing for your business. | Start a free trial. We'll set it up with you. | |
@@ -62,3 +64,5 @@ Six sections under the locked hero. One idea, one line and one visual each. Sect
 - **Upgrade tiers** (AI-assisted, agentic, autonomous) come from Kofo's mocks; confirm the product will use them.
 
 All product views use the fictional Tarrowline demo company. No customer data was used.
+
+- **Help inside ChatGPT, Copilot and Claude** is the vision Kofo described (bet 19). Confirm with product how and where it's delivered.
