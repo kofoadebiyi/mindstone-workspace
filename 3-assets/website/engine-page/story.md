@@ -106,3 +106,23 @@ Kofo's notes: study Mobbin properly; ask whether each section needs a visual at 
 **Copy:** rewritten for each direction and variant. The grey second line on every headline, the check-mark chips and most "X, not Y" lines are gone. Claims removed because no source backs them: "live in weeks" and "takes years to build". The privacy wording follows the privacy doc: conversations stay in your cloud; Mindstone receives usage figures; leaders see who uses AI and how much; success stories are the exception and can be kept private.
 
 **Still open:** real photos of people (photo hosts are blocked here, so the page uses initials), a publishable customer result for the credibility section, and bet 20 (how program data shapes the Engine's benchmarks).
+
+## Round 10: problem section removed, features rebuilt (14 Dec 2026)
+
+Kofo: the problem section isn't needed; focus on the features. She shared 7 Mobbin feature sections. mobbin.com doesn't resolve from this session and the Mobbin tool can't open a section by ID, so her 7 picks couldn't be opened. Searches for feature sections didn't return them either. References studied instead: Superhuman suite tabs, Apollo tabs + assistant panel, Notion AI tabs, Maze tabbed canvas, ClickUp / Grok / ReadMe / Windsurf bentos, Miro AI cards, Square and Sketch feature rows, Mistral and Intercom list + visual.
+
+What changed
+- Problem section (S1) removed. The product tour (S2) is replaced by one features section built around the five outcomes.
+- Each outcome has one small product moment, not a dashboard:
+  - Stalled or speeding up: the work AI has changed, with trend lines and the stalled step.
+  - What pays off: value against spend by tool.
+  - Teams that need help: how far AI goes, by team.
+  - Help in the flow of work: an assistant window, with the Mindstone suggestion appearing after the answer.
+  - Where to send people: next moves with coaches and AI Champions, with one booking going through.
+- The copy is per direction (headline, order of the outcomes, the title and line for each). The design is per hero letter: A is alternating feature rows, B is a tabbed showcase that plays on its own until clicked, C is a bento grid.
+- The page now runs: hero, logos, features, how it works, in the flow of work, credibility, objections, close.
+
+Open
+- Feature 4 and the "in the flow of work" section overlap. Keep both, or let the feature carry it and cut the section?
+- Kofo's 7 picks: need screenshots or site names to check against.
+- All figures in the product moments are demo data for Tarrowline (fictional).
