@@ -2097,6 +2097,28 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .f7-mob .fmi-frh{display:none}.f7-mob .fmi-fr .r{grid-template-columns:minmax(0,1fr) 84px}.f7-mob .fmi-fr .r>em:first-of-type{display:none}
 .f7-mob .fmi-rk .r{gap:8px;padding:8px 6px}.f7-mob .fmi-rk strong small{display:none}
 .f7-mob .fmi-play{flex-wrap:wrap}.f7-mob .fmi-br .xav{display:none}
+/* fluency Sankey (B) */
+.fmi-an>.fmi-k.fmi-skc{width:520px}
+.fmi-sk .hd{display:grid;grid-template-columns:96px 1fr 120px;font-size:11px;color:#64748B;margin-bottom:6px}
+.fmi-sk .hd span:first-child{grid-column:1;text-align:right;padding-right:8px}.fmi-sk .hd span:last-child{grid-column:3;padding-left:8px}
+.fmi-sk .bd{display:grid;grid-template-columns:96px minmax(0,1fr) 120px;grid-template-rows:minmax(0,1fr);height:230px}
+.fmi .f9-cv svg.fmi-skv{width:100%;height:100%;display:block;stroke:none;fill:none;overflow:visible}
+.fmi-sk .lb{position:relative}
+.fmi-sk .lb span{position:absolute;transform:translateY(-50%);display:flex;gap:5px;align-items:baseline;white-space:nowrap;font-size:12.5px;line-height:1}
+.fmi-sk .lb.l span{right:8px}.fmi-sk .lb.r span{left:8px}
+.fmi-sk .lb b{font-weight:600;color:#0F172A}.fmi-sk .lb em{font-style:normal;color:#94A3B8;font-weight:600}
+.f7-mob .fmi-an>.fmi-k.fmi-skc{width:100%}
+.f7-mob .fmi-sk .hd,.f7-mob .fmi-sk .bd{grid-template-columns:70px minmax(0,1fr) 92px}
+.f7-mob .fmi-sk .bd{height:200px}
+.f7-mob .fmi-sk .lb span{font-size:11.5px}
+.fmi-k.fmi-skc{padding-bottom:30px}
+.f7-mob .fmi-sk .hd,.f7-mob .fmi-sk .bd{grid-template-columns:64px minmax(0,1fr) 72px}
+.f7-mob .fmi-sk .bd{height:210px}
+.f7-mob .fmi-sk .lb span{flex-direction:column;gap:2px;font-size:11.5px}
+.f7-mob .fmi-sk .lb.l span{align-items:flex-end;right:6px}.f7-mob .fmi-sk .lb.r span{left:6px}
+.f7-mob .fmi-sk .hd span:first-child{padding-right:6px}.f7-mob .fmi-sk .hd span:last-child{padding-left:6px}
+.f7-mob .fmi-k.fmi-skc{padding:14px 12px 30px}
+.fmi-sk .hd span{white-space:nowrap}.f7-mob .fmi-sk .hd{font-size:10.5px}
 
 /* ===== How it works (agent: how) ===== */
 .how .how-hd h2{max-width:860px}
@@ -2779,7 +2801,7 @@ const app=()=>`<div class="app"><aside class="sb"><div class="zws"><b>T</b>Tarro
 
 /* ---------- sections ---------- */
 const PT=[['Sales','Uses it daily',.92,'shead','“My reps love it.”','Win rate','21%'],['Finance','Barely started',.22,'fin','“We tried it once.”','Days to close','7.0'],['Marketing','Getting going',.58,'mkt','“Drafts are faster.”','Campaigns a quarter','12'],['Customer Success','Uses it daily',.88,'cs','“Saves me hours.”','Reply time','9 h'],['Engineering','Uses it daily',.8,'eng','“Hard to say.”','Cycle time','6 days']];
-const BAND=()=>`<section class="zband"><div class="in"><span>Trusted by teams at</span><div class="zlogos">${['qima','devolutions','epignosis','memrise','risk-ledger'].map(f=>`<img class="lg-${f}" src="${(window.LOGOSRC||{})[f]||'img/'+f+'.svg'}" alt="${f}">`).join('')}</div></div></section>`;
+const BAND=()=>`<section class="zband"><div class="in"><span>Trusted by teams at</span><div class="zlogos">${['qima','epignosis','memrise','risk-ledger'].map(f=>`<img class="lg-${f}" src="${(window.LOGOSRC||{})[f]||'img/'+f+'.svg'}" alt="${f}">`).join('')}</div></div></section>`;
 const QUOTE=()=>`<section class="zs zq"><div class="in"><blockquote>“We are spending a lot of money on this. <span>What does it mean?</span>”</blockquote><cite>A leader we interviewed about their AI program</cite></div></section>`;
 const WK=[7.2,7.0,7.1,7.0,6.9,6.8,5.8,5.0,4.4,3.9,3.4,3.1];
 const px=(w,v)=>[(w-1)/11*1100,(8-v)/6*300];
@@ -3252,7 +3274,7 @@ const XC={
  iAdopt:()=>`<div class="x-chat"><div class="u">Match these bank lines to the ledger</div><div class="mg-nd"><div class="h">${MK9}<span>Mindstone</span></div><p>I built you a skill for this.</p><div class="bt"><span class="g">Run once</span><span>Schedule weekly</span></div></div>
   <div class="x-les"><small>${MK9}Tip</small><b>Add an example of the format you want.</b></div></div>`,
  iChamp:()=>`<div class="x-prob"><small>Your team</small><b>Excited, but no workflow has changed</b></div>
-  <div class="x-ses"><div><small>Recommended play</small><b>Learning Pod · 30 min</b></div>${XB('Add to Thursday')}</div>`,
+  <div class="x-ses"><div><small>Recommended play</small><b>Coaching session · 30 min</b></div>${XB('Add to Thursday')}</div>`,
  iRoi:()=>`<div class="x-rk">${[['Automate bank reconciliation','$16,600'],['Share the proposal skill','$9,200'],['Trust clinic for Procurement','$7,100']].map(([t,v],i)=>`<div class="r" style="--i:${i}"><em>${i+1}</em><div><b>${t}</b></div><strong>${v}<small>/mo</small></strong></div>`).join('')}</div>`,
  iHuman:()=>`${BN.map(([k,c,t,w])=>`<div class="ad-in"><em style="color:${c};background:${c}1A">${k}</em><div><b>${t}</b></div></div>`).join('')}<div class="x-brief"><div><small>Brief for Leo Grant</small><b>Run a trust clinic</b></div>${XB('Open')}</div>`,
  cEvery:()=>`<div class="x-feed">${[['Nudge','#7C3AED','212 people shown a faster way','All teams'],['Playbook','#0EA5E9','Marketing’s Champion got the next session','Marketing'],['Tip','#16A34A','48 people shown how to hand AI the whole task','Finance, Ops'],['Flag','#F59E0B','Procurement needs a leader conversation','Procurement']].map(([k,c,t,w],i)=>`<div class="f" style="--i:${i}">${XT(k,c)}<div><b>${t}</b><span>${w}</span></div></div>`).join('')}</div>`,
@@ -3261,7 +3283,7 @@ const XC={
  cKeep:()=>`<div class="x-path">${[['Finance',9],['Operations',8],['Procurement',6]].map(([t,n],i)=>`${i?'<i class="ar">→</i>':''}<div><b>${t}</b><span>${n} people</span></div>`).join('')}</div><div class="x-kp"><div><small>Used</small><b>214 times</b></div><div><small>People</small><b>23</b></div><div><small>In the library</small><b>Since March</b></div></div>`,
  oMeet:()=>`<div class="x-rep"><div><small>Teammate or more</small><b>41%</b><em>▲ 12 pts</em></div><div><small>Back each month</small><b>$38,300</b></div><div><small>Teams on track</small><b>4 of 6</b></div></div><div class="x-nx"><small>What comes next</small><b>Trust clinic for Procurement · Learning Pod for Legal</b></div><div class="x-act">${XB('Share')}${XB('Download',1)}</div>`,
  oNeeds:()=>`<div class="x-nd">${[['Finance','Most people just need the skill','Nudge','#7C3AED'],['Marketing','Excited, but no workflow has changed','Playbook','#0EA5E9'],['Procurement','Doesn’t trust AI’s checks','You','#F59E0B'],['Legal','Haven’t started','Tips','#16A34A']].map(([t,s,h,c],i)=>`<div class="r" style="--i:${i}"><div><b>${t}</b><span>${s}</span></div>${XT(h,c)}</div>`).join('')}</div>`,
- oChamp:()=>`<div class="x-ch">${[['mkt','Marketing','Running a Learning Pod on Thursday','ok'],['priya','Finance','Sharing the reconciliation skill with Ops','ok'],['rep','Sales','Manager says the team has no time','st']].map(([p,t,s,c])=>`<div class="r">${av(p)}<div><b>${PE[p][0]} · ${t}</b><span class="${c}">${s}</span></div></div>`).join('')}<div class="x-tip"><small>Suggested for Jordan</small><b>Agree one short trial with a clear stop point.</b></div></div>`,
+ oChamp:()=>`<div class="x-ch">${[['mkt','Marketing','Running a coaching session on Thursday','ok'],['priya','Finance','Sharing the reconciliation skill with Ops','ok'],['rep','Sales','Manager says the team has no time','st']].map(([p,t,s,c])=>`<div class="r">${av(p)}<div><b>${PE[p][0]} · ${t}</b><span class="${c}">${s}</span></div></div>`).join('')}<div class="x-tip"><small>Suggested for Jordan</small><b>Agree one short trial with a clear stop point.</b></div></div>`,
  oPlan:()=>`<div class="x-pl">${[['Back a forecasting workflow in Sales','$9,200 a month',1],['Trust clinic for Procurement','Leo Grant to run',1],['Pause Lunch & Learn','Low turnout for 3 months',0]].map(([t,s,on])=>`<div class="r"><i class="${on?'on':''}">${on?'✓':''}</i><div><b>${t}</b><span>${s}</span></div></div>`).join('')}</div><div class="x-act">${XB('Approve plan')}${XB('Edit',1)}</div>`
 };
 const XW={iAdopt:['Claude',''],iChamp:['Champion support','Marketing'],iRoi:['Next actions','Ranked by value'],iHuman:['Where to step in',''],cEvery:['This week across Tarrowline','6 teams · 1,604 people'],cLead:['Sales · for Leo Grant','Your team, last 28 days'],cLive:['Procurement',''],cKeep:['Bank reconciliation skill','Built by Priya Shah, Finance'],oMeet:['AI program · November','Ready for your leadership team'],oNeeds:['What each team needs',''],oChamp:['Your AI Champions','4 Champions · this week'],oPlan:['Plan for December','Drafted from 6 weeks of work']};
@@ -3532,6 +3554,18 @@ const FMI_BN=[['Technical','#0284C7','Copilot can’t open the ERP export','IT �
 const FMI_TAG=(t,c)=>`<em class="fmi-tag" style="color:${c};background:${c}17">${t}</em>`;
 const FMI_ROI=[['Automate bank reconciliation','$16,600'],['Share the proposal skill','$9,200'],['Trust clinic for Procurement','$7,100']];
 const FMI_FLOW=[['Bank reconciliation',0,3],['Invoice matching',0,2],['Variance commentary',1,2],['Supplier queries',0,1],['Board pack',0,0]];
+/* clean, readable Sankey: SVG draws only nodes and bands (stretched to the box), labels are HTML so they stay 12px at any width */
+const FMI_SK={l:[['Manual',16,'#CBD5E1'],['AI-assisted',8,'#A5B4FC']],r:[['Manual',6,'#CBD5E1'],['AI-assisted',9,'#A5B4FC'],['Agentic',6,'#6366F1'],['Autonomous',3,'#3730A3']],
+ f:[[0,0,6],[0,1,6],[0,2,3],[0,3,1],[1,1,3],[1,2,3],[1,3,2]]};
+const FMI_SANK=()=>{const g=4,u=(100-g*(FMI_SK.r.length-1))/24,nw=2.4;
+ const lay=ns=>{const t=ns.reduce((a,n)=>a+n[1]*u,0)+g*(ns.length-1);let y=(100-t)/2;return ns.map(n=>{const o={y,h:n[1]*u};y+=o.h+g;return o})};
+ const L=lay(FMI_SK.l),R=lay(FMI_SK.r),lo=L.map(n=>n.y),ro=R.map(n=>n.y),x0=nw,x1=100-nw,m=50;
+ const hex=(c,a)=>{const n=parseInt(c.slice(1),16);return `rgba(${n>>16},${(n>>8)&255},${n&255},${a})`};
+ const bands=FMI_SK.f.map(([a,b,v])=>{const h=v*u,ya=lo[a],yb=ro[b];lo[a]+=h;ro[b]+=h;
+  return `<path d="M${x0},${ya} C${m},${ya} ${m},${yb} ${x1},${yb} L${x1},${yb+h} C${m},${yb+h} ${m},${ya+h} ${x0},${ya+h}Z" style="fill:${hex(FMI_SK.r[b][2],b===0?.5:.42)}"/>`}).join('');
+ const nodes=L.map((n,i)=>`<rect x="0" y="${n.y}" width="${nw}" height="${n.h}" style="fill:${FMI_SK.l[i][2]}"/>`).join('')+R.map((n,i)=>`<rect x="${100-nw}" y="${n.y}" width="${nw}" height="${n.h}" style="fill:${FMI_SK.r[i][2]}"/>`).join('');
+ const lab=(ns,P)=>ns.map((n,i)=>`<span style="top:${(P[i].y+P[i].h/2).toFixed(1)}%"><b>${n[0]}</b><em>${n[1]}</em></span>`).join('');
+ return `<div class="fmi-sk"><div class="hd"><span>8 weeks ago</span><span>Now</span></div><div class="bd"><div class="lb l">${lab(FMI_SK.l,L)}</div><svg class="fmi-skv" viewBox="0 0 100 100" preserveAspectRatio="none">${bands}${nodes}</svg><div class="lb r">${lab(FMI_SK.r,R)}</div></div></div>`};
 /* cropped app window */
 const FMI_WIN=(title,sub,body,nav)=>`<div class="fmi-w${nav?' hasnav':''}"><div class="fmi-wt"><i></i><i></i><i></i></div><div class="fmi-wb">${nav?`<div class="fmi-nav">${nav.map((n,i)=>`<span class="${i===1?'on':''}">${n}</span>`).join('')}</div>`:''}<div class="fmi-wm"><div class="fmi-wh"><b>${title}</b>${sub?`<span>${sub}</span>`:''}</div>${body}</div></div></div>`;
 const FMI_NAV=['Overview','Teams','Workflows','Nudges','Value'];
@@ -3547,7 +3581,7 @@ const FMI_P={
   <div class="fmi-sv"><small>Per month</small><div><span>AI spend</span><i><em style="--w:.066"></em></i><b>$1,100</b></div><div><span>Value back</span><i class="g"><em style="--w:1"></em></i><b>$16,600</b></div></div>`,
  champ:()=>`<div class="fmi-who">${av('mkt')}<div><b>Chloe Park</b><span>AI Champion · Marketing</span></div></div>
   <div class="fmi-stk"><small>Where the team is stuck</small><b>Excited about AI, but no workflow has changed</b></div>
-  <div class="fmi-play"><div><small>Next play</small><b>Learning Pod · 30 min</b></div>${FMI_BT('Add to Thursday')}</div>`,
+  <div class="fmi-play"><div><small>Next play</small><b>Coaching session · 30 min</b></div>${FMI_BT('Add to Thursday')}</div>`,
  roi:()=>`<div class="fmi-rk">${FMI_ROI.map(([t,v],i)=>`<div class="r${i===0?' hl':''}"><em>${i+1}</em><b>${t}</b><strong>${v}<small>/mo</small></strong></div>`).join('')}</div>`,
  dg:()=>`<div class="fmi-dg">${FMI_TAG('Trust gap','#D97706')}<b>Procurement re-checks AI quote checks that were already right</b><span>Spotted in the work this week</span></div>`,
  br:()=>`<div class="fmi-br">${av('ops')}<div><small>Brief for Marcus Bell</small><b>Run a trust clinic</b></div>${FMI_BT('Open')}</div>`,
@@ -3570,7 +3604,7 @@ const FMI_COL=(main,chips,cls='')=>`<div class="fmi-col ${cls}"><div class="fmi-
 const FMI_B={
  m:{adopt:()=>FMI_COL(`<div class="fmi-k"><small class="fmi-ey">Customer Success · 15 people</small><div class="fmi-vs"><div class="mu"><span>Active</span><b>100%</b></div><div><span>Teammate or more</span><b>27%</b></div></div>${SBAR(FMI_TEAMS[0][2])}</div>
    <div class="fmi-k fmi-k2">${FMI_P.insight()}</div>`,FMI_CH('Confidence <b>3.4 / 5</b>','tr')+FMI_CH('Other companies <b>20%</b>','tl','dsh'),'ad'),
-  flu:()=>FMI_COL(`<div class="fmi-k w4"><small class="fmi-ey">Finance workflows · <b class="gr">18 of 24 now run with AI</b></small>${SANK()}</div>`,FMI_CH('Skill reused <b>38×</b>','tr')+FMI_CH('✓ Bank reconciliation now autonomous','bl','g')),
+  flu:()=>FMI_COL(`<div class="fmi-k fmi-skc"><small class="fmi-ey">Finance workflows · <b class="gr">18 of 24 now run with AI</b></small>${FMI_SANK()}</div>`,FMI_CH('Skill reused <b>38×</b>','tr')+FMI_CH('✓ Bank reconciliation now autonomous','bl','g')),
   nudge:()=>FMI_COL(`<div class="fmi-k fmi-chat">${FMI_CHAT(0,1)}</div>`,FMI_CH('✓ 212 lines matched in 4 minutes','bl','g')+FMI_CH('Runs every Monday','tr')),
   interv:()=>FMI_COL(`<div class="fmi-fan">${FMI_BN.map(([k,c,t,w],i)=>`<div class="fmi-k f${i}">${FMI_TAG(k,c)}<b>${t}</b><span>${w}</span></div>`).join('')}</div>`,FMI_CH('✓ Clinic booked for Thursday','br','g')),
   impact:()=>FMI_COL(`<div class="fmi-k fmi-big"><small>Back each month</small><b>$16,600</b><em>for $1,100 of AI spend</em><svg viewBox="0 0 200 50" preserveAspectRatio="none"><path d="M0 40 C40 38 60 36 90 28 S150 12 200 8 V50 H0Z" style="fill:rgba(99,102,241,.1);stroke:none"/><path d="M0 40 C40 38 60 36 90 28 S150 12 200 8" style="fill:none;stroke:#6366F1;stroke-width:2.5" vector-effect="non-scaling-stroke"/></svg></div>`,FMI_CH('Close: <b>7.0 → 3.4 days</b>','tl','g')+FMI_CH('<b>46 hours</b> a week back','br'))},
@@ -3757,35 +3791,35 @@ ORDER=['BAND','FEAT','PROOF','S3','FAQ','CLOSE'];
 /* ===== zx_copy: final narrative copy (parts/copy_v2.md). Loads after every section part. Hero + m features stay locked. ===== */
 const CV={
  how:{
-  m:{h:['Proof built on your goals, with your data kept in your environment.','An expert sets it up on the AI tools you already pay for, measured against numbers you already report.'],
+  m:{h:['Start from a real baseline. Prove every gain against it.','An expert sets it up on the AI tools you already pay for, with a baseline you agree on.'],
      st:[['Expert setup, real baseline','A Mindstone transformation partner maps your baseline, so every gain has a starting point.'],
          ['Your tools, your environment','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
-         ['Goals leadership already trusts','One AI Champion per team, with goals tied to outcomes you already report. No new scorecard.'],
-         ['Prove it, then scale it','See what’s moving against each goal, with next steps ranked by value to spread what works.']]},
+         ['Goals leadership already trusts','Each team’s goal ties to a number you already report, like days to close. One AI Champion per team owns it.'],
+         ['Show the return, then spread it','See which goals are moving and why. Suggested next steps help what works spread first.']]},
   i:{h:['Start steering without another rollout.','No new tool for your people. The Engine works inside the AI they already use, set up with an expert.'],
      st:[['Expert setup, real baseline','A Mindstone transformation partner sets it up and maps your baseline. Not another internal project.'],
          ['Help inside tools people use','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
          ['A Champion in every team','One AI Champion per team, steering toward goals tied to outcomes you already report.'],
-         ['Act on what’s changing','See where each team is stuck or moving, with the next step ranked by value.']]},
+         ['Act on what’s changing','See where each team is stuck or moving, with a suggested next step.']]},
   c:{h:['The groundwork an AI leader would do, done with you.','An expert sets it up on your tools and goals. Your data stays in your environment.'],
      st:[['Expert setup, not a search','A Mindstone transformation partner sets up the Engine and maps your baseline with your team.'],
          ['Your tools, your environment','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
          ['A Champion in every team','One AI Champion per team, with goals tied to outcomes your leaders already report.'],
-         ['Every leader acts on it','Each leader sees what’s changing in their teams, with next steps ranked by value.']]},
+         ['Every leader acts on it','Each leader sees what’s changing across teams, with suggested next steps.']]},
   o:{h:['You stay in charge, with an expert to get you started.','Your tools, your data, your goals. A transformation partner sets it up, then hands it to you.'],
      st:[['Expert setup, real baseline','A Mindstone transformation partner sets up the Engine and maps your baseline with you.'],
          ['Your tools, your environment','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
          ['Your goals, your Champions','One AI Champion per team, with goals tied to outcomes you already report upward.'],
-         ['You decide what’s next','See what’s changing, with next steps ranked by value. You choose what to back.']]}},
+         ['You decide what’s next','See what’s changing, with suggested next steps. You choose what to back.']]}},
  proof:{
-  m:{h:'Measured against what real AI change looks like.',l:'The Engine’s signals and playbooks are built on what Mindstone learned coaching people and running AI Champion programs inside real companies.'},
+  m:{h:'Impact starts with daily use. We know how to get there.',l:'The Engine’s signals and playbooks are built on what Mindstone learned coaching people and running AI Champion programs inside real companies.'},
   i:{h:'Every nudge and playbook comes from real programs.',l:'The Engine’s interventions are built on what Mindstone’s coaching and AI Champion programs showed works inside real companies.'},
   c:{h:'The experience an AI leader would bring, built in.',l:'The Engine is built on what Mindstone learned coaching people and running AI Champion programs inside real companies.'},
   o:{h:'Built on what worked in real AI programs.',l:'The Engine gives you what Mindstone learned coaching people and running AI Champion programs inside real companies.'}},
  who:{
-  m:{h:'One source of truth on AI, at every level.',r:['See the return against your goals, and know what to back next.','See where your team is stuck, and the playbook to move it.','Get tips and ready-made skills inside the AI tools you use.']},
-  i:{h:'The right help, at the right level, at the right time.',r:['Know where to step in, and which next move pays most.','Know what your team needs, with a playbook to deliver it.','Get skills and tips in the moment, inside your AI tools.']},
-  c:{h:'One system the whole company can use.',r:['Every leader gets the view and the next move, not just one.','Each team’s Champion gets playbooks and support to lead the change.','Skills and tips arrive inside the AI tools you already use.']},
+  m:{h:'Leaders see the return. Teams see what to do next.',r:['See the return against your goals, and know what to back next.','See where your team is stuck, and the playbook to move it.','Get tips and ready-made skills inside the AI tools you use.']},
+  i:{h:'Leaders, Champions and employees each get the help they need.',r:['See which teams need you, and which next move pays most.','Know what your team needs, with a playbook to deliver it.','Get skills and tips in the moment, inside your AI tools.']},
+  c:{h:'One system the whole company can use.',r:['Every leader sees how teams use AI and the next move, not a secondhand summary.','Each team’s Champion gets playbooks and support to lead the change.','Skills and tips arrive inside the AI tools you already use.']},
   o:{h:'Built for the AI owner. Useful to everyone you lead.',r:['The overview, the return and what to back next, ready for review.','Playbooks and support to lead the change in their team.','Skills and tips inside the AI tools they already use.']}},
  stack:{
   m:['Measures the AI tools you already pay for.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins, with prompts and replies kept in your environment.'],
@@ -3793,26 +3827,26 @@ const CV={
   c:['Runs on the AI tools you already pay for.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins and approved by your own IT.'],
   o:['Works with the AI tools you already own.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins and approved by your own IT.']},
  close:{
-  m:['Show what AI is worth, then grow it.','See how the Engine would measure your teams against the goals you already report.'],
-  i:['Get from AI rollout to results, with less to manage.','See where the Engine would step in first, for your teams and your goals.'],
+  m:['Show what AI is worth, then grow it.','Try it on one team and see what AI is really worth there.'],
+  i:['Turn your AI rollout into results, team by team.','See where the Engine would step in first, for your teams and your goals.'],
   c:['Put AI leadership in every team.','See how the Engine would cover your teams, your tools and your goals.'],
   o:['Lead AI change with the evidence in hand.','See what the Engine would show you about your teams and your goals.']},
  ix:{
   i:{h:'Steer every team past what stalls AI change.',l:'Help for each person, a plan for each Champion, and the next move for you.',f:[
-     ['Drive daily adoption with real-time support','Someone doing a task by hand for weeks gets a nudge: “I built you a skill.” Run once or schedule it. Tips fix weak prompts mid-task.'],
-     ['Give every Champion a plan to redesign work','AI Champions get playbooks for what their team needs next, like a 30-minute coaching session when a team is keen but nothing has changed.'],
-     ['Put effort where ROI comes fastest','Next actions are ranked by value against the goals you already report, so the biggest returns get worked on first.'],
-     ['Bring in a person before a team stalls','The Engine flags technical, cultural and personal blockers early and briefs the leader, so the right person steps in.']]},
+     ['Drive daily adoption with real-time support','When someone does a task by hand for weeks, the Engine builds them a skill to run or schedule. Tips fix weak prompts as they work.'],
+     ['Give every Champion a plan to redesign work','AI Champions get playbooks for what their team needs next, like a 30-minute coaching session when a team is eager but no workflow has changed.'],
+     ['Put effort where ROI comes fastest','Suggested next actions point to the workflows with the biggest returns, so they get worked on first.'],
+     ['Bring in a person before a team stalls','The Engine flags technical, cultural and personal blockers early and flags them to the leader, so the right person steps in.']]},
   c:{h:'The reach of a Chief AI Officer, in every team at once.',l:'One hire can’t sit in every team. The Engine can, and your whole leadership team can use it.',f:[
-     ['Cover every team at once, not one by one','The Engine reads how every team uses AI and steps in for all of them together. No search, and no single calendar to wait on.'],
+     ['Reach every team this week, not this year','The Engine reads how each team uses AI and steps in where it’s needed. No hiring search, and no one calendar to wait on.'],
      ['Give every leader the view, not a briefing','Each leader sees adoption, fluency and impact against goals they already own. Decisions don’t queue behind one person.'],
-     ['Catch problems in the work, with fixes lined up','Nudges and tips reach people inside their AI tools. Blockers are flagged with a brief, and next actions arrive ranked by value.'],
+     ['Catch problems in the work, with fixes lined up','Nudges and tips reach people inside their AI tools. Blockers are flagged early, with suggested next actions.'],
      ['Keep the know-how when people move on','Playbooks, skills and progress live in the system, not in one person’s head. Whoever picks it up starts where things stand.']]},
-  o:{h:'You own AI success. The Engine equips you to lead it.',l:'You set the direction and make the calls. The Engine brings the evidence and the options.',f:[
+  o:{h:'You own AI results. Now you can show them.',l:'You set the direction and make the calls. The Engine brings the evidence and the options.',f:[
      ['Show leadership what AI is delivering','Report adoption, fluency and impact against goals your company already tracks, with time saved and AI spend side by side.'],
-     ['See what each team needs, without chasing','The Engine shows how each team works with AI and flags where people are stuck, with a brief on the blocker.'],
+     ['See what each team needs, without chasing','The Engine shows how each team works with AI and flags where people are stuck.'],
      ['Back your AI Champions with tested playbooks','Each Champion gets the next move for their team, built on what worked in real Mindstone programs, like a 30-minute coaching session.'],
-     ['Decide where to invest next, analysis done','Next actions arrive ranked by value against your goals. You choose what to back. Nudges and Champions carry it into the work.']]}}};
+     ['Decide where to invest next, with the analysis done','Suggested next actions arrive tied to your goals. You choose what to back. Nudges and Champions carry it into the work.']]}}};
 
 /* How it works: per-direction head (same for A/B/C) and steps; screen 1 becomes the baseline */
 ['m','i','c','o'].forEach(d=>{HOW_COPY[d].head=[0,1,2].map(()=>CV.how[d].h);HOW_COPY[d].steps=CV.how[d].st;
@@ -3824,29 +3858,29 @@ HOW_V.acc=()=>`<div class="hv hv-ch">${av('lead')}<div><b>Baseline set</b><span>
 
 /* Credibility band */
 ['m','i','c','o'].forEach(d=>{PROOF_COPY.head[d]=CV.proof[d]});
-PROOF_COPY.kicker='Why it works';
+PROOF_COPY.kicker='Where it comes from';PROOF_COPY.resultsNote='Figures from Mindstone coaching and AI Champion programs, before the Engine.';
 
 /* FAQ: shared answers (m wording), per-direction overrides from copy_v2 */
-FAQ_COPY.head={m:'Questions to ask before you start.',i:'Questions to ask before you start.',c:'Questions to ask before you start.',o:'Questions to ask before you start.'};
-FAQ_COPY.sub='Anything else? Ask us when you register.';
+FAQ_COPY.head={m:'What leaders ask us first.',i:'What leaders ask us first.',c:'What leaders ask us first.',o:'What leaders ask us first.'};
+FAQ_COPY.sub='Anything else? Your transformation partner will walk you through it.';
 FAQ_COPY.order=['roi','data','who','tools','setup','build'];
 FAQ_COPY.items={
  roi:{q:'How do you prove ROI?',a:'A Mindstone transformation partner maps your baseline against goals you already report. The Engine then tracks each team’s AI use, estimated time saved and AI spend, and progress on those goals. You see value created set against what AI costs, measured from a real starting point.'},
- data:{q:'Can Mindstone read our people’s conversations?',a:'Prompts, replies and tool calls are read and kept only by a small program, the collector, that runs in your own cloud. You hold its keys and storage, and conversations are encrypted with a key Mindstone never receives. Our dashboard gets usage figures: counts, costs, tokens, estimated time saved.'},
- who:{q:'Who in our company sees individual data?',a:'Leaders see everyone’s AI usage by name. AI Champions see only their own teams. Admins manage the directory but don’t see per-person usage. Each person’s learning tips are seen only by them.'},
+ data:{q:'Can Mindstone read our people’s conversations?',a:'Prompts and replies are stored by the collector, software that runs in your own cloud. You hold its keys and storage, and conversations are encrypted with a key Mindstone never receives. Mindstone sees usage figures: activity, cost, estimated time saved, and the names of tools and skills used. The one exception is success stories, which share filtered text and can be turned off.'},
+ who:{q:'Who in our company sees individual data?',a:'Leaders see everyone’s AI usage by name. AI Champions see only their own teams. Admins manage the directory but don’t see per-person usage. Only the person sees their own learning tips.'},
  tools:{q:'Which AI tools does it work with?',a:'Claude (Claude Cowork), ChatGPT (ChatGPT Work and Codex), Microsoft 365 Copilot, and Rebel, Mindstone’s own AI workspace. Your admins connect each one. Copilot connects through your own Microsoft Entra app, with nothing installed on people’s computers.'},
- setup:{q:'What does setup involve?',a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then helps read the signals and prepare leadership reviews, until you run it yourselves.'},
+ setup:{q:'What happens when we start a free trial?',a:'You fill in a short form. A named Mindstone transformation partner then sets it up with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then helps read the signals and prepare leadership reviews, until you run it yourselves.'},
  build:{q:'Why not build it in-house?',a:'You could count usage. Proving ROI also needs a baseline, a collector that keeps conversations in your environment, and a model of what real progress looks like. The Engine brings all three, built on what Mindstone learned coaching 10,000+ professionals, plus a partner to set it up.'}};
 FAQ_COPY.dir={m:{},
- i:{roi:{a:'Your transformation partner maps a baseline against goals you already report. The Engine tracks AI use, estimated time saved and AI spend per team, and progress on each goal. Because next steps are ranked by value against those goals, you can see which interventions moved the numbers.'},
-    data:{a:'Prompts, replies and tool calls stay in a small program, the collector, that runs in your own cloud. You hold its keys and storage, and conversations are encrypted with a key Mindstone never receives. Nudges are built there. Our dashboard gets usage figures: counts, costs, estimated time saved.'},
+ i:{roi:{a:'Your transformation partner maps a baseline against goals you already report. The Engine tracks AI use, estimated time saved and AI spend per team, and progress on each goal. You see each team’s numbers before and after the Engine steps in, so you can judge which interventions worked.'},
+    data:{a:'Prompts and replies are stored by the collector, software that runs in your own cloud. You hold its keys and storage, and conversations are encrypted with a key Mindstone never receives. Mindstone sees usage figures: activity, cost, estimated time saved, and the names of tools and skills used. The one exception is success stories, which share filtered text and can be turned off.'},
     setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then supports your Champions and workflow redesign, until you run it yourselves.'},
     build:{a:'A usage dashboard is the easy part. Knowing which intervention to run, for which team, and when, is the hard part. The Engine’s nudges, playbooks and rankings are built on what Mindstone learned coaching 10,000+ professionals, with a transformation partner to step in when a person is needed.'}},
  c:{roi:{a:'Your transformation partner maps a baseline against goals your leaders already report. The Engine tracks each team’s AI use, estimated time saved and AI spend, and progress on those goals. Every leader sees the same figures for their teams, so the case doesn’t rest on one person’s report.'},
     setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then helps prepare leadership reviews and supports Champions, until you run it yourselves.'},
-    build:{q:'Why not hire a Chief AI Officer?',a:'One hire has one calendar and can’t sit in every team. When they leave, much of the know-how leaves too. The Engine covers every team at once, every leader can use it, and the playbooks and progress stay in the system.'}},
+    build:{q:'Does this replace a Chief AI Officer?',a:'No. It gives whoever leads AI reach into every team at once. Every leader sees their own teams’ progress, and the playbooks and progress stay in the system when people move on.'}},
  o:{roi:{a:'Your transformation partner maps a baseline against goals you already report. The Engine tracks each team’s AI use, estimated time saved and AI spend, and progress on those goals. You walk into leadership reviews with figures you can trace, and the partner can help prepare them.'},
-    setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The goal is that you own it: the partner moves you toward running it yourselves.'},
+    setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then steps back as your team takes over.'},
     build:{a:'You could pull usage data together. You’d still need a baseline, a collector that keeps conversations in your environment, and the know-how to pick the right fix for each team. The Engine brings that, built on what Mindstone learned coaching 10,000+ professionals. You keep the decisions.'}}};
 
 /* Who it's for + stack */
@@ -3861,8 +3895,16 @@ FAQ_COPY.dir={m:{},
 ['m','i','c','o'].forEach(d=>{C5.close[d]=[0,1,2].map(()=>CV.close[d][0])});
 SEC.CLOSE=()=>`<section class="zs closer2">${SEL('close','Close')}<div class="in"><h2>${CV.close[dir][0]}</h2><p class="lds" style="margin-left:auto;margin-right:auto">${CV.close[dir][1]}</p><div style="margin-top:30px"><span class="btn2">Register for a free trial</span></div></div></section>`;
 
+/* part: zz_mcta.js */
+/* mobile: sign-up bar while the hero and close are out of view */
+addEventListener('scroll',()=>{let b=document.querySelector('.mcta');
+ if(!b){b=document.createElement('a');b.className='mcta';b.href='#';b.textContent='Register for a free trial';document.body.appendChild(b)}
+ const h=document.querySelector('.hero'),c=document.querySelector('.closer2'),H=innerHeight;
+ const off=x=>!x||(()=>{const r=x.getBoundingClientRect();return r.bottom<0||r.top>H})();
+ b.classList.toggle('on',off(h)&&off(c))},{passive:true});
+
 /* part: zz_order.js */
-ORDER=ARCH_ORDER.filter(n=>SEC[n]);
+ORDER=ARCH_ORDER.filter(n=>SEC[n]&&n!=='STACK');
 
 /* ---------- render ---------- */
 const dirsEl=document.getElementById('dirs'),desEl=document.getElementById('des'),board=document.getElementById('board');

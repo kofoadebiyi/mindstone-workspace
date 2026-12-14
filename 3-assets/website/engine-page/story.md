@@ -492,3 +492,25 @@ Changes:
 - New copy for Intervention, Chief AI Officer and Owner features. Hero and Measurement copy unchanged.
 - Gemini removed everywhere (not supported).
 - Next: QC agents reviewing copy, screens, design and facts; Sankey fix in progress.
+
+## Round 37: QC pass (14 Dec)
+Four QC agents with no prior context reviewed the page: copy, screens, design and facts. Reports are in the scratchpad qc/ folder.
+- Measurement B: tabbed list next to one stage, about 900px tall at 1440 instead of about 1,550px. The Sankey was rebuilt so labels stay readable at every width.
+- Copy:
+  - The Chief AI Officer FAQ no longer reads as "replace your Chief AI Officer".
+  - Credibility band claim stated once.
+  - Repeated "goals you already report" cut back.
+  - Clichés rewritten.
+  - Privacy answer in plain words, including the success-story exception.
+- Facts:
+  - "Ranked by value" softened to "suggested next actions".
+  - "Briefs the leader" softened to "flags it to the leader".
+  - Setup FAQ now matches the free trial: a short form, then a transformation partner sets it up.
+- Devolutions logo removed. Its contract prohibits use.
+- Design:
+  - AI stack section cut; it repeated How it works and the FAQ.
+  - Smaller section headings.
+  - One background tint, alternating sections.
+  - Single-column FAQ in A.
+  - Sign-up bar on mobile once the hero is out of view.
+- Open for Kofo or product: tips inside Claude/ChatGPT/Copilot vs email and Rebel; skill building and scheduling; Champion playbooks; QIMA/Memrise/Risk Ledger logo clearance; 10,000+ figure; Epignosis clearance.
