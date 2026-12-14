@@ -282,3 +282,16 @@ Kofo: round 21 copied the surface of the Mobbin examples and missed what makes t
   - idle licences
   - chasing reports and success stories
 - No invented numbers. Where Amplemarket would use a %, we use the before and after instead.
+
+## Round 23: written as if it were my own site
+Kofo: forget the rules and write it as I would for my own site.
+- I dropped the section subheads. Each one was a second headline the reader had to get through. Amplemarket and Apollo don't use them.
+- Titles are plain things a buyer would say or want, with no slogans. Each of A, B and C now has one clear device:
+  - A: what you get done ("Put a dollar figure on AI")
+  - B: the capability name plus what it tells you
+  - C: each leader with their own question ("For your CFO: what are we getting back?")
+- Bodies are one sentence about what you'll see, in the same voice as the concrete sections further down the page.
+- Noted but not changed, because they're outside the feature section:
+  - The Measurement page still includes the in-tool help section, which mixes Intervention into the Measurement test.
+  - "Measured against companies that have done this" goes against the "no peer comparison" guidance.
+  - "How it works" repeats the feature section using the same Finance example.
