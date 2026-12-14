@@ -1,9 +1,9 @@
 # Engine test: sections under the hero (pitches)
 
-Draft, 14 Dec 2026. Three options per section for Kofo to pick from. Rendered on `index.html` in this folder, with a direction switcher (Measurement, Intervention, Chief AI Officer, Owner) that swaps only the headlines.
+Draft, 14 Dec 2026. Three options per section for Kofo to pick from. Rendered on `index.html` in this folder (sections 1 to 3 tabs, plus the Full page tab), with a direction switcher that swaps only the headlines.
 
 ## Hero and design (settled)
-- **Hero:** locked to the hero board (`../hero-options/`), three options per direction. Sections sit under any of them; the board shows the direction's heroes above the sections.
+- **Hero:** locked: the Hero tab, three options per direction. Sections sit under any of them.
 - **Design:** every option comes in two looks. **B** is the Mindstone brand (Figtree, indigo and violet, motion wash), as on the hero board. **C** is Sully's homepage C system from the live test (te-c): ivory page, Newsreader serif headlines, navy bands, flat navy buttons, violet #6d28d9. In C, section 2 sits on a navy band and section 3 on stone, following te-c's rhythm. Both boards have a B/C switch. The C look departs from the brand rules in `art-direction.md` on purpose, because it has to match homepage C.
 
 ## Kofo's verdicts (14 Dec)

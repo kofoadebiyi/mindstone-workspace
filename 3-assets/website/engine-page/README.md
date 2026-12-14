@@ -1,9 +1,15 @@
-# Engine test: hero options
+# Engine test page
 
-Review board of above-the-fold heroes for the Transformation Engine page test. Open `index.html` in a browser (tabs: `#measure`, `#intervene`, `#caio`, `#owner`).
+One review board for the Transformation Engine page test: `index.html`. Open it in a browser.
+- **Tabs:** Full page (one hero and one option per section, stacked as one page, with pickers), Hero (three per direction), and sections 1 to 3 (three options each).
+- **Switches:** Direction (Measurement, Intervention, Chief AI Officer, Owner) and Design (B Mindstone brand, C navy and ivory for homepage C).
+- **Links:** `#page-m-b` means tab, direction, design. For example `#s2-i-c` is section 2, Intervention, C design.
+- Section pitches, what's built vs a bet, gaps and Kofo's verdicts: `story.md`.
+
+## Hero
 
 - **Moved from:** claude.ai artifact "Engine hero options", https://claude.ai/artifact/845y1m1rNGdmBEexHg4NwB (version 1797244808-8584, copied 14 Dec 2026). The repo copy is now the working source.
-- **Status:** locked set of heroes for the test (three per direction). B (Mindstone brand) and C (navy & ivory, homepage C) looks via the Design switch. Sections under the hero: `../section-options/`.
+- **Status:** locked set of heroes for the test (three per direction). B (Mindstone brand) and C (navy & ivory, homepage C) looks via the Design switch.
 - **Fixed on every option:** eyebrow "Transformation Engine by Mindstone", button "Register for a free trial", no product screen above the fold (words over a quiet motion background). Product views move to the sections below and use the fictional Tarrowline demo data, labelled as demo.
 
 ## Directions and picks
