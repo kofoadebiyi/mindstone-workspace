@@ -876,7 +876,7 @@ const show=()=>{
  dirs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.d===dir));
  document.body.classList.toggle('dc',des==='c');document.getElementById('des').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===des));
  const d=D.find(x=>x.id===cur);board.innerHTML=d?views.sec(d):views[cur]();HB.run();
- history.replaceState(null,'','#'+cur+'-'+dir+'-'+des)};
+ try{history.replaceState(null,'','#'+cur+'-'+dir+'-'+des)}catch(e){}};
 board.addEventListener('click',e=>{const b=e.target.closest('.pseg button');if(!b)return;const k=b.parentNode.dataset.k,v=b.dataset.v;if(k==='h')P.h[dir]=+v;else P[k]=v;const y=scrollY;show();scrollTo(0,y)});
 tabs.onclick=e=>{const b=e.target.closest('button');if(b){cur=b.dataset.id;show();scrollTo(0,0)}};
 document.getElementById('des').onclick=e=>{const b=e.target.closest('button');if(b){des=b.dataset.v;show()}};
