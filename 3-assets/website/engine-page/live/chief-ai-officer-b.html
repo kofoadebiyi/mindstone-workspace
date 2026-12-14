@@ -3015,6 +3015,20 @@ html.r39-lock{overflow:hidden}
 .dc .zs.pf .pf-st b{color:#fff}.dc .zs.pf .pf-st b em{color:#C4B5FD}
 .dc .zs.pf .pf-st span{color:#E9E3FF}
 
+.zs.film{padding:88px 72px 24px;background:#fff}
+.film .in{max-width:1120px;margin:0 auto}
+.film-hd{text-align:center;margin:0 auto 32px;max-width:760px}
+.film-hd h2{margin:0 0 10px}
+.film-hd .lds{margin:0 auto;color:#475569}
+.film-box{position:relative;border-radius:18px;overflow:hidden;background:#140f2e;box-shadow:0 30px 80px -30px rgba(46,16,101,.45),0 0 0 1px rgba(17,24,39,.06);aspect-ratio:16/9}
+.film-box video{display:block;width:100%;height:100%;object-fit:cover;background:#140f2e}
+.dc .zs.film{background:#FAF7F2}
+@media(max-width:760px){.zs.film{padding:56px 20px 8px}.film-hd{margin-bottom:20px}.film-box{border-radius:12px}}
+.film-play{position:absolute;left:50%;top:72%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:10px;padding:14px 22px 14px 18px;border:0;border-radius:999px;background:#fff;color:#2E1065;font-family:inherit;font-size:17px;font-weight:600;line-height:1;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .15s}
+.film-play:hover{transform:translate(-50%,-50%) scale(1.04)}
+.film-play:focus-visible{outline:3px solid #C4B5FD;outline-offset:3px}
+@media(max-width:760px){.film-play{top:74%;padding:10px 16px 10px 12px;font-size:14px}.film-play svg{width:20px;height:20px}}
+
 .prod .top,.prod .why2,.prod #dirs,.prod #des,.prod .xtag,.prod .demo,.prod .lab{display:none!important}
 .prod body{background:#fff}
 .prod .wrap#board{max-width:none!important;padding:0!important;margin:0!important}
@@ -5015,6 +5029,17 @@ RUN.howB=r=>A11Y_TABS(r,'.how-rail button','.how-fw',5000,(n,B)=>B.forEach((b,j)
 {const _s=RUN.howB;RUN.howB=r=>{_s(r);const fix=()=>r.querySelectorAll('.how-fw[inert]').forEach(p=>p.removeAttribute('inert'));fix();new MutationObserver(fix).observe(r,{subtree:true,attributes:true,attributeFilter:['inert']})}}
 /* mobile feature carousel: keyboard reachable */
 new MutationObserver(()=>document.querySelectorAll('.f7-trk:not([tabindex])').forEach(t=>{t.tabIndex=0;t.setAttribute('role','region');t.setAttribute('aria-label','Features')})).observe(document.body,{childList:true,subtree:true});
+
+/* part: zzz_film.js */
+/* r41: product film section, between the logo band and the features (Kofo, 14 Dec 2026).
+   Video and poster are served by mindstone.com from /assets/videos/. */
+const FILM={src:'/assets/videos/transformation-engine-film-v1.mp4',poster:'/assets/videos/transformation-engine-film-v1.jpg'};
+SEC.FILM=()=>`<section class="zs film" id="film"><div class="in">
+ <div class="film-hd"><h2>Watch the Engine at work.</h2><p class="lds">80 seconds, using a demo company’s data.</p></div>
+ <div class="film-box"><video playsinline preload="none" poster="${FILM.poster}" aria-label="Transformation Engine product film, 80 seconds, with captions"><source src="${FILM.src}" type="video/mp4"></video><button class="film-play" type="button" aria-label="Play the 80-second product film"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><span>Play the film</span></button></div>
+</div></section>`;
+{const i=ORDER.indexOf('BAND');ORDER.splice(i<0?0:i+1,0,'FILM');}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.film-play');if(!b)return;const v=b.parentNode.querySelector('video');v.controls=true;v.preload='auto';b.remove();v.play().catch(()=>{});try{window.posthog&&posthog.capture('engine_film_play',{page:location.pathname})}catch(_){}});
 
 /* part: _prod_part.js */
 /* production build: Measurement page with Kofo's section picks (14 Dec 2026) */
