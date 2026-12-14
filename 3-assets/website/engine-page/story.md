@@ -205,3 +205,12 @@ What changed
   - Rebel offering a teammate's skill in-tool, which is likely vision
 - Business results: the product links wins to numbers the customer owns. It does not measure them directly, and the copy says so.
 - All figures are fictional Tarrowline demo data.
+
+## Round 15 (14 Dec 2026): feature copy follows Kofo's Mobbin picks, checked for plain meaning
+
+**Compared with:** Dovetail "From noise to knowledge", Runway "Turn complexity into conviction", GitBook and Lattice (3 of the 7 picks could not be found in Mobbin).
+- **Headlines:** name the change Mindstone makes ("From … to …"). Kept short, and they build on the hero instead of repeating it.
+- **Line under the headline:** a reason to believe, such as "Worked out from the AI tools your teams already use". It no longer argues.
+- **Feature titles:** verb plus outcome. **Bodies:** use the product's real nouns (prompt, nudge, AI Champion, licence, workflow clinic).
+- **Plain-meaning check:** every line was read for "would a buyer get this on first read?" Example: "every person placed on a stage…" became "See how many people haven't started, are trying AI out, use it daily, or get measurable value from it."
+- Avoided Akai's "numbers you can put in front of a board" wording.
