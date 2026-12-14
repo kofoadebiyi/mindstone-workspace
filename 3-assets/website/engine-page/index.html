@@ -1108,6 +1108,43 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
  .f7 *{transition:none!important;animation:none!important}
 }
 
+/* round 12: phone carousel for features */
+.f7-mob{display:none}
+@media (max-width:900px){
+ .f7-dk{display:none!important}
+ .f7-mob{display:block;margin-top:32px}
+ .f7-trk{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--pad)*-1);padding:0 var(--pad);scroll-padding:0 var(--pad);overscroll-behavior-x:contain}
+ .f7-trk::-webkit-scrollbar{display:none}
+ .f7-sl{flex:0 0 84%;scroll-snap-align:start}
+ .f7-sl .f7-cv{aspect-ratio:auto;height:330px;min-height:0;padding:18px}
+ .f7-sl h3{margin-top:18px}
+ .f7-sl p{font-size:15.5px}
+ .f7-nav{display:flex;align-items:center;justify-content:space-between;margin-top:22px}
+ .f7-ct{font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mut)}.f7-ct b{color:var(--ink)}
+ .f7-dt{display:flex;gap:6px}.f7-dt i{width:7px;height:7px;border-radius:4px;background:#CBD5E1;cursor:pointer;transition:width .3s ease,background .3s}.f7-dt i.on{width:22px;background:var(--ink)}
+ .f7 .ctr{text-align:left}.f7 h2{margin-left:0}
+ .f7-see,.f7-act{width:100%}.f7-pr{width:100%}
+ .f7-tr{grid-template-columns:26px 1fr 72px}.f7-ln{width:72px}
+ .f7-q .typ{font-size:12.5px}
+}
+
+/* round 12: phone layouts for how-it-works and flow */
+.mob-only{display:none!important}
+@media (max-width:900px){
+ .dk-only{display:none!important}
+ .n5-hw4.mob-only,.n5-hw4,.n5-cards{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1);padding:0 var(--pad) 4px;scroll-padding:0 var(--pad);scrollbar-width:none;overscroll-behavior-x:contain}
+ .n5-hw4::-webkit-scrollbar,.n5-cards::-webkit-scrollbar{display:none}
+ .n5-hw4>*,.n5-cards>*{flex:0 0 84%;scroll-snap-align:start}
+ .n5-mo .n5-ml{display:none}
+ .n5-mo{margin-top:36px}
+ .n5-mo .xd-stage{height:470px}
+}
+
+.f7 .ctr .lds{margin-left:auto;margin-right:auto}
+@media (max-width:900px){.f7 .ctr .lds{margin-left:0}}
+.qf .xav{display:grid;place-items:center;line-height:1}
+@media (max-width:900px){.zs:not(.closer2) .ctr{text-align:left}.zs:not(.closer2) .ctr .lds,.zs:not(.closer2) .ctr h2{margin-left:0}}
+
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
 <div class="top">
@@ -1745,7 +1782,7 @@ const FR={
 const S3=()=>{const k=pk('how'),c=C5.how[dir][k],base=C5.how[dir][0],st=base.st,f=base.f;
  const hd=`<div class="k"><i></i>How it works</div><h2>${c.h}</h2>${LD(c.l)}`;
  if(k===0)return `<section class="zs dark">${SEL('how','How it works')}<div class="in">${hd}<div class="n5-hw4" data-run="field">${st.map(([t,p],i)=>`<div class="n5-card ${RV(i,.15)}">${FR[f[i]]()}<small>0${i+1}</small><b>${t}</b><p>${p}</p></div>`).join('')}</div></div></section>`;
- if(k===1)return `<section class="zs dark">${SEL('how','How it works')}<div class="in">${hd}<div class="n5-hws" data-run="hws"><div class="n5-list">${st.map(([t,p],i)=>`<button data-i="${i}"><span class="n5-pr"><i></i></span><small>0${i+1}</small><b>${t}</b><p>${p}</p></button>`).join('')}</div>
+ if(k===1)return `<section class="zs dark">${SEL('how','How it works')}<div class="in">${hd}<div class="n5-hw4 mob-only" data-run="field">${st.map(([t,p],i)=>`<div class="n5-card R">${FR[f[i]]()}<small>0${i+1}</small><b>${t}</b><p>${p}</p></div>`).join('')}</div><div class="n5-hws dk-only" data-run="hws"><div class="n5-list">${st.map(([t,p],i)=>`<button data-i="${i}"><span class="n5-pr"><i></i></span><small>0${i+1}</small><b>${t}</b><p>${p}</p></button>`).join('')}</div>
   <div class="n5-stage">${f.map((x,i)=>`<div class="n5-fw" data-i="${i}">${FR[x]()}</div>`).join('')}</div></div></div></section>`;
  return `<section class="zs n5-txt">${SEL('how','How it works')}<div class="in">${hd}<div class="n5-steps" data-run="field">${st.map(([t,p],i)=>`<div class="${RV(i,.15)}"><span>${i+1}</span><b>${t}</b><p>${p}</p></div>`).join('')}</div></div></section>`};
 
@@ -1809,10 +1846,19 @@ const F7C={
  o:{see:['See every team at once','One view of who is moving and who is stuck, ready to share with your CEO.'],
     prove:['Show what AI is worth','The return on every AI tool, ready for your next board update.'],
     act:['Get teams moving','Help reaches people inside their AI tools, and coaches go where they’re needed. You don’t have to chase anyone.']}};
-const F7H={m:['Measure what AI changes.','Know what AI is doing for you.','From AI use to business results.'],
- i:['Step in before a team stalls.','Find the stuck team. Send the help.','Keep every team moving.'],
- c:['A Chief AI Officer’s work, done every week.','Everything an AI leader would track and do.','Run AI change like any other function.'],
- o:['Lead AI with evidence.','Everything you’re asked about AI, answered.','See every team. Get them all moving.']};
+const F7H={
+ m:[['See what AI changed in every team.','The Engine reads activity from the AI tools your teams use and ties it to the goals each team already has.'],
+    ['Business impact, team by team.','The Engine links AI activity to the results each team is working on, then helps the teams that are behind.'],
+    ['From usage to impact.','See where AI is changing the work, put a value on it, and help the teams that are behind.']],
+ i:[['It watches the work, then acts on it.','The Engine spots where AI change has stalled and sends help to the people involved, inside the AI tools they use.'],
+    ['How the system drives AI change.','It finds the teams that are stuck, helps them inside their work and tracks what that help returns.'],
+    ['Where the return comes from.','The Engine finds where AI change has stalled, helps people past it inside their work and shows what each step returns.']],
+ c:[['Everything a Chief AI Officer does, every week.','Track every team, report the return and get help to the people who need it.'],
+    ['What’s in the box.','The three jobs a Chief AI Officer spends the week on, handled by the Engine.'],
+    ['The work of the role, running every week.','Tracking, reporting and coaching, the way a Chief AI Officer would do them.']],
+ o:[['Everything your next AI update needs.','Where each team stands, what AI has returned and the help already on its way.'],
+    ['Know what each team needs.','See who is stuck and what will help, then send that help from the same place.'],
+    ['The evidence, kept current.','Progress for every team, the return on every tool and help sent where the numbers point.']]};
 
 const LN=(v,c)=>{const P=v.map((y,i)=>[i/(v.length-1)*116+2,26-y*22]);return `<svg class="f7-ln" viewBox="0 0 120 30" preserveAspectRatio="none"><path pathLength="1" d="${smooth(P)}" stroke="${c}"/></svg>`};
 const V7={
@@ -1825,12 +1871,13 @@ const V7={
   <div class="f7-ui f7-sg"><span class="m">M</span><p>Priya’s reconciliation skill does this in one step.</p><span class="f7-go">Run it</span></div>
   <div class="f7-lnk"></div><div class="f7-ui f7-pp">${av('coach')}<p><b>Nina, coach</b>Booked with Finance · Thu</p></div></div>`};
 const F7CV=(f)=>`<div class="f7-cv f7-${f}c">${V7[f]()}</div>`;
-const FEAT=()=>{const k=pk('feat'),h=F7H[dir][k],O=F7O[dir],C=F7C[dir];
- const hd=`<h2>${h}</h2>`;
- if(k===0)return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div><div class="f7-3">${O.map(f=>`<div class="f7-card" data-run="f7">${F7CV(f)}<h3>${C[f][0]}</h3><p>${C[f][1]}</p></div>`).join('')}</div></div></section>`;
- if(k===1)return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div><div class="f7-ac" data-run="f7a"><div class="f7-ls">${O.map((f,i)=>`<button data-i="${i}"><h3>${C[f][0]}</h3><p>${C[f][1]}</p><i><b></b></i></button>`).join('')}</div>
+const F7M=(O,C)=>`<div class="f7-mob" data-run="f7m"><div class="f7-trk">${O.map((f,i)=>`<div class="f7-sl" data-i="${i}">${F7CV(f)}<h3>${C[f][0]}</h3><p>${C[f][1]}</p></div>`).join('')}</div><div class="f7-nav"><span class="f7-ct"><b>1</b> / ${O.length}</span><span class="f7-dt">${O.map((f,i)=>`<i data-i="${i}"></i>`).join('')}</span></div></div>`;
+const FEAT=()=>{const k=pk('feat'),[h,l]=F7H[dir][k],O=F7O[dir],C=F7C[dir];
+ const hd=`<h2>${h}</h2>${LD(l)}`,M=F7M(O,C);
+ if(k===0)return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div>${M}<div class="f7-3 f7-dk">${O.map(f=>`<div class="f7-card" data-run="f7">${F7CV(f)}<h3>${C[f][0]}</h3><p>${C[f][1]}</p></div>`).join('')}</div></div></section>`;
+ if(k===1)return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div>${M}<div class="f7-ac f7-dk" data-run="f7a"><div class="f7-ls">${O.map((f,i)=>`<button data-i="${i}"><h3>${C[f][0]}</h3><p>${C[f][1]}</p><i><b></b></i></button>`).join('')}</div>
   <div class="f7-stg">${O.map((f,i)=>`<div class="f7-sv" data-i="${i}">${F7CV(f)}</div>`).join('')}</div></div></div></section>`;
- return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div><div class="f7-bn">${O.map((f,i)=>`<div class="f7-card ${i===0?'wide':''}" data-run="f7">${F7CV(f)}<div class="f7-tx"><h3>${C[f][0]}</h3><p>${C[f][1]}</p></div></div>`).join('')}</div></div></section>`};
+ return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div>${M}<div class="f7-bn f7-dk">${O.map((f,i)=>`<div class="f7-card ${i===0?'wide':''}" data-run="f7">${F7CV(f)}<div class="f7-tx"><h3>${C[f][0]}</h3><p>${C[f][1]}</p></div></div>`).join('')}</div></div></section>`};
 const f7play=el=>{el.classList.remove('go');void el.offsetWidth;el.classList.add('go');const g=GEN;
  el.querySelectorAll('.cu').forEach(n=>{const to=+n.dataset.to;if(RM){n.textContent=to.toFixed(1);return}n.textContent='0.0';TO(()=>{const t0=performance.now();const f=t=>{if(g!==GEN)return;const k=Math.min(1,(t-t0)/1400);n.textContent=(to*(1-Math.pow(1-k,3))).toFixed(1);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)},500)});
  el.querySelectorAll('.typ').forEach(n=>{const s=n.dataset.t;if(RM){n.textContent=s;return}n.textContent='';let j=0;const st=()=>{if(g!==GEN)return;n.textContent=s.slice(0,++j);if(j<s.length)TO(st,38)};TO(st,500)})};
@@ -1851,6 +1898,10 @@ const RUN={
   I.forEach((b,j)=>b.onclick=()=>{auto=false;set(j)});set(RM?3:0)},
  mdi(){},
  f7(r){f7play(r)},
+ f7m(r){const T=r.querySelector('.f7-trk'),S=[...r.querySelectorAll('.f7-sl')],D=[...r.querySelectorAll('.f7-dt i')],ct=r.querySelector('.f7-ct b'),seen=new Set();
+  const set=n=>{D.forEach((d,j)=>d.classList.toggle('on',j===n));ct.textContent=n+1;if(!seen.has(n)){seen.add(n);f7play(S[n])}};
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio>.6)set(+e.target.dataset.i)}),{root:T,threshold:[.6]});S.forEach(x=>io.observe(x));OBS.push(io);
+  D.forEach((d,j)=>d.onclick=()=>T.scrollTo({left:S[j].offsetLeft-S[0].offsetLeft,behavior:RM?'auto':'smooth'}));set(0)},
  f7a(r){const B=[...r.querySelectorAll('.f7-ls button')],P=[...r.querySelectorAll('.f7-sv')];let k=0,auto=!RM;
   const set=n=>{k=n;B.forEach((b,j)=>{b.classList.toggle('on',j===n);b.classList.toggle('hold',!auto)});P.forEach((p,j)=>{p.classList.toggle('on',j===n);if(j!==n)p.classList.remove('go')});f7play(P[n]);
    if(auto)TO(()=>{if(auto&&k===n)set((n+1)%B.length)},7000)};

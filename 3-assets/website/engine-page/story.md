@@ -158,3 +158,22 @@ What changed
 Open
 - Kofo's 7 Mobbin picks are still unseen. They need screenshots or site names.
 - Feature "Act" and the "in the flow of work" section still overlap.
+
+## Round 12: feature headlines follow the hero; phone layouts (14 Dec 2026)
+
+Kofo's feedback:
+- The feature section had a headline but no subhead, and it didn't carry on from the hero.
+- Some headlines read as random, for example "Find the stuck team. Send the help."
+- Phone views were hard to follow, especially the stacked feature section.
+
+What changed
+- Each feature headline and subhead is written to follow its own hero (12 pairs). Examples:
+  - Hero "Your Chief AI Officer in a box." → "What’s in the box." / "The three jobs a Chief AI Officer spends the week on, handled by the Engine."
+  - Hero "The system for driving AI change and ROI" → "How the system drives AI change." / "It finds the teams that are stuck, helps them inside their work and tracks what that help returns."
+  - Hero "Find out which teams need what to make AI pay off." → "Know what each team needs." / "See who is stuck and what will help, then send that help from the same place."
+- Phone layouts:
+  - Mobbin only captures sites at desktop width, so their phone layouts can't be studied there. The desktop examples (Figma "1/4", Cash App, TIDAL, Sketch) use a swipeable row of cards with the next card peeking in.
+  - The features are now one swipe row on phones in A, B and C: each card keeps its visual with its title, with a "1 / 3" counter and dots. The B list-plus-stage, which stacked badly, is desktop only.
+  - How it works and the help cards are also swipe rows, and the page is about a quarter shorter.
+  - The avatar strip in "in the flow of work" is hidden on phones, and the assistant window is shorter.
+  - Section headlines are left-aligned on phones, except the closing section.
