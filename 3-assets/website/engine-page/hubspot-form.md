@@ -1,6 +1,6 @@
 # HubSpot form for the Transformation Engine page
 
-The page's "Register for a free trial" and "Book a walkthrough" forms post to HubSpot (portal 146597480) through the standard form-submission endpoint. They use one HubSpot form. Its GUID goes in one place: `R39_HS.form` in the page build (parts/zz_r39.js). Until that's set, the forms validate and say thanks but send nothing.
+The page's "Register for a free trial" and "Book a walkthrough" forms post to HubSpot (portal 146597480) through the standard form-submission endpoint. They use one HubSpot form. Its GUID goes in one place: `R39_HS.form` in the page build (parts/zz_r39.js). **Status (14 Dec 2026):** created and published. Form ID `b2c3f171-cdff-4695-8517-b100b19b4223`, wired into `R39_HS.form`. All 13 fields are on it (5 visible and required, 8 hidden). Consent is off and no notification recipients are set yet.
 
 The Claude HubSpot connector can read forms but can't create them, so this form needs to be made in HubSpot (Marketing → Forms → Create form → Embedded form). It takes about 3 minutes.
 

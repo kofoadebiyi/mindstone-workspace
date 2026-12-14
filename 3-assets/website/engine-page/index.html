@@ -4899,7 +4899,7 @@ const R39_FORM=m=>{const M=R39_MODE[m];return `<div class="r39-fh"><small>${M.k}
 
 
 /* ---------- HubSpot: portal 146597480. Set R39_HS.form to the new form's GUID (spec: hubspot-form.md). Empty = nothing is sent. ---------- */
-const R39_HS={portal:'146597480',form:'',sendTools:false,
+const R39_HS={portal:'146597480',form:'b2c3f171-cdff-4695-8517-b100b19b4223',sendTools:false,
  payload(d,mode){const F=[],add=(n,v)=>{if(v!==undefined&&v!==null&&String(v).trim()!=='')F.push({objectTypeId:'0-1',name:n,value:String(v).trim()})};
   add('firstname',d.first);add('lastname',d.last);add('email',d.email);add('company',d.company);add('jobtitle',d.title);
   if(d.size&&d.size!=='under-100')add('numemployees',d.size);
