@@ -239,3 +239,10 @@ Kofo: intervention is the system acting like an agent inside the AI tools people
 - New blockers visual: what is holding a team back, each blocker tagged "Mindstone helps in the tool" or "Needs a leader".
 - A: Unblock AI change where the work happens. B: An agent for AI change, working across every team. C: Help for everyone who makes AI work.
 - Vision vs built: blocker diagnosis and in-tool skill or idea delivery are vision (framework doc); prompt suggestions in Rebel are built.
+
+## Round 19 (14 Dec 2026): Measurement copy leads with value
+
+Kofo: "A live view of how AI is changing your work" and "See how well people use AI" do not say how this helps a new head of AI. "Quality of use" is not a feature. Benchmarks: Dovetail (title = the job, body = how the feature does it), Calendly (feature plus the value).
+- A: From AI guesswork to a clear plan of action. Focus your AI program / Make the change stick / Prove the return / Tie AI to business goals.
+- B: AI measurement that tells you what to do next. Capability names with the value in the body.
+- C: The numbers every leader asks you for. CEO, CFO, operations leaders, team leads.
