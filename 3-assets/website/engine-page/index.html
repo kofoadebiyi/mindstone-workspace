@@ -1482,6 +1482,53 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .mgg-c .c4 .mg-chat.sm{width:auto;margin-right:22px}
 .mgg-c .mg-pr .pl{font-size:10.5px;padding:3px 8px}
 .mgg-c .c2 .mg-t,.mgg-c .c3 .mg-t,.mgg-c .c4 .mg-t{min-height:134px;box-sizing:border-box}
+/* r28 adoption + fluency */
+.ad-k{width:100%;max-width:640px}
+.ad-tb .hd,.ad-tb .rw{display:grid;grid-template-columns:118px 52px 1fr 62px;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #F1F5F9;font-size:12.5px}
+.ad-tb .hd{font-size:11px;color:#94A3B8;font-weight:600;padding-top:2px}
+.ad-tb .rw b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ad-tb .rw.hl{background:#FFFBEB;margin:0 -10px;padding-left:10px;padding-right:10px;border-radius:8px;border-color:transparent}
+.ad-tb .rw.ocx{border-bottom:0;color:#64748B}.ad-tb .rw.ocx b{font-weight:500;color:#64748B}
+.ad-ac{color:#94A3B8;font-weight:500}
+.ad-cf{font-weight:700;color:#0F172A}.ad-cf em{font-style:normal;color:#94A3B8;font-weight:500;font-size:11px}
+.ad-bar{display:flex;height:20px;border-radius:6px;overflow:hidden;gap:2px;width:100%}
+.ad-bar i{display:flex;align-items:center;justify-content:center;font:600 10px Figtree,sans-serif;font-style:normal;color:#1E1B4B;min-width:0}
+.ad-bar.dash{outline:1.5px dashed #A5B4FC;outline-offset:2px;opacity:.55}
+.ad-lg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:11px;color:#64748B}.ad-lg i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}
+.ad-note{margin-top:12px;background:#FFFBEB;border:1px solid #FDE68A;border-radius:10px;padding:9px 12px;font-size:12.5px;color:#78350F}
+.ad-wk{display:flex;gap:8px;align-items:flex-end;height:150px;margin-top:14px}
+.ad-wk>div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;position:relative;padding-bottom:16px}
+.ad-wk>div i{display:block;border-radius:3px}.ad-wk small{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:10px;color:#94A3B8}
+.ad-st{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.ad-st>div{background:#F8FAFC;border:1px solid #EEF2F7;border-radius:10px;padding:9px 11px}
+.ad-st span{display:block;font-size:11px;color:#64748B}.ad-st b{font-size:17px;letter-spacing:-.01em}.ad-st em{font-style:normal;font-size:11px;color:#16A34A;font-weight:600;margin-left:6px}
+.ad-st.c{grid-template-columns:1fr 1fr}
+.ad-cc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(400px,84%);background:#fff;border:1px solid #E8EDF5;border-radius:18px;padding:18px 20px;box-shadow:0 24px 48px -24px rgba(15,23,42,.35)}
+.ad-cc small{font-size:12px;color:#64748B}
+.ad-vs{display:grid;grid-template-columns:1fr 1.5fr;gap:14px;margin:10px 0 14px}.ad-vs span{display:block;font-size:11.5px;color:#64748B;line-height:1.3}.ad-vs b{font-size:34px;letter-spacing:-.03em;color:#4338CA}
+.ad-vs .mu b{color:#CBD5E1;text-decoration:line-through;text-decoration-thickness:2px}
+.ad-cc.sm{width:min(360px,80%);padding:8px 18px 14px}.ad-cc.sm .ad-wk{height:130px}
+.mg-chip.dsh{border:1.5px dashed #A5B4FC;background:#F8FAFF;color:#4338CA}
+.mg-ca .q1{left:5%;top:16%}.mg-ca .q2{right:5%;bottom:20%}.mg-ca .q3{left:8%;bottom:12%}.mg-ca .mg-cur{left:auto;right:16%;top:24%}
+.mg-cs2 .q4{left:4%;top:8%}.mg-cs2 .q5{right:4%;top:36%}.mg-cs2 .q6{left:6%;bottom:8%}
+.mgg-b .mg-v{min-height:330px}
+.mg-win .ad-tb .hd,.mg-win .ad-tb .rw{grid-template-columns:130px 54px 300px 70px}
+.mg-win .ad-wk{height:120px;max-width:320px}
+.f7-mob .ad-tb .hd,.f7-mob .ad-tb .rw{grid-template-columns:76px 34px 1fr}.f7-mob .ad-tb .hd span:nth-child(4),.f7-mob .ad-cf{display:none}
+.f7-mob .ad-lg,.f7-mob .ad-tb .rw:nth-child(n+5){display:none}
+.mgg-a .c1 .mg-v,.mgg-a .c2 .mg-v{min-height:520px}
+.ad-vs .mu b{color:#94A3B8;text-decoration:none}
+.mg-win .ad-tb .hd,.mg-win .ad-tb .rw{grid-template-columns:120px 46px 240px 60px}
+.ad-mini{position:absolute;left:50%;top:calc(50% - 300px);transform:translateX(-50%);width:min(330px,72%);background:#fff;border:1px solid #E8EDF5;border-radius:14px;padding:12px 14px;box-shadow:0 18px 36px -22px rgba(15,23,42,.3);opacity:.9}
+.ad-mini small{font-size:11px;color:#94A3B8}.ad-mini>div{display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:center;margin-top:7px;font-size:11.5px}.ad-mini b{font-weight:600}.ad-mini .ad-bar{height:12px}.ad-mini .ad-bar i{font-size:0}
+.mg-ca .q1{left:4%;top:calc(50% - 128px)}.mg-ca .q2{right:4%;top:calc(50% + 112px);bottom:auto}.mg-ca .q3{left:7%;top:calc(50% + 160px);bottom:auto}.mg-ca .mg-cur{right:12%;top:calc(50% - 120px)}
+.mg-ca .ad-cc{top:56%}.mg-ca .ad-mini{top:calc(56% - 300px)}.mg-ca .q1{top:calc(56% - 128px)}.mg-ca .q2{top:calc(56% + 112px)}.mg-ca .q3{top:calc(56% + 160px)}
+.f7-mob .ad-bar i{font-size:0}
+.f7-mob .ad-tb .hd,.f7-mob .ad-tb .rw,.f7-mob .mg-win .ad-tb .hd,.f7-mob .mg-win .ad-tb .rw{grid-template-columns:92px 1fr;gap:10px}
+.f7-mob .ad-tb .hd span:nth-child(2),.f7-mob .ad-tb .hd span:nth-child(4),.f7-mob .ad-ac{display:none}
+.f7-mob .ad-mini,.f7-mob .mg-ca .q3{display:none}
+.f7-mob .mg-ca .ad-cc{top:50%}.f7-mob .mg-ca .q1{top:5%;left:4%}.f7-mob .mg-ca .q2{top:auto;bottom:5%;right:4%}
+.f7-mob .ad-vs{grid-template-columns:1fr 1fr}.f7-mob .ad-vs b{font-size:26px}
 
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
@@ -2370,15 +2417,37 @@ V8.cImp=()=>`<div class="mg-col mg-ci"><div class="mg-big"><small>Back each mont
 V8.cNud=()=>`<div class="mg-col mg-cn"><div class="mg-chat"><div class="u">Match these bank lines to the ledger</div><div class="mg-nd"><div class="h">${MK9}<span>Mindstone</span></div><p>Priya built a skill that does this in one step.</p><div class="bt"><span class="g">Not now</span><span>Use skill</span></div></div></div>${CUR('Felix')}<div class="mg-row"><span class="mg-chip g p7">✓ 212 lines matched in 4 minutes</span><span class="mg-chip p8">Skill now used by 10 people</span></div></div>`;
 /* C: cropped app windows */
 const WIN=(nav,body,cls='')=>`<div class="mg-win ${cls}"><div class="mg-wt"><i></i><i></i><i></i></div><div class="mg-wb">${nav?`<div class="mg-nav">${nav.map((n,i)=>`<span class="${i===0?'on':''}">${n}</span>`).join('')}</div>`:''}<div class="mg-main">${body}</div></div></div>`;
-V8.aTeams=()=>WIN(['Overview','Teams','Workflows','Nudges','Reports'],`<div class="mg-h"><b>Teams</b><span>Last 30 days</span></div><div class="mg-tb"><div class="hd"><span>Team</span><span>Active</span><span>How they use AI</span><span>Back / month</span></div>
- ${[['Finance',93,[30,40,30],'$16,600'],['Sales',81,[45,40,15],'$9,200'],['Marketing',72,[50,38,12],'$7,400'],['Support',64,[60,32,8],'$5,100'],['Legal',38,[80,18,2],'$900']].map(([t,a,m,r],i)=>`<div class="rw" style="--i:${i}"><b>${t}</b><span class="ac"><i><em style="width:${a}%"></em></i>${a}%</span><span class="mx">${m.map((w,j)=>`<i class="m${j}" style="width:${w}%"></i>`).join('')}</span><span class="rt">${r}</span></div>`).join('')}</div>
- <div class="mg-lg"><span><i class="m0"></i>Quick questions</span><span><i class="m1"></i>Thinking with it</span><span><i class="m2"></i>Whole tasks</span></div>`,'wide');
 V8.aFlu=()=>WIN(null,`<div class="mg-h"><b>Finance · 14 people</b></div>${[['priya','Hands it whole tasks','m2'],['mkt','Drafts and thinks with it','m1'],['fin','Asks it quick questions','m0'],['cs','Asks it quick questions','m0']].map(([p,t,c])=>`<div class="mg-pr">${av(p)}<b>${PE[p][0]}</b><span class="pl ${c}">${t}</span></div>`).join('')}`);
 V8.aImp=()=>WIN(null,`<div class="mg-h"><b>Month-end close</b><span>Cost per month</span></div><div class="mg-bb"><div><small>Before</small><i style="height:100%" class="o"></i><b>$41,200</b></div><div><small>Now</small><i style="height:60%"></i><b>$24,600</b></div></div><div class="mg-ret">$16,600 back each month</div>`);
 V8.aNud=()=>WIN(null,`<div class="mg-h"><b>Claude</b></div><div class="mg-chat sm"><div class="u">Match these bank lines to the ledger</div><div class="mg-nd"><div class="h">${MK9}<span>Mindstone</span></div><p>Priya built a skill that does this in one step.</p><div class="bt"><span class="g">Not now</span><span>Use skill</span></div></div></div>`);
-const MG={a:[['worth','Put a dollar figure on AI','What each workflow costs now, in people’s time and AI spend, next to what it cost before.'],['usage','See where AI is taking hold','Every team and every AI tool in one view. Spot who’s active and who hasn’t started.'],['depth','Know who’s getting real value','Some people hand AI whole tasks. Others only ask it quick questions. You’ll see which is which.'],['nudge','Help people right where they work','When someone could work smarter, a nudge appears in the AI tool they already use.']],
- b:[['cNud','Help people right where they work','When someone could work smarter, a nudge appears in the AI tool they already use.'],['cUse','See where AI is taking hold','Every team, every AI tool, every week.'],['cFlu','Know who’s getting real value','From quick questions to whole tasks handed over.'],['cImp','Put a dollar figure on AI','What changed work saves, linked to the goals you already track.']],
- c:[['aTeams','See where AI is taking hold, and what it’s worth','Every team in one view: who’s active, how they use AI, and what it gives back each month.'],['aFlu','Know who’s getting real value','See who hands AI whole tasks and who is still at quick questions.'],['aImp','Put a dollar figure on AI','Cost before and now, for every workflow.'],['aNud','Help people where they work','A nudge in the AI tool they already use.']]};
+
+/* r28: adoption and fluency */
+const SG5=[['Non-use','#E2E8F0'],['Search engine replacement','#C7D2FE'],['Thought partner','#A5B4FC'],['Teammate','#818CF8'],['Operating system','#6366F1']];
+const TM5=[['Customer Success',100,[0,60,13,20,7],3.4],['Finance',93,[7,21,29,29,14],3.9],['Sales',88,[12,44,26,14,4],3.1],['Marketing',72,[28,38,20,10,4],2.8],['Legal',41,[59,30,8,3,0],2.2]];
+const OC5=[15,38,27,15,5];
+const SBAR=(m,cls='')=>`<span class="ad-bar ${cls}">${m.map((w,j)=>w?`<i style="width:${w}%;background:${SG5[j][1]}">${w>=18?w+'%':''}</i>`:'').join('')}</span>`;
+const SLEG=(n=5)=>`<div class="ad-lg">${SG5.slice(0,n).map(([t,c])=>`<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>`;
+const WKS=[[30,42,18,8,2],[26,42,20,10,2],[22,40,22,12,4],[18,38,24,14,6],[14,34,26,18,8],[12,30,28,20,10],[8,26,28,24,14],[7,21,29,29,14]];
+const WCOL=()=>`<div class="ad-wk">${WKS.map((m,i)=>`<div style="--i:${i}">${[...m].reverse().map((w,j)=>`<i style="height:${w}%;background:${SG5[4-j][1]}"></i>`).join('')}<small>W${i+1}</small></div>`).join('')}</div>`;
+V8.adopt=()=>`<div class="f9-k ad-k">${H9('','How each team uses AI','Last 28 days · one stage per person')}
+ <div class="ad-tb"><div class="hd"><span>Team</span><span>Active</span><span>How they use it</span><span>Confidence</span></div>
+ ${TM5.map(([t,a,m,c],i)=>`<div class="rw${i===0?' hl':''}" style="--i:${i}"><b>${t}</b><span class="ad-ac">${a}%</span>${SBAR(m)}<span class="ad-cf">${c.toFixed(1)}<em>/5</em></span></div>`).join('')}
+ <div class="rw ocx"><b>Other companies</b><span class="ad-ac">81%</span>${SBAR(OC5,'dash')}<span class="ad-cf">3.2<em>/5</em></span></div></div>
+ ${SLEG()}<div class="ad-note"><b>Customer Success:</b> everyone is active, but 60% still use AI like a search engine.</div></div>`;
+V8.stick=()=>`<div class="f9-k ad-k">${H9('','Finance, week by week','14 people · last 8 weeks')}${WCOL()}
+ <div class="ad-st">${[['Active every week','12 of 14'],['Skills reused','38','▲ 11'],['Automations running weekly','9','▲ 3'],['Prompt quality','3.8','▲ 0.6']].map(([t,v,d])=>`<div><span>${t}</span><b>${v}${d?`<em>${d}</em>`:''}</b></div>`).join('')}</div></div>`;
+V8.cAdopt=()=>`<div class="mg-col mg-ca"><div class="ad-mini"><small>Other teams</small>${TM5.slice(1,4).map(([t,a,m])=>`<div><b>${t}</b>${SBAR(m)}</div>`).join('')}</div><div class="ad-cc"><small>Customer Success · 15 people</small>
+ <div class="ad-vs"><div class="mu"><span>Active</span><b>100%</b></div><div><span>Using AI as a teammate or more</span><b>27%</b></div></div>${SBAR(TM5[0][2])}</div>
+ <span class="mg-chip q1"><i style="background:#C7D2FE"></i>60% use it like a search engine</span><span class="mg-chip q2">Confidence <b>3.4 / 5</b></span><span class="mg-chip dsh q3">Other companies <b>20%</b></span></div>`;
+V8.cStick=()=>`<div class="mg-col mg-cs2"><div class="ad-cc sm">${WCOL()}</div>
+ <span class="mg-chip g q4">12 of 14 active every week</span><span class="mg-chip q5">Skill reused <b>38 times</b></span><span class="mg-chip q6">Automation runs every Monday</span></div>`;
+V8.aTeams=()=>WIN(['Overview','Teams','Workflows','Nudges','Reports'],`<div class="mg-h"><b>Teams</b><span>Last 28 days</span></div><div class="ad-tb wide"><div class="hd"><span>Team</span><span>Active</span><span>How they use it</span><span>Confidence</span></div>
+ ${TM5.map(([t,a,m,c],i)=>`<div class="rw${i===0?' hl':''}" style="--i:${i}"><b>${t}</b><span class="ad-ac">${a}%</span>${SBAR(m)}<span class="ad-cf">${c.toFixed(1)}<em>/5</em></span></div>`).join('')}
+ <div class="rw ocx"><b>Other companies</b><span class="ad-ac">81%</span>${SBAR(OC5,'dash')}<span class="ad-cf">3.2<em>/5</em></span></div></div>${SLEG()}`,'wide');
+V8.aStick=()=>WIN(null,`<div class="mg-h"><b>Finance · last 8 weeks</b></div>${WCOL()}<div class="ad-st c">${[['Active every week','12 of 14'],['Skills reused','38','▲ 11']].map(([t,v,d])=>`<div><span>${t}</span><b>${v}${d?`<em>${d}</em>`:''}</b></div>`).join('')}</div>`);
+const MG={a:[['adopt','See how AI is really being used','Active users only tell you who opened the tool. See which teams hand AI real work, how confident they feel, and how they compare with other companies.'],['stick','See whether it’s sticking','Week by week, see teams move up, reuse the skills they built and keep automations running.'],['worth','Put a dollar figure on AI','What each workflow costs now, in people’s time and AI spend, next to what it cost before.'],['nudge','Help people right where they work','When someone could work smarter, a nudge appears in the AI tool they already use.']],
+ b:[['cAdopt','See how AI is really being used','Everyone in Customer Success is active. Most still use AI like a search engine. Now you know where to help.'],['cStick','See whether it’s sticking','The same people coming back every week, and doing more with it.'],['cNud','Help people right where they work','When someone could work smarter, a nudge appears in the AI tool they already use.'],['cImp','Put a dollar figure on AI','What changed work saves, linked to the goals you already track.']],
+ c:[['aTeams','See how every team really uses AI','Who’s active is only the start. See how each team uses AI, how confident they feel, and how they compare with other companies.'],['aStick','See whether it’s sticking','Who keeps using it, and the skills and automations they come back to.'],['aImp','Put a dollar figure on AI','Cost before and now, for every workflow.'],['aNud','Help people where they work','A nudge in the AI tool they already use.']]};
 const MFEAT=k=>{const {h,l}=F8.m[k],L='abc'[k],F=MG[L],M=F8M(F);
  const card=([v,t,p],i)=>`<div class="mg-c c${i+1}" data-run="f7"><div class="mg-v">${F8CV(v)}</div><div class="mg-t"><h3>${t}</h3><p>${p}</p></div></div>`;
  return `<section class="zs f7 mgs">${SEL('feat','Features')}<div class="in"><div class="ctr"><h2>${h}</h2>${LD(l)}</div>${M}<div class="mg mgg-${L} f7-dk">${F.map(card).join('')}</div></div></section>`};

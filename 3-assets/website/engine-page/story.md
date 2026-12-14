@@ -343,3 +343,25 @@ Kofo set the headline, "The intelligent way to prove and scale AI ROI", and the 
   - Intervention and Owner: "Steer AI change in the flow of work to drive the outcomes your business counts on."
   - Chief AI Officer: "…to deliver the returns your business counts on."
 - Fixed: the C grid rendered as a single column because of a class-name clash. The grids are now `.mgg-a/b/c`.
+
+## Round 28: Measurement shows adoption and fluency, with usage folded in
+
+**What Kofo said:**
+- Usage only says people are using AI. Adoption asks how they use it: for real work, with confidence, toward goals.
+- Fluency asks whether AI is becoming the way the work gets done.
+- Fold usage into adoption. Imagine the features marked "coming soon". Benchmarks against other companies are OK to show.
+
+**How the page shows it (fictional Tarrowline data):**
+- **Adoption:**
+  - Each team's active % appears in grey, next to its spread across the product's real journey stages (Non-use → Search engine replacement → Thought partner → Teammate → Operating system).
+  - Confidence out of 5 for each team.
+  - A dashed "Other companies" row as the benchmark.
+  - The call-out: Customer Success is 100% active, but 60% still use AI like a search engine.
+- **Fluency:**
+  - Finance over 8 weeks, with the stage mix moving up.
+  - Active every week: 12 of 14. Skills reused: 38. Automations running weekly: 9. Prompt quality: 3.8.
+- **By hero letter:**
+  - A: product cards, with adoption as the wide lead card.
+  - B: the adoption collage leads as the tall card, setting "Active 100%" against "Using AI as a teammate or more 27%".
+  - C: the teams window now shows stage mix, confidence and the benchmark.
+- **New titles:** "See how AI is really being used" and "See whether it's sticking".
