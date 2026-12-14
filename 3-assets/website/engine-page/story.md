@@ -1,6 +1,6 @@
-# Engine test: the page under the hero (two concepts)
+# Engine test: the page under the hero
 
-Draft, 14 Dec 2026. Rendered on `index.html` in this folder. Switches: Concept (1 or 2), Direction (the test angle, swaps headlines), Design (B Mindstone brand, C navy and ivory), and Hero A/B/C (the locked set).
+Draft, 14 Dec 2026 (round 3). Rendered on `index.html`. Switches: Direction (headlines for the test angle), Design (B Mindstone brand, C navy and ivory) and Hero A/B/C (the locked set).
 
 ## Kofo's verdicts (14 Dec)
 - Every variant must be one I'd call excellent. No fillers to make up three.
@@ -9,44 +9,25 @@ Draft, 14 Dec 2026. Rendered on `index.html` in this folder. Switches: Concept (
 - Her list was **what must be covered, not the sections**. Group and order the ideas the way a buyer takes them in. (Earlier round mapped one section per list item: wrong.)
 - The pages were **too static**. Modern sites (Mobbin references) move: the product should do the job on screen.
 - Hero subheadline: one line on wide screens; it may wrap on phones.
+- Copy was repetitive of her brief, and the screens felt unreal. She wants creative copy with a point of view and modern, slick product visuals (Mobbin as the bar). Restating her checklist as headlines is the failure to avoid.
 
-## The two concepts
+## The story
+One page, one demo company (Tarrowline). Finance's stalled goal shows up in the product tour, then gets steered back on course, so the sections read as one story.
 
-Both answer the same questions in a different order and with a different "hero moment". Each is a full page, not a section option.
+| # | Section | Headline (Owner direction) | What moves |
+|---|---|---|---|
+| 1 | The problem | Usage is up. The bill is up. What changed is anyone's guess. | A usage dashboard ticks up; a "What are we getting for this?" note lands; three "No data" rows appear |
+| 2 | The product | The evidence to lead AI. In one place. | Product tour: four tabs advance, a cursor clicks through the sidebar (Objectives, Teams, Value, Next actions) |
+| 3 | Steering | Steer every team toward the goal you own. | Finance's 12-week chart draws; drift, cause, help and result pins land; Measure, Diagnose, Intervene light up |
+| 4 | Follow-up | It does the follow-up. You make the calls. | Jobs tick to "Handled by the Engine"; the last row, "Decide where to invest next", stays "Yours"; nudge, Champion, coaching and win cards arrive |
+| 5 | Objections | Three questions every leadership team asks. Straight answers. | Bento: the working behind $35,700 counts up; named activity blurs; in-house vs Engine; the tools it connects to |
+| 6 | Close | Find out what AI is really doing for you. | |
 
-**Concept 1 · The answers (product-led).**
-1. What it is, then the four questions a leader asks, answered by the product one after another (auto-advancing, with a progress line; click to jump): where AI is stalling vs speeding up, which spend pays off vs not, which teams need help vs race ahead, where to send people.
-2. Measure, diagnose, intervene on a navy band: one goal drifts, support lands, it gets back on course (the line draws itself; the loop cards light up in step). People, assistants and agents named as sources.
-3. Support in the flow of work: a nudge, a Champion and a reply play out in a team chat, ending with the number moving (9 → 6 days).
-4. The three objections, with proof that builds in front of you: the working behind a value figure (counts up), named activity blurred out ("never shown"), build vs Engine.
-5. Close: "Start with your own numbers."
+**Brief coverage.** Stalled vs accelerating: tour (Objectives, Teams) and the chart. Investments paying back: tour (Value). Teams needing help vs racing ahead: tour (Teams). Intervention in the flow of work: sections 3 and 4. Where to deploy people: tour (Next actions) and section 4. Measure, diagnose, intervene across people, assistants and agents: section 3. Supportive, not policing: "Steering, not surveillance" and the "Yours" row. A wheel, not a dashboard: section 3 (the Intervention headline uses those words). Objections: section 5.
 
-**Concept 2 · The loop (story-led).**
-1. What it is, shown as an idea: AI activity across people, assistants and agents scattered, then pulled into one objective (12 → 5 days).
-2. The loop, driven by scroll: the product panel sticks while four steps pass (measure, diagnose, intervene, result). On phones the panels stack and animate as they appear.
-3. Where to deploy your people: Champions and a transformation partner move from the bench to the teams that need them, which turn "Back on course".
-4. The three objections (same proof as Concept 1).
-5. Close.
+**References (Mobbin):** Steep and Mixpanel (dense, real-looking product UI on a tinted stage, annotated chart), Beside ("Handled by" / "Yours again" list), Twenty (the in-house tradeoff framing), Framer (dark bento), Mixpanel (dark problem statement).
 
-My pick: **Concept 1** for the test. It shows the product answering the buyer's own questions within one scroll, and the four "which / where" questions are the heart of the brief. Concept 2 is stronger if the test wants the idea of steering to land before the product.
-
-## How Kofo's list is covered
-
-| Must land | Concept 1 | Concept 2 |
-|---|---|---|
-| Stalled vs accelerating | Q1 panel | Diagnose step |
-| Investments paying off or not | Q2 panel (value vs cost) | Diagnose step |
-| Teams needing help vs racing ahead | Q3 panel | Deploy section |
-| Intervene in the flow of work | Section 3 chat | Intervene step |
-| Where to deploy human effort | Q4 panel | Deploy section |
-| Measure, diagnose, intervene across people, assistants, agents | Section 2 | Section 1 + loop |
-| Supportive, not reporting or policing | Section 2 copy, "support, not surveillance", chat | Loop copy, privacy line |
-| A wheel to steer toward ROI, not a dashboard | Intervention headline; course correction | Loop + result step |
-| Objections: return, security, in-house | Section 4 | Section 4 |
-| Four test angles | Headlines swap per direction; body stays the same | Same |
-
-## Motion (per `motion.md`)
-Each animation shows a change the buyer should notice, runs once when scrolled into view, and ends on a state that reads as a still. Reduced-motion users get the end states. No fade-in-everything.
+**Product structure** follows the real Engine (objectives, team maturity stages, value vs cost, next actions, Champions). Data is the fictional Tarrowline demo; no customer data was used.
 
 ## What's built and what's a bet (from the positioning register)
 
@@ -72,3 +53,5 @@ Each animation shows a change the buyer should notice, runs once when scrolled i
 - **Trial details** (what it includes, setup time): product team.
 
 All product views use the fictional Tarrowline demo company and are labeled as demo.
+
+- **Stage names** (Asking, Acting, Reusing, Automating): confirm they match the product's maturity stages.
