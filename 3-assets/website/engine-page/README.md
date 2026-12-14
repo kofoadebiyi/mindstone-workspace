@@ -1,10 +1,10 @@
 # Engine test page
 
 One review board for the Transformation Engine page test: `index.html`. Open it in a browser.
-- **Tabs:** Full page (one hero and one option per section, stacked as one page, with pickers), Hero (three per direction), and sections 1 to 3 (three options each).
-- **Switches:** Direction (Measurement, Intervention, Chief AI Officer, Owner) and Design (B Mindstone brand, C navy and ivory for homepage C).
-- **Links:** `#page-m-b` means tab, direction, design. For example `#s2-i-c` is section 2, Intervention, C design.
-- Section pitches, what's built vs a bet, gaps and Kofo's verdicts: `story.md`.
+- **Switches:** Concept (1 The answers, 2 The loop), Direction (Measurement, Intervention, Chief AI Officer, Owner), Design (B Mindstone brand, C navy and ivory for homepage C), and Hero A/B/C inside the board.
+- **Links:** `#A-m-b` means concept, direction, design. For example `#B-i-c` is Concept 2, Intervention, C design.
+- Concepts, coverage of the brief, built vs bet, gaps and Kofo's verdicts: `story.md`.
+- Earlier rounds (section-by-section options) are in git history.
 
 ## Hero
 
