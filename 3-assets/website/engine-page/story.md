@@ -395,3 +395,28 @@ The adoption card on A, B and C now reads: "Pinpoint where adoption is thriving,
   - A: the fifth card is a full-width row.
   - B: impact and intervention sit side by side.
   - C: the fifth card is a full-width window row.
+
+## Round 30: Intervention, Chief AI Officer and Owner feature sections rebuilt on what each promise solves
+
+**Kofo's direction:** the feature section turns features into the problems they solve for each hero's promise. The headline is the problem solved. The body explains how.
+- **Intervention** is the system for intervening. Leaders could do it themselves, but it's slow and complex, so the value is speed to results.
+- **Chief AI Officer** is a tool in place of a hire: one person can't be everywhere, and every leader gets the view.
+- **Owner** is about enabling the person who owns AI.
+- The Engine draws on what Mindstone's transformation partners learned supporting real companies. The page says "what has worked in real companies" and doesn't name the partners.
+
+**What's on the page.** Four cards per direction. Each hero letter gets a different visual approach: A product cards, B floating collage, C cropped app windows.
+- **Intervention: "The fastest path from AI rollout to results."**
+  - Adoption: nudges and lessons in the AI tool.
+  - Fluency: the AI Champion playbook, taken from the Champion support page in the product.
+  - Impact: next actions ranked by value.
+  - Human support: the diagnosis and brief already done.
+- **Chief AI Officer: "A Chief AI Officer can't be in every team. The Engine is."**
+  - In every team every day.
+  - A Chief AI Officer's view for every leader.
+  - Act on what's happening as it happens.
+  - Keep what works when people move on.
+- **Owner: "You set the direction. The Engine does the legwork."**
+  - Answers for leadership meetings.
+  - What each team needs.
+  - Multiply yourself through your AI Champions.
+  - A plan drafted for you to approve.
