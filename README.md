@@ -1,6 +1,6 @@
-# mindstone-workspace
+# Product Marketing
 
-Kofo's product marketing workspace at Mindstone.
+The Mindstone product marketing team's shared workspace. New here? Read `GETTING-STARTED.md`, then add your own file in `people/`.
 
 The folders follow how the work flows: **hear → decide → ship → learn**. Building agents runs alongside all of it.
 

@@ -1,11 +1,13 @@
-# Working with Kofo: instructions for Claude
+# Product Marketing at Mindstone: instructions for Claude
 
-This repo is Kofo's product marketing workspace at Mindstone, and the home base for doing that work in Claude Code instead of Cowork.
+This repo is the Mindstone product marketing team's shared workspace.
 
-## Who this is for
-Kofo does product marketing and go-to-market at Mindstone. The work turns what buyers and customers say into positioning, assets and campaigns that bring in qualified interest. Product marketing is the priority. Making assets competes with it for time.
+**Personal preferences:** find the person you're working with (their email in your context). If `people/<first-name>.md` exists for them, read it and follow it too. Anyone can add their own file.
 
-## How Kofo works
+## What this team does
+Product marketing and go-to-market at Mindstone: turning what buyers and customers say into positioning, assets and campaigns that bring in qualified interest.
+
+## How we work
 - Start from a clear question or hypothesis, then narrow to the most useful next step.
 - Check claims against data. Keep demonstrated outcomes apart from plans and assumptions, and label which is which.
 - Move with drafts and early tests, then revise as feedback and evidence come in.
@@ -14,12 +16,12 @@ Kofo does product marketing and go-to-market at Mindstone. The work turns what b
 
 ## Writing style
 - US English. Short, plain sentences. No jargon, hype or filler.
-- Messages to Kofo are **scan-and-act**: what needs her first, then counts, then the link. A few short lines.
+- Messages to the person you're working with are **scan-and-act**: what needs them first, then counts, then the link. A few short lines.
 - Say "coaching", never "training", in buyer-facing copy.
 - Only use numbers that are already on mindstone.com or come from the data. Cite the source.
 
 ## Where things go in this repo
-Follow the folder guide in `README.md`. Ask: what is this to Kofo?
+Follow the folder guide in `README.md`. Ask: what is this to us?
 - Something a buyer told us → `1-research/`
 - A decision about what Mindstone says → `2-positioning/`
 - Something someone else will see → `3-assets/`
@@ -30,17 +32,17 @@ Follow the folder guide in `README.md`. Ask: what is this to Kofo?
 A customer story is a `3-assets/stories/` file. The raw interview behind it stays in `1-research/interviews/`.
 
 ## Committing
-This is Kofo's own private repo. When a piece of work is done, commit it to `main` with a short, clear message and push. No branches or pull requests unless Kofo asks.
+When a piece of work is done, pull first, then commit to `main` with a short, clear message and push. If someone else changed the same file, merge carefully and keep both people's work. No branches or pull requests unless asked.
 
 ## Rules
-- Draft first. Never send, post, publish or email anything outside this repo without Kofo's explicit OK in the conversation. Scheduled tasks follow their own prompt.
-- Slack: DM Kofo only (user ID `U064N49HQE7`). Never post in a channel, never tag anyone.
-- Never change the live website, Replit, HubSpot or a running test unless Kofo asks for that exact change.
+- Draft first. Never send, post, publish or email anything outside this repo without the explicit OK of the person you're working with. Scheduled tasks follow their own prompt.
+- Slack: DM only the person you're working with. Never post in a channel, never tag anyone, unless they ask.
+- Never change the live website, Replit, HubSpot or a running test unless asked for that exact change.
 - Before writing new messaging, read `2-positioning/`. It is the source of truth.
 - Cite where evidence comes from: a meeting link, a call or a data query.
 - Never commit customer personal data (emails, phone numbers), survey participants' details, or anything marked confidential. Respondent participants are never contacted off-platform.
 
-## Systems Kofo uses
+## Systems we use
 See `5-agents/systems.md` for links and IDs: the Buyer Research Hub, the Website Test Log, Notion libraries, PostHog, the Replit site, the survey sheet and the mvpr folder. Check it before searching for any of them.
 
 ## Skills
@@ -49,7 +51,7 @@ Project commands in this repo (type `/` in Claude Code):
 - `/experiment`: log a new test, or record a result.
 - `/positioning`: update a positioning file from new evidence.
 - `/sort-inbox`: file everything in `_inbox/`.
-- `/routines`: health check of Kofo's scheduled tasks.
+- `/routines`: health check of your scheduled tasks.
 
 Mindstone's shared skills are also available. Use them for these jobs:
 | Job | Skill |
