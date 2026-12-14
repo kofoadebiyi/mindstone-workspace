@@ -1,129 +1,136 @@
-# Transformation Engine launch ad: three fully generated scripts (punchy cut)
+# Transformation Engine launch ad: three big-idea concepts (fully generated)
 
-**Draft v2, 14 Dec 2026. Nothing has been made or published.**
-Brief from Kofo: nothing is filmed. Everything is generated: product screens plus B-roll. It has to hit hard. Add a "Chief AI Officer in a box" version.
-Built on `1-research/market/b2b-video-ad-best-practices.md`.
+**Draft v3, 14 Dec 2026. Nothing has been made or published.**
+Brief from Kofo: everything is generated, nothing filmed. It has to slap. Include "Chief AI Officer in a box". The v2 scripts felt basic.
+Why v3 is different: v1 and v2 followed the default template (problem → product → tagline). The ads that break through are built on **one big visual idea that dramatizes the benefit**, exaggerated and a little funny (Ramp's clones, Ramp's glass box, Kalshi's all-generated ad). Evidence: `1-research/market/b2b-video-ad-best-practices.md`, section 5.
 
-## What "punchy" means here
+Each concept below has:
+- one metaphor anyone gets in two seconds,
+- an absurd, exaggerated image (what AI video does best),
+- a payoff where the metaphor turns into the real product screen.
 
-- **Open on a provocation, not a scene-setter.** The first frame says the thing the buyer is afraid of.
-- **Cuts of 1–2 seconds.** Each one lands on a beat or a hard sound hit (bass thud, record scratch, silence).
-- **Two to six words on screen at a time.** Huge type. Let it fill the frame.
-- **Silence as a weapon.** One beat of dead air and black before the turn.
-- **20 seconds, with a 15-second cut.** Nothing longer for cold audiences.
-- **The product is the payoff, fast.** Three rapid product moments, not a tour.
-
-Same rules as before: works muted, no logo until the end card, text added in the edit (never generated), built features only, product shots labeled "Illustrative data".
-
-## Music and sound
-
-Driving, minimal electronic track at about 120–128 BPM, so each cut lands on a beat. Use a hard stop into silence at the turn, then the drop on the product reveal. Sound hits: a low thud on each text slam, a soft digital tick on each UI change. Runway can generate the sound effects. License the track.
+Generated characters appear as B-roll. Nobody talks to camera. Text goes on in the edit. Every frame works muted.
 
 ---
 
-## Script 1: "Prove it" (proof angle)
+## Concept 1: "Ferrari to fetch the mail"
 
-| Time | Shot | Source | On screen |
-|---|---|---|---|
-| 0–2s | Usage chart rockets up. Confetti-style UI sparkle. | New UI frame | **Nice usage chart.** |
-| 2–4s | Smash cut: the same chart printed on paper, sliding across a dark boardroom table. | Runway | **Now prove it made money.** |
-| 4–5s | Black. Silence. | Edit | — |
-| 5–7s | Fast push into a "Business impact" card: flat line, cursor blinking. | New UI frame | **Can't?** |
-| 7–8.5s | Hard cut: glass tower at night, every window glowing violet. | Runway | **Neither can most companies.** |
-| 8.5–11s | Drop. Engine team lines draw in fast. Finance flattens and is flagged **Stalled**. | UI capture | **See who's really changing.** |
-| 11–13.5s | Value counts up, value and spend bars snap up. | UI capture | **See what it's worth.** |
-| 13.5–16s | Help appears inside an assistant window. | UI capture | **Fix what isn't working.** |
-| 16–20s | End card, slammed on a beat. | Edit | **Usage isn't impact.** · Transformation Engine by Mindstone · CTA |
+**The idea:** you gave everyone a supercar. Most of them use it to fetch the mail.
+**Why it works:** it's absurd, instantly clear and a little painful. It also maps exactly onto a built feature: the Engine's five stages of AI use (Non-use → Search engine replacement → Thought partner → Teammate → Operating system).
 
-**15s cut:** 0–4 → 5–7 → 8.5–13.5 → end card.
-
-## Script 2: "Week six" (habits angle)
-
-| Time | Shot | Source | On screen |
-|---|---|---|---|
-| 0–2s | Cursor blinks in an AI chat box, a prompt types fast. Warm light. | Runway | **Day 1: "This changes everything."** |
-| 2–3.5s | Chat windows explode across dozens of screens. | Runway | **Everyone's in.** |
-| 3.5–5s | Record-scratch stop. The chat tab snaps shut. | New UI frame | **Week 6.** |
-| 5–7s | An old spreadsheet opens. Hands: copy, paste, copy, paste. Cold light. | New UI frame + Runway | **Back to the old way.** |
-| 7–8s | Black. Silence. | Edit | **Nobody noticed.** |
-| 8–10s | Kinetic type, one line slams after the other. | Edit | **AI isn't a learning curve.** / **It's a behavior curve.** |
-| 10–13s | Drop. Engine team stages: Sales stuck at an early stage, flashing. | UI capture | **See who's stuck.** |
-| 13–16s | A tip appears inside the assistant. Usage line ticks back up. | UI capture | **Help them mid-task.** |
-| 16–20s | End card. | Edit | **Move the behavior curve.** · Transformation Engine by Mindstone · CTA |
-
-**15s cut:** 0–2 → 3.5–8 → 10–16 → end card.
-
-## Script 3: "Chief AI Officer in a box"
-
-**The idea:** every company needs someone running AI change. Most don't have them. Here's that job, in a box.
-**Matches** the "Chief AI Officer in a box" hero direction on the engine page test ("What's in the box." / "The three jobs a Chief AI Officer spends the week on, handled by the Engine.").
-
-| Time | Shot | Source | On screen |
-|---|---|---|---|
-| 0–2s | An empty executive chair spins slowly in a dark glass office. Nameplate on the desk, blank. | Runway | **Wanted: Chief AI Officer.** |
-| 2–3.5s | Smash cut: a stack of job specs blowing across an empty floor. | Runway | **Can't find one?** |
-| 3.5–5s | Same chair, still empty, lights flicker. | Runway | **Can't wait for one?** |
-| 5–6s | Black. Silence. A low thud. | Edit | — |
-| 6–8.5s | A matte black box lands on the desk with weight. Purple light leaks from the seam. | Runway | **Try this.** |
-| 8.5–10s | The lid lifts. Light floods up. | Runway | — |
-| 10–12s | Drop. Out of the light, the Engine interface unfolds: every team at once. | UI capture | **Sees every team.** |
-| 12–14s | Finance flagged **Stalled**. | UI capture | **Finds who's stuck.** |
-| 14–16s | Help appears inside an assistant window. | UI capture | **Sends the help.** |
-| 16–18s | Value counts up. | UI capture | **Shows the return.** |
-| 18–22s | Box closes. End card. | Runway + Edit | **Your Chief AI Officer. In a box.** · Transformation Engine by Mindstone · CTA |
-
-**15s cut:** 0–2 → 3.5–5 → 6–10 → 10–16 (faster, 1.5s each) → end card.
-
-**Watch-out:** "in a box" can read as "no humans needed". The product's principle is "nothing happens automatically", and every plan comes with a Transformation Partner. The verbs above (sees, finds, sends, shows) keep it as the system doing the Chief AI Officer's weekly work, not replacing people. Keep it that way in any edits.
-
----
-
-## How each shot gets made
-
-| Source | Used for | How |
+| Time | Shot | On screen |
 |---|---|---|
-| **UI capture** | Engine screens with readable text | Record the animated product moments in `3-assets/website/engine-page/index.html` (team lines, Finance "Stalled", value counting up, help in the assistant) at ad size with Playwright. Speed them up 1.5–2× in the edit for punch. |
-| **New UI frames** | Usage chart rocketing, flat impact card, chat tab closing, old spreadsheet | Small HTML pages in the same design, recorded the same way. |
-| **Runway B-roll** | Boardroom, tower, chair, box, hands, screens | Text-to-video or image-to-video. No text or logos in prompts. |
-| **Edit** | Kinetic type, cuts on the beat, sound hits, end card | Runway's editor or CapCut. Inter Black for slams, white on navy `#0F172A`, purple `#8B5CF6` accent. |
+| 0–2s | A gleaming purple supercar, bow on top, parked outside every desk in an office. | **This year, you gave everyone AI.** |
+| 2–4s | An employee drives the supercar 10 meters at walking pace, to the mailbox, and back. | **Most use it to fetch the mail.** |
+| 4–5.5s | Another supercar under a dust cover, a cobweb across the mirror. | **Some never take the cover off.** |
+| 5.5–7s | One lone driver tears around a race track, flawless. | **One or two are flying.** |
+| 7–8s | Black. Thud. | **Which ones are yours?** |
+| 8–12s | Match cut: the cars become the Engine's stage view. Each team slides into its stage: under the cover = Non-use, the mailbox = Search engine replacement, the track = Teammate. | **See how every team really uses AI.** |
+| 12–16s | One team is flagged. A tip appears inside their assistant. The team moves up a stage. | **Then help them shift gears.** |
+| 16–20s | The office car park, now every car out on the track. End card. | **Stop fetching the mail.** · Transformation Engine by Mindstone · CTA |
 
-Formats: **4:5** master for the LinkedIn feed, plus **9:16** and **16:9** cuts. Keep the action in the center.
+**15s cut:** 0–4 → 7–12 → 16–20.
 
-## Runway prompts
+## Concept 2: "The gym membership"
 
-Add to every prompt: *"cinematic, high contrast, deep navy shadows with violet accent light, shallow depth of field, photoreal, no text, no logos, no readable screens, no faces."*
+**The idea:** AI licences are gym memberships. Everyone signs up in January. Swiping in doesn't make anyone fitter.
+**Why it works:** every buyer knows the January gym feeling. It shows usage ≠ impact without a chart. And the answer is a coach, which is literally what Mindstone does ("coaching").
 
-**Script 1**
-1. **Boardroom slide:** "A printed sheet with an upward line chart slides fast across a long dark boardroom table and stops, low angle, hard side light, tense."
-2. **Tower:** "Night aerial of a glass office tower, every window lit by a glowing violet screen, fast drone push-in."
+| Time | Shot | On screen |
+|---|---|---|
+| 0–2s | A corporate gym, January: packed, every machine taken, people in office clothes on treadmills. | **January: everyone gets AI.** |
+| 2–4s | The turnstile counter spins wildly with each swipe. | **Logins: through the roof.** |
+| 4–6s | February: the same gym, empty. One person scrolling their phone on a bike that isn't moving. | **February.** |
+| 6–7.5s | A treadmill running at full speed with nobody on it. | **Swiping in isn't getting fitter.** |
+| 7.5–8.5s | Black. Thud. | **Usage isn't impact.** |
+| 8.5–12s | Match cut: the gym's membership board becomes the Engine. Which teams are really building strength, which are stuck. | **See who's actually getting stronger.** |
+| 12–16s | A digital "coach" cue appears beside a stuck team. A tip lands inside their assistant. Their line starts climbing. | **Coach the ones who aren't.** |
+| 16–18s | Value counts up. | **Then prove it paid off.** |
+| 18–22s | End card. | **Go beyond AI usage. Measure the business impact.** · Transformation Engine by Mindstone · CTA |
 
-**Script 2**
-3. **Cursor:** image-to-video from a text-free still. "Extreme close-up of a blinking cursor in a minimal chat input, warm light, quick focus pull."
-4. **Screens explode:** "Rapid sequence of dozens of laptop screens in a dark open-plan office lighting up one after another, streaks of light, high energy."
-5. **Copy-paste:** "Tight close-up of hands hitting copy and paste on a laptop keyboard, repetitive, cold blue afternoon light."
+**15s cut:** 0–2 → 4–8.5 → 8.5–16 → end card.
 
-**Script 3**
-6. **Empty chair:** "An empty leather executive chair slowly spinning in a dark glass corner office at night, city lights behind, blank nameplate on the desk, eerie stillness."
-7. **Job specs:** "Sheets of paper blowing across an empty dark office floor in slow motion, moody light."
-8. **Box lands:** "A heavy matte black cube drops onto a dark desk with a thud, dust lifts, thin violet light leaking from its seam, low angle, dramatic."
-9. **Lid opens:** "The lid of a matte black cube lifts slowly, intense violet light floods upward and fills the frame, volumetric light, awe."
-10. **Box closes (end):** "The matte black cube's lid closes, violet light fading to a thin line, camera pulls back, calm."
+## Concept 3: "Chief AI Officer in a box"
 
-Generate 3–4 takes per prompt. Keep 1–2 seconds from the best. Use one reference still for color so all shots match.
+**The idea:** the job spec for a Chief AI Officer is impossible. Nobody can fill it. So here it is, in a box.
+**Why it works:** it's funny, it calls out the buyer's real problem (nobody owns AI change), and the box is a striking, generatable object.
+
+| Time | Shot | On screen |
+|---|---|---|
+| 0–1.5s | An executive chair, empty, spotlit. A blank nameplate. | **Wanted: Chief AI Officer.** |
+| 1.5–6s | A job spec scrolls up the screen faster and faster as requirements pile up. Paper prints out of a printer and spills across the floor. | **Knows how every team uses AI.** · **Spots who's stuck, every week.** · **Helps them inside their tools.** · **Proves the ROI to the CFO.** · **Starts Monday.** |
+| 6–7.5s | The paper avalanche buries the chair. | **Good luck hiring that.** |
+| 7.5–8.5s | Black. Thud. | — |
+| 8.5–10.5s | A matte black box drops onto the desk with weight. Violet light leaks from the seam. | **Or unbox one.** |
+| 10.5–12s | The lid lifts, light floods up. | — |
+| 12–16s | The Engine rises out of the light, ticking off each line of the spec, 1 second each: every team → Finance "Stalled" → help in the assistant → value counting up. | **✓ ✓ ✓ ✓** (one tick per requirement) |
+| 16–20s | The box sits on the empty chair. End card. | **Your Chief AI Officer. In a box.** · Transformation Engine by Mindstone · CTA |
+
+**15s cut:** 0–1.5 → 1.5–6 (faster) → 8.5–10.5 → 12–16 → end card.
+
+**Watch-out:** keep it as "the job nobody can fill", never "replace your people". Artisan's "Stop hiring humans" got reach, then backlash, and the slogan was retired. The product's own principle is "nothing happens automatically", and plans come with a Transformation Partner. The spec lines (knows, spots, helps, proves) keep it on the job, not on firing anyone.
+
+---
+
+## Which to lead with
+
+| | Ferrari | Gym | Chief AI Officer in a box |
+|---|---|---|---|
+| Stops the scroll | High (absurd) | High (relatable) | High (funny, striking box) |
+| Ties to a built feature | **Best**: the five stages | Good: usage vs impact, coaching | Medium: some spec lines are bets |
+| Matches existing positioning | The behavior-curve idea | The locked hero ("Go beyond AI usage") | The CAIO hero direction on the engine page test |
+| Risk | Car imagery could read as "luxury spend" | Gym is a common metaphor | "In a box" can read as "no humans" |
+
+**Recommendation:** test all three. They line up with the hero directions already in the engine page test, so the ad and the landing page can match. If only one is made first, make **Ferrari**: it's the most original, and every shot maps onto something the product does today.
+
+---
+
+## Production
+
+**Product screens:** record the animated product moments already in `3-assets/website/engine-page/index.html` at ad size with Playwright. Build the match-cut frames (cars → stage view, gym board → Engine, spec → tick list) as small HTML pages in the same design. Runway can't render readable UI.
+**Match cuts:** end the Runway shot on a composition that lines up with the UI frame (cars in a row = stage columns). Do the cut in the edit with a quick zoom or whip pan.
+**Generation:** expect many takes per usable clip (Kalshi used about 300–400 generations for 15 clips). Keep shots to 1–2 seconds. Re-describe the setting and style in every prompt so shots match.
+**Edit:** Runway's editor or CapCut. Inter Black for text slams, white on navy `#0F172A`, purple `#8B5CF6` accent. Track at about 125 BPM with a hard stop into silence at the "black, thud" beat, then the drop on the product.
+**Formats:** 4:5 master for LinkedIn, plus 9:16 and 16:9 cuts.
+
+### Runway prompts
+
+Add to every prompt: *"photoreal, cinematic, bright modern corporate office, crisp daylight with violet accents, shallow depth of field, no text, no logos, no readable screens."* For comedy shots add: *"deadpan, played completely straight."*
+
+**Ferrari**
+1. "Rows of identical glossy violet supercars with big red bows parked beside every desk in an open-plan office, wide shot, slow dolly."
+2. "An office worker in a shirt and lanyard drives a violet supercar at walking pace ten meters to a mailbox in an office car park, collects one envelope, deadpan."
+3. "A violet supercar under a dusty grey car cover in an office corner, a cobweb across the wing mirror, static shot, dim light."
+4. "A violet supercar racing flawlessly around a sunlit race track, low tracking shot, speed blur, exhilarating."
+5. "Aerial of an office car park as every violet supercar pulls out at once and streams onto a race track, triumphant."
+
+**Gym**
+6. "A packed corporate gym in January, people in office shirts and ties on every treadmill and bike, busy, bright, wide shot."
+7. "Close-up of a gym turnstile counter spinning rapidly as badges swipe in, comedic speed."
+8. "The same corporate gym, empty, one person on a stationary bike not pedaling, scrolling a phone, deadpan, cold light."
+9. "A treadmill running at full speed with nobody on it in an empty gym, static shot, eerie."
+
+**Chief AI Officer in a box**
+10. "An empty leather executive chair spotlit in a dark glass corner office, blank brass nameplate on the desk, still and eerie."
+11. "An office printer spewing endless paper that spills across the floor and piles up, comedic, fast."
+12. "A mountain of printed paper buries an executive chair, slow motion, deadpan."
+13. "A heavy matte black cube drops onto a dark desk with a thud, dust lifts, thin violet light leaking from its seam, low angle."
+14. "The lid of a matte black cube lifts slowly, intense violet light floods upward and fills the frame, volumetric light."
 
 ## Claims check
 
 | On screen | Status |
 |---|---|
-| Team progress by stage, which teams are moving ("Sees every team", "See who's stuck") | Built |
-| Value = hours saved × your rate ("See what it's worth", "Shows the return") | Built |
+| Five stages of AI use by team (Ferrari stage view) | Built |
+| Which teams are moving, which are stuck | Built |
+| Value = hours saved × your rate ("prove it paid off", "proves the ROI") | Built. Don't show revenue figures |
 | Works across ChatGPT, Copilot, Claude | Built |
-| "Stalled" flag on a team | Partly a bet (bets 16–17). Fall back to the stage view if not live |
-| Help inside the assistant mid-task ("Help them mid-task", "Sends the help") | Bet 19. The weekly personal tip is built; in-the-moment help needs a product check. Fallback text: "Sends the right help." |
-| "Prove it made money" | Shown as value in hours × rate, not revenue. Don't add revenue figures |
+| "Stalled" flag | Partly a bet (bets 16–17). Fall back to the stage view |
+| Help inside the assistant ("shift gears", "coach the ones who aren't", "helps them inside their tools") | Bet 19. The weekly personal tip is built; in-the-moment help needs a product check |
 
 ## Before production
+- Pick one concept to make first, or test all three.
 - Product check on the two bets above.
-- Pick the CTA: free trial (engine page close) or book a demo.
-- Log the test with `/experiment`: three scripts, same budget and audience. Judge on cost per engine-page visit and reading time on the page.
-- The Runway connector needs authorizing in claude.ai connector settings before anything is generated from here.
+- Pick the CTA: free trial or book a demo.
+- Log the test with `/experiment`. Judge on cost per engine-page visit and reading time, not views.
+- Authorize the Runway connector in claude.ai connector settings.

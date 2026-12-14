@@ -81,3 +81,23 @@ Both follow the evidence: a person in the first second, a moment buyers recogniz
 - Who at Mindstone is the right face for type B?
 - Does "behavior curve" make sense to buyers on first hearing? Test it in the next research calls.
 - Budget and channel: LinkedIn only, or YouTube too? This changes the formats (vertical vs 16:9).
+
+---
+
+## 5. Addendum: what impactful startup ads actually do (YC and top B2B brands)
+
+Added 14 Dec 2026 after Kofo said the scripts still felt basic. Sources are trade press and agency write-ups. View counts and costs are as reported, not verified.
+
+**The diagnosis:** our drafts follow the default B2B template (problem → product → tagline). The ads that break through are built on **one big visual idea that dramatizes the benefit**, usually exaggerated or absurd.
+
+| Pattern | Example | What to take | Source |
+|---|---|---|---|
+| **One visual idea that literally shows the benefit** | Ramp, Super Bowl 2026: one accountant becomes many clones clearing a mess. Ramp "multiplies" a finance team. | Find the one image that *is* the benefit. Don't explain it. | [Muse by Clio](https://musebyclios.com/super-bowl/ramp-brian-baumgartner-are-all-about-multiplication/), [Framestore](https://www.framestore.com/work/multiply-whats-possible) |
+| **Make the pain visible and exaggerated** | Ramp put an actor in a glass box processing receipts by hand, racing its software. Reported 112M+ views. | Show the old way as absurd. Viewers get it without explanation. | [Marketing Brew](https://marketingbrew.com/stories/2025/10/22/ramp-viral-livestream-brian-baumgartner) |
+| **Generated video works best when it's absurd** | Kalshi's NBA Finals ad, all generated with Veo 3, under $2,000, two days. About 300–400 generations for 15 usable clips. Short shots hide AI's continuity problems. "Crazy people doing crazy things while showcasing your brand." | Don't make AI video imitate a calm corporate film. Lean into exaggeration. Plan for many takes and short shots. | [NPR](https://www.npr.org/2025/06/23/nx-s1-5432712/ai-video-ad-kalshi-advertising-nba-finals), [PetaPixel](https://petapixel.com/2025/06/12/the-most-unhinged-ai-generated-gambling-ad-ran-during-the-nba-finals) |
+| **Provoke, but don't insult the buyer** | Artisan's "Stop hiring humans" billboards got huge reach on a small spend, then backlash. The CEO retired the slogan. Cluely's $6M provocation ad was called a flop; "controversy travels on social, rarely in procurement meetings". | Tension is good. Contempt for people (or "replace your team") backfires with enterprise buyers. Matters for "Chief AI Officer in a box". | [Fast Company](https://www.fastcompany.com/91589172/artisan-ai-stop-hiring-humans-new-marketing), [Digiday](https://digiday.com/marketing/what-ai-startup-cluely-gets-and-ad-tech-forgets-about-attention/) |
+| **Call out the buyer by name** | A YC F26 launch video opens: "This video is for Google, Anthropic, and Meta only." | Name who it's for in the first second: "This is for whoever got handed the AI mandate." | [Paddock GTM](https://www.paddockgtm.com/blog/yc-f26-gtm-breakdown) |
+| **Feature launches show the product immediately. Category ideas use skits.** | Analyses of YC launch videos: dev tools go straight to demo, while general AI products use creative skits to hold attention. | The Engine is a new idea, not a feature. Lead with the skit or metaphor and land the product fast. | [Awesomic report](https://www.awesomic.com/launch-video-report), [Speedrun](https://speedrun.substack.com/p/how-to-make-a-viral-launch-video) |
+| **Comedy keeps people watching** | Kalshi's director: comedy writing is the most valuable skill in advertising. Deel ran a "This is fine" meme ad at HR managers. | A small laugh of recognition beats seriousness. | [Business Insider](https://www.businessinsider.nl/the-chaotic-kalshi-ad-during-the-nba-finals-was-made-with-ai-for-2000-the-guy-behind-the-clip-shared-how-he-made-it/), [Black Camel](https://blackcamel.agency/best-linkedin-video-ads-examples/) |
+
+**What changes for us:** three concepts, each built on one metaphor that's funny, visual, easy for AI to generate, and maps straight onto a real part of the product. See `3-assets/demand/engine-launch-ad/scripts.md` (v3).
