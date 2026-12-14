@@ -67,3 +67,14 @@ All product views use the fictional Tarrowline demo company. No customer data wa
 
 - **Help inside ChatGPT, Copilot and Claude** is the vision Kofo described (bet 19). Confirm with product how and where it's delivered.
 - Round 6: "AI adoption is up" alienates buyers still solving adoption. The problem must cover adoption, changed work and outcomes.
+
+## Round 8 (14 Dec 2026): a full page per hero option
+
+Each direction (Measurement, Intervention, Chief AI Officer, Owner) now has three complete pages. Hero option A carries page A, B carries page B and C carries page C. Every section has its own copy per direction, and its visual changes between A, B and C. A small label on each section (for example "B · Problem") is there so Kofo can pick pieces across pages.
+
+- Problem visuals: the anecdote table, the usage-to-impact ladder, the board ask (a chat thread plus the draft update), the drift chart, the Chief AI Officer role card.
+- How it works: list with a changing chart, a horizontal stepper, or four small charts side by side.
+- Flow of work: one day of help, the same help across different assistants, or six kinds of help.
+- Objections: cards, questions and answers, or a comparison with building in-house and hiring.
+- Accuracy: per the product's privacy doc (transformation.mindstone.com/privacy), the Engine reads Claude, ChatGPT and Microsoft 365 Copilot today, plus Rebel. Gemini is not connected, so the page doesn't claim it. Conversation text stays in the customer's environment, and Mindstone receives usage figures. The exception is success stories, which send short filtered text to Mindstone.
+- Open: real photos of people (needs licensed or team photos), and in-tool delivery of help (bet 19; the Claude Cowork plugin is the closest channel that exists today).

@@ -773,6 +773,131 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .xd-u .xav{width:32px;height:32px}
 .xav{display:inline-grid;place-items:center;color:#fff;font:700 10px/1 Figtree,sans-serif;letter-spacing:.02em}
 .xstk .xav{font-size:8px}.xp-say .xav{font-size:9px}.xd-u .xav{font-size:11px}
+/* ===== round 8 ===== */
+.page section{position:relative}
+.xsel{position:absolute;top:14px;right:16px;z-index:20;display:flex;align-items:center;gap:4px;background:rgba(17,24,39,.88);backdrop-filter:blur(6px);border-radius:999px;padding:4px 4px 4px 12px;font:600 12px Figtree,sans-serif;color:#9CA3AF;box-shadow:0 6px 20px -8px rgba(0,0,0,.4)}
+.xsel span{margin-right:4px}
+.xsel button{all:unset;cursor:pointer;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#D1D5DB}
+.xsel button.on{background:#fff;color:#111827}
+/* ladder */
+.xld{margin-top:56px;display:flex;flex-direction:column;gap:12px}
+.xl-r{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:center;background:#fff;border:1px solid #E6E8EE;border-radius:18px;padding:20px 24px;opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--r)*.25s)}
+.xl-r:nth-child(2){margin-left:4%}.xl-r:nth-child(3){margin-left:8%}
+.run .xl-r,.xld.run .xl-r{opacity:1;transform:none}
+.xl-k small{display:block;font:600 11px ui-monospace,Menlo,monospace;color:#9CA3AF}.xl-k b{display:block;font-size:19px;letter-spacing:-.01em;margin:4px 0 8px}
+.xl-num{display:grid;grid-template-columns:repeat(3,auto) minmax(120px,1fr);gap:28px;align-items:end}
+.xl-num span{display:block;font-size:12px;color:#6B7280}.xl-num b{font-size:28px;letter-spacing:-.02em}.xl-num em{font-style:normal;font-size:12px;color:#15803D;font-weight:600;margin-left:6px}
+.xl-num svg{width:100%;height:50px}.xl-num path{fill:none;stroke:#6366F1;stroke-width:2.5;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke}
+.xld.run .xl-num path{animation:dr 1.4s .4s ease forwards}
+.xl-ask{display:flex;flex-direction:column;gap:10px}
+.xl-ask>div{display:flex;gap:10px;align-items:flex-start}.xl-ask .xav{width:34px;height:34px;font-size:11px}
+.xl-ask p{margin:0;background:#F6F6F9;border-radius:4px 14px 14px 14px;padding:9px 14px;font-size:15px;color:#1F2937;max-width:560px}.xl-ask p b{display:block;font-size:12px;color:#6B7280;font-weight:600;margin-bottom:2px}
+/* the board ask */
+.xk{margin-top:56px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;align-items:start}
+.xk-chat,.xk-doc{background:#fff;border:1px solid #E6E8EE;border-radius:18px;box-shadow:0 40px 80px -50px rgba(30,27,75,.35)}
+.xk-chat{padding:0 0 18px}.xk-h{display:flex;justify-content:space-between;padding:14px 20px;border-bottom:1px solid #F1F2F6;font-size:14px}.xk-h span{color:#9CA3AF;font-size:12px}
+.xk-m{display:flex;gap:12px;padding:16px 20px 0;opacity:0;transform:translateY(8px);transition:all .5s}.xk-m .xav{width:36px;height:36px;font-size:12px;border-radius:10px}
+.xk-m b{font-size:14px}.xk-m small{color:#9CA3AF;margin-left:8px;font-size:12px}.xk-m p{margin:3px 0 0;font-size:15px;color:#1F2937;line-height:1.5}
+.xk.run .xk-m{opacity:1;transform:none}.xk.run .xk-2{transition-delay:.9s}
+.xk-typ{display:flex;gap:12px;align-items:center;padding:14px 20px 0;opacity:0;transition:opacity .4s 1.6s}.xk.run .xk-typ{opacity:1}.xk-typ .xav{width:24px;height:24px;border-radius:7px}
+.xk-typ span{display:flex;gap:4px;background:#F3F4F6;border-radius:10px;padding:8px 10px}.xk-typ i{width:6px;height:6px;border-radius:50%;background:#9CA3AF;animation:xkt 1.2s infinite}.xk-typ i:nth-child(2){animation-delay:.2s}.xk-typ i:nth-child(3){animation-delay:.4s}
+@keyframes xkt{30%{transform:translateY(-3px);opacity:1}0%,60%,100%{opacity:.4}}
+.xk-doc{padding:18px 22px}.xk-dh{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:12px;border-bottom:1px solid #F1F2F6}.xk-dh b{font-size:16px}.xk-dh span{font-size:12px;color:#B45309;font-weight:600}
+.xk-row{display:grid;grid-template-columns:150px minmax(0,1fr) 170px;gap:10px;padding:11px 0;border-bottom:1px solid #F5F5F8;font-size:14px;align-items:baseline;opacity:0;transition:opacity .4s;transition-delay:calc(var(--i)*.22s + 1.8s)}
+.xk.run .xk-row{opacity:1}
+.xk-row span{color:#6B7280}.xk-row b{font-weight:600}.xk-row b.r{color:#E11D48;font-size:18px}.xk-row b.w{color:#92400E}.xk-row em{font-style:normal;font-size:12px;color:#9CA3AF;text-align:right}
+.xk-ft{margin-top:14px;font-size:13.5px;color:#BE123C;font-weight:600}
+/* drift */
+.xr{margin-top:56px;background:#fff;border:1px solid #E6E8EE;border-radius:22px;padding:24px 28px;box-shadow:0 40px 80px -50px rgba(30,27,75,.35);position:relative}
+.xr-h{display:flex;justify-content:space-between;align-items:flex-start}.xr-h small{display:block;font-size:12.5px;color:#6B7280}.xr-h b{font-size:20px;letter-spacing:-.01em}.xr-h>span{font-size:12px;color:#9CA3AF}
+.xr svg{width:100%;height:auto;display:block;margin-top:10px;overflow:visible}
+.xr-band{fill:#ECFDF5}.xr-bt{fill:#15803D;font-size:11px;font-weight:600}
+.xr-l{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:non-scaling-stroke}
+.xr.run .xr-l{animation:dr 2.2s cubic-bezier(.4,0,.2,1) forwards;animation-delay:calc(var(--i)*.15s)}
+.xr-n{font-size:12px;font-weight:700;opacity:0;transition:opacity .4s}.xr.run .xr-n{opacity:1;transition-delay:2.3s}
+.xr-rv{stroke:#111827;stroke-dasharray:3 4;opacity:.35}
+.xr-c{fill:#fff;stroke:#F43F5E;stroke-width:2.5;opacity:0;transform-box:fill-box;transform-origin:center}.xr.run .xr-c{animation:xrc .6s 1s forwards}
+@keyframes xrc{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+.xr-br{fill:none;stroke:#F43F5E;stroke-width:1.2;opacity:0;transition:opacity .5s 2.6s}.xr-bt2{fill:#BE123C;font-size:12px;font-weight:600;opacity:0;transition:opacity .5s 2.6s;paint-order:stroke;stroke:#fff;stroke-width:6px}
+.xr.run .xr-br,.xr.run .xr-bt2{opacity:1}
+.xr-note{position:absolute;left:18%;top:52%;background:#FFF1F2;border:1px solid #FECDD3;color:#9F1239;font-size:13px;border-radius:10px;padding:6px 12px;opacity:0;transition:opacity .5s 1.3s}.xr.run .xr-note{opacity:1}
+/* role card */
+.xo{margin-top:56px;background:#fff;border:1px solid #E6E8EE;border-radius:22px;padding:26px 30px;box-shadow:0 40px 80px -50px rgba(30,27,75,.35);max-width:980px}
+.xo-h{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:16px}.xo-h small{display:block;font-size:12px;color:#9CA3AF}.xo-h b{font-size:24px;letter-spacing:-.02em}
+.xo-th,.xo-r{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr) 110px;gap:16px;align-items:center}
+.xo-th{font-size:12px;color:#9CA3AF;font-weight:600;padding:8px 0;border-bottom:1px solid #EEF0F4}
+.xo-r{padding:14px 0;border-bottom:1px solid #F3F4F6;opacity:0;transform:translateX(-10px);transition:all .5s;transition-delay:calc(var(--i)*.15s)}.xo.run .xo-r{opacity:1;transform:none}
+.xo-r b{font-size:15px}.xo-r>span:nth-child(2){display:flex;align-items:center;gap:10px;font-size:14px;color:#4B5565}.xo-r .zpl{justify-self:end}
+.xo-no{width:28px;height:28px;border-radius:50%;border:1.5px dashed #FDA4AF;flex:none}
+.xo-f{margin-top:16px;font-size:14px;color:#BE123C;font-weight:600}
+/* how-it-works layouts */
+.zm-b{grid-template-columns:1fr!important}.zm-b .zm-list{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.zm-b .zm-it p{max-height:none;opacity:.6;margin-top:8px}.zm-b .zm-it.on p{opacity:1}
+.zm-b .zm-stage{position:static}.zm-b .xg{max-width:980px;margin:0 auto}
+.xh4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:48px}
+.xh4-c{opacity:0;transform:translateY(16px);transition:all .6s;transition-delay:calc(var(--i)*.2s)}.xh4.run .xh4-c{opacity:1;transform:none}
+.xh4-n{font:600 12px ui-monospace,Menlo,monospace;color:#A5B4FC;margin-bottom:10px}
+.xh4-c b{display:block;color:#fff;font-size:17px;margin-top:14px}.xh4-c p{color:#A3ACC2;font-size:14px;line-height:1.5;margin:6px 0 0}
+.xg-mini{padding:12px;border-radius:14px}.xg-mini .xg-src,.xg-mini .xg-hd small,.xg-mini .xg-xl,.xg-mini .xg-yl,.xg-mini .xg-tt{display:none}
+.xg-mini .xg-hd b{font-size:13px}.xg-mini .xg-ch{height:120px}.xg-mini .xg-st{min-width:0}.xg-mini .xg-st em{font-size:10px;padding:2px 7px}
+.xg-mini .xg-why,.xg-mini .xg-help{display:none}.xg-mini .xg-big b{font-size:22px}.xg-mini .xg-big span{display:none}.xg-mini .xg-big{top:30%}
+.xg-mini .xg-bar{height:34px}.xg-mini .xg-seg{min-width:0;padding:4px}.xg-mini .xg-seg b,.xg-mini .xg-seg small{display:none}.xg-mini .xg-free span{display:none}.xg-mini .xg-bl{font-size:10.5px}
+.xg-mini .xg-help{display:flex;left:auto;right:4%;top:0;gap:3px}.xg-mini.q2 .xg-help>div{padding:3px 6px}.xg-mini .xg-help b{font-size:10px}.xg-mini .xg-help small{display:none}.xg-mini .xg-ic{width:12px;height:12px;border-radius:4px}
+.xg-mini .xg-help{flex-direction:column}
+/* surfaces */
+.xs{margin-top:56px}
+.xs-stack{position:relative;height:440px;max-width:880px;margin:0 auto;perspective:1400px}
+.xs-w{position:absolute;left:8%;right:8%;top:40px;height:330px;background:#fff;border:1px solid #E5E7EB;border-radius:16px;box-shadow:0 30px 60px -30px rgba(30,27,75,.3);overflow:hidden;
+ transform:translateY(calc(var(--d,0)*-22px)) scale(calc(1 - var(--d,0)*.05));opacity:calc(1 - var(--d,0)*.25);z-index:calc(10 - var(--d,0));transition:transform .8s cubic-bezier(.4,0,.2,1),opacity .8s}
+.xs-bar{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #F1F2F6;font-size:13px}.xs-bar b{color:#374151}
+.xs-chat{padding:24px 28px}.xs-u{margin-left:auto;width:max-content;max-width:70%;background:#F3F4F6;border-radius:14px 14px 4px 14px;padding:10px 14px;font-size:14px}
+.xs-a{margin-top:18px}.xs-a i,.xs-doc i,.xs-mail i{display:block;height:9px;border-radius:5px;background:#F1F2F6;margin-top:10px;width:88%}.xs-a i:nth-child(2){width:70%}.xs-a i:nth-child(3){width:52%}
+.xs-doc{padding:26px 40px}.xs-doc b{font-size:20px}.xs-doc i:nth-child(odd){width:94%}.xs-doc i:nth-child(3n){width:66%}
+.xs-mail{padding:14px 22px}.xs-mail>div{display:flex;gap:12px;font-size:13px;padding:8px 0;border-bottom:1px solid #F3F4F6}.xs-mail>div span{color:#9CA3AF;width:56px}
+.xs-sheet{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:#EEF0F4;margin:16px;border:1px solid #EEF0F4}.xs-sheet i{height:30px;background:#fff}.xs-sheet i.h{background:#F8F8FB}
+.xs-card{position:absolute;z-index:30;right:2%;bottom:6px;width:min(420px,80%);background:linear-gradient(180deg,#F5F3FF,#fff);border:1px solid #DDD6FE;border-radius:14px;padding:13px 16px;box-shadow:0 24px 50px -20px rgba(79,70,229,.55)}
+.xs-card p{margin:8px 0 10px;font-size:14.5px;color:#1F2937}.xs-card .bt{display:flex;gap:6px}.xs-card .bt span{font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:8px;background:#111827;color:#fff}.xs-card .bt span.g{background:#fff;color:#374151;border:1px solid #E5E7EB}
+.xs-lb{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}.xs-lb span{cursor:pointer;font-size:13px;font-weight:600;color:#6B7280;padding:6px 12px;border-radius:999px;border:1px solid transparent;transition:all .3s}.xs-lb span.on{color:#111827;background:#fff;border-color:#E5E7EB}
+/* kinds */
+.xk6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
+.xk6-c{background:#fff;border:1px solid #E6E8EE;border-radius:18px;padding:22px;opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s,box-shadow .3s;transition-delay:calc(var(--i)*.1s)}
+.xk6.run .xk6-c{opacity:1;transform:none}.xk6-c:hover{box-shadow:0 24px 50px -30px rgba(30,27,75,.4);transform:translateY(-3px);transition-delay:0s}
+.xk6-ic{display:block;width:40px;height:40px;border-radius:12px;margin-bottom:16px}
+.k0{background:linear-gradient(135deg,#818CF8,#6366F1)}.k1{background:linear-gradient(135deg,#34D399,#059669)}.k2{background:linear-gradient(135deg,#FCD34D,#F59E0B)}.k3{background:linear-gradient(135deg,#F0ABFC,#A855F7)}.k4{background:linear-gradient(135deg,#7DD3FC,#0284C7)}.k5{background:linear-gradient(135deg,#FDA4AF,#E11D48)}
+.xk6-c small{font-size:12px;color:#9CA3AF;font-weight:600}.xk6-c b{display:block;font-size:19px;margin:2px 0 8px;letter-spacing:-.01em}.xk6-c p{margin:0;font-size:14.5px;color:#374151;line-height:1.5}
+.xk6-c em{display:block;margin-top:14px;padding-top:12px;border-top:1px dashed #E5E7EB;font-style:normal;font-size:12.5px;color:#6D28D9}
+/* loop */
+.xq{position:relative;width:min(440px,100%);aspect-ratio:1;margin:0 auto}.xq svg{position:absolute;inset:0;width:100%;height:100%}
+.xq-ring{fill:none;stroke:#C7D2FE;stroke-width:2;stroke-dasharray:4 6}.xq-dot{fill:#6366F1;filter:drop-shadow(0 0 6px #818CF8)}
+.xq-c{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:46%}.xq-c small{display:block;font-size:12px;color:var(--ui);font-weight:700}.xq-c b{font-size:18px;letter-spacing:-.01em;line-height:1.25}
+.xq-n{position:absolute;width:150px;background:#fff;border:1px solid #E6E8EE;border-radius:12px;padding:10px 12px;box-shadow:0 12px 30px -18px rgba(30,27,75,.35);text-align:center;transform:translate(-50%,-50%)}
+.xq-n b{display:block;font-size:13.5px}.xq-n span{font-size:12px;color:#6B7280}
+.xq-n.q0{left:50%;top:12%}.xq-n.q1{left:88%;top:50%}.xq-n.q2{left:50%;top:88%}.xq-n.q3{left:12%;top:50%}
+.xb3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;text-align:left}
+.xb3>div{border-top:2px solid var(--ui);padding-top:18px}.xb3 small{font:600 12px ui-monospace,Menlo,monospace;color:var(--ui)}.xb3 b{display:block;font-size:clamp(24px,2.4vw,34px);letter-spacing:-.025em;margin:8px 0}.xb3 span{color:#4B5565;font-size:15.5px}
+/* qa */
+.xa4{margin-top:48px;max-width:1040px;margin-left:auto;margin-right:auto}
+.xa4-r{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;padding:28px 0;border-top:1px solid #E6E8EE}
+.xa4-r h3{margin:0;font-size:24px;letter-spacing:-.02em}.xa4-r p{margin:0 0 12px;font-size:16.5px;color:#374151;line-height:1.55}
+/* compare */
+.xc3{margin-top:48px;background:#fff;border:1px solid #E6E8EE;border-radius:22px;padding:12px 28px 20px;box-shadow:0 40px 80px -50px rgba(30,27,75,.3)}
+.xc3-g{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr))}
+.xc3-g>div{padding:15px 12px;border-bottom:1px solid #F1F2F6;font-size:14.5px}
+.xc3-g .h{font-size:13px;font-weight:700;color:#6B7280;padding-top:20px}.xc3-g .h.on{color:var(--ui);background:#EEF0FF;border-radius:12px 12px 0 0}
+.xc3-g .n{color:#6B7280}.xc3-g .y{font-weight:600;color:#0B1220;background:#F7F7FF;display:flex;gap:8px;align-items:center}.xc3-g .y svg{width:13px;height:13px;stroke:#16A34A;stroke-width:2.2;fill:none;flex:none}
+@media(max-width:900px){.xl-r{grid-template-columns:1fr;margin-left:0!important}.xl-num{grid-template-columns:repeat(3,auto)}.xl-num svg{display:none}.xk{grid-template-columns:1fr}.xk-row{grid-template-columns:1fr 1fr}.xk-row em{display:none}
+ .xo{padding:18px}.xo-th{display:none}.xo-r{grid-template-columns:1fr auto}.xo-r>span:nth-child(2){grid-column:1/-1;order:3}
+ .zm-b .zm-list{grid-template-columns:1fr 1fr}.xh4{grid-template-columns:1fr 1fr}.xk6{grid-template-columns:1fr}.xs-stack{height:400px}.xs-w{left:0;right:0}
+ .xb3{grid-template-columns:1fr}.xa4-r{grid-template-columns:1fr;gap:10px}.xc3{overflow-x:auto;padding:8px 12px}.xc3-g{min-width:680px}.xr svg{height:220px}.xr-note{display:none}.xsel{top:8px;right:8px}}
+.xtag{position:absolute;top:14px;left:16px;z-index:20;font:600 11px Figtree,sans-serif;color:#6B7280;background:rgba(255,255,255,.85);border:1px solid #E5E7EB;border-radius:999px;padding:3px 10px;pointer-events:none}
+.dark .xtag,.closer2 .xtag{background:rgba(255,255,255,.08);color:#A3ACC2;border-color:rgba(255,255,255,.12)}
+.xr-l{vector-effect:none}
+.xg-a,.xg-b,.xg-tg{vector-effect:none}
+.xg-ch{height:auto}.xg-ch svg{height:auto}
+.xg-mini .xg-ch{height:auto}
+.xg-mini .xg-help b{display:block!important;color:#111827;font-size:9.5px;white-space:nowrap}
+.xk6-ic{display:grid;place-items:center}.xk6-ic svg{width:21px;height:21px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.xq-c{width:34%}.xq-c b{font-size:15.5px}
+.xs-w{top:70px;transform:translateY(calc(var(--d,0)*-30px)) scale(calc(1 - var(--d,0)*.06))}
 
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
@@ -1238,24 +1363,11 @@ const app=()=>`<div class="app"><aside class="sb"><div class="zws"><b>T</b>Tarro
 
 /* ---------- sections ---------- */
 const PT=[['Sales','Uses it daily',.92,'shead','“My reps love it.”','Win rate','21%'],['Finance','Barely started',.22,'fin','“We tried it once.”','Days to close','7.0'],['Marketing','Getting going',.58,'mkt','“Drafts are faster.”','Campaigns a quarter','12'],['Customer Success','Uses it daily',.88,'cs','“Saves me hours.”','Reply time','9 h'],['Engineering','Uses it daily',.8,'eng','“Hard to say.”','Cycle time','6 days']];
-const S1=()=>`<section class="zs xp-sec"><div class="in"><div class="xp-top"><h2>Somewhere between rollout and results, AI stalls. <span class="mu">Few can see where.</span></h2>
- <p class="lds">Some teams haven’t started. Some use AI every day but work the same way. Some changed the work, but no one can connect it to the numbers. Each needs a different fix.</p></div>
- <div class="xp" data-run="xp"><div class="xp-g">
-  <div class="xp-h xp-cap">What most leaders have today</div>
-  ${[['Rolled out','1,500','seats'],['Using it','1,204','active this week'],['Working differently','Anecdotes',''],['Moving the numbers','Not linked','']].map(([l,n,u],i)=>`<div class="xp-h ${i>1?'dk':''}"><span>${l}</span><b>${n}</b><em>${u}</em></div>`).join('')}
-  ${PT.map(([t,s,u,p,q,m,v],r)=>`<div class="xp-n"><b>${t}</b><span>${s}</span></div><div class="xp-c"><i class="xa1" style="--r:${r}"></i></div><div class="xp-c"><i class="xa2" style="--r:${r};--u:${u}"></i></div><div class="xp-c xp-q" style="--r:${r}"><span class="xp-say">${av(p)}${q}</span></div><div class="xp-c xp-q" style="--r:${r}"><span class="xp-met"><small>${m}</small><b>${v}</b><svg viewBox="0 0 16 16"><path d="M6.5 9.5l3-3M5 7.5L3.6 8.9a2.5 2.5 0 003.5 3.5L8.5 11M11 8.5l1.4-1.4a2.5 2.5 0 00-3.5-3.5L7.5 5"/><path d="M2 2l12 12"/></svg></span></div>`).join('')}
-  <div class="xp-fog"><span>Stories, not evidence. No line from AI to the numbers.</span></div>
- </div></div></div></section>`;
 const BAND=()=>`<section class="zband"><div class="in"><span>Trusted by teams at</span><div class="zlogos">${['qima','devolutions','epignosis','memrise','risk-ledger'].map(f=>`<img class="lg-${f}" src="${(window.LOGOSRC||{})[f]||'img/'+f+'.svg'}" alt="${f}">`).join('')}</div></div></section>`;
 const QUOTE=()=>`<section class="zs zq"><div class="in"><blockquote>“We are spending a lot of money on this. <span>What does it mean?</span>”</blockquote><cite>A leader we interviewed about their AI program</cite></div></section>`;
-const S2=()=>`<section class="zs"><div class="in"><div class="ctr"><div class="k"><i></i>The Transformation Engine</div><h2>Know where AI is working. <span class="mu">And where it isn’t.</span></h2>
- <p class="lds">Every team in one view, tied to the goals that matter this quarter.</p></div>
- <div class="tour" data-run="tour"><div class="tabs2">${TABS.map(([a,b],i)=>`<button class="tab2" data-i="${i}"><span class="pg"></span><b>${a}</b><span>${b}</span></button>`).join('')}</div>
- <div class="zstage">${app()}</div>
- <div class="cur"><svg viewBox="0 0 22 22" width="22" height="22"><path d="M3 2l15 8-6.5 1.5L8.5 18z" fill="#111827" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><span class="tag3">You</span></div></div></div></section>`;
 const WK=[7.2,7.0,7.1,7.0,6.9,6.8,5.8,5.0,4.4,3.9,3.4,3.1];
 const px=(w,v)=>[(w-1)/11*1100,(8-v)/6*300];
-const STEPS=[['','Connect the AI your teams already use.','ChatGPT, Claude, Gemini, Copilot, your own agents. Nothing new for your people to learn.'],
+const STEPS=[['','Connect the AI your teams already use.','ChatGPT, Claude, Copilot and your own agents. Nothing new for your people to learn.'],
  ['','See what’s holding a team back.','Finance used AI every day, but month-end close didn’t move. The Engine found why: bank reconciliations, still done by hand, eat most of the week.'],
  ['','Send the right help, in the flow of work.','A skill inside the assistant the team already uses. A coach or Champion when it takes more.'],
  ['','Watch the number move.','Close went from 7 days to 3.1. If it hadn’t moved, you’d know, and the Engine would go after the next cause.']];
@@ -1264,8 +1376,8 @@ const canvas=()=>{const X=w=>40+(w-1)/11*560,Y=v=>16+(8-v)/6*170;const P=WK.map(
  const dA=smooth(P.slice(0,6)),dB=smooth(P.slice(5));
  return `<div class="xg q0">
  <div class="xg-hd"><div><small>Finance · goal: close the books in 3 days</small><b>Days to close</b></div><span class="xg-st"><em class="s0">Flat for 6 weeks</em><em class="s2">Help on the way</em><em class="s3">On track</em></span></div>
- <div class="xg-src"><span>Reading from</span>${['ChatGPT','Claude','Gemini','Copilot','Agents'].map((s,i)=>`<i style="--i:${i}">${s}</i>`).join('')}</div>
- <div class="xg-ch"><svg viewBox="0 0 640 210" preserveAspectRatio="none">
+ <div class="xg-src"><span>Reading from</span>${['Claude','ChatGPT','Copilot','Agents'].map((s,i)=>`<i style="--i:${i}">${s}</i>`).join('')}</div>
+ <div class="xg-ch"><svg viewBox="0 0 640 214">
   ${[7,5,3].map(v=>`<line class="xg-gl" x1="40" x2="600" y1="${Y(v)}" y2="${Y(v)}"/><text class="xg-yl" x="30" y="${Y(v)+4}" text-anchor="end">${v}d</text>`).join('')}
   <line class="xg-tg" x1="40" x2="600" y1="${Y(3)}" y2="${Y(3)}"/><text class="xg-tt" x="44" y="${Y(3)-6}">Goal · 3 days</text>
   <path class="xg-ar" d="${dB} L${X(12)} 200 L${X(6)} 200 Z"/>
@@ -1280,15 +1392,6 @@ const canvas=()=>{const X=w=>40+(w-1)/11*560,Y=v=>16+(8-v)/6*170;const P=WK.map(
  <div class="xg-br"><div class="xg-bl"><span class="b0">Where the 7 days go</span><span class="b3">Where the 3.1 days go</span></div>
   <div class="xg-bar">${CLOSESTEPS.map(([t,a,b,s],i)=>`<div class="xg-seg ${i===1?'hot':''} ${i===0?'ok':''}" style="--a:${a};--b:${b}"><b>${t}</b><small>${i===1?'<span class="b0">4.4 days · by hand</span><span class="b3">0.5 days · with a skill</span>':i===0?'0.4d · AI':a+'d'}</small></div>`).join('')}<div class="xg-free"><span>3.9 days back</span></div></div></div>
  </div>`};
-const S3=()=>`<section class="zs dark"><div class="in"><div class="k"><i></i>How it works</div><h2>Don’t just report the problem. <span class="mu">Fix it.</span></h2>
- <div class="zm" data-run="steer"><div class="zm-list">${STEPS.map(([l,t,p],i)=>`<button class="zm-it" data-i="${i}"><span class="zm-bar"><i></i></span><small>${String(i+1).padStart(2,'0')}</small><b>${t}</b><p>${p}</p></button>`).join('')}
-  </div>
-  <div class="zm-stage">${canvas()}</div></div></div></section>`;
-const FIELD=()=>`<section class="zs zfield"><div class="in zf"><div><div class="k"><i></i>Why it works</div><h2>Built on real AI transformations.</h2>
- <p class="lds">The Engine learns from the coaching programs, AI Champion networks and PACE sessions Mindstone runs with companies like yours. Every program makes it sharper.</p></div>
- <div class="zf-viz" data-run="field"><div class="zf-src">${[['Coaching programs','Cohorts of people learning to work with AI'],['AI Champion networks','Department leads driving adoption'],['PACE sessions','Facilitated sessions that build capability']].map(([t,p],i)=>`<div class="R hide" style="transition-delay:${i*.18}s"><b>${t}</b><span>${p}</span></div>`).join('')}</div>
-  <svg class="zf-lines" viewBox="0 0 80 300" preserveAspectRatio="none">${[50,150,250].map(y=>`<path pathLength="1" d="M0 ${y} C40 ${y} 40 150 80 150"/>`).join('')}</svg>
-  <div class="zf-pb R hide" style="transition-delay:.7s"><small>The Engine’s playbook</small>${['Which nudges people act on','Where teams stall, and why','What a Champion should do next','When to bring in a coach'].map((t,i)=>`<div class="R hide" style="transition-delay:${1+i*.25}s">${CK}${t}</div>`).join('')}<em><i></i>Sharpened by every program</em></div></div></div></section>`;
 const JOBS=[['Spot which teams have drifted','Every team, every week, against its goal','Handled by the Engine'],['Find the cause in the work','The routine step still done by hand, the skill nobody reuses','Handled by the Engine'],['Nudge people in the moment','A prompt in the work, based on what’s stuck','Handled by the Engine'],['Bring in people who can help','Your Champions, plus Mindstone’s transformation partners','Handled with Mindstone']];
 const TOASTS=[['n','N','Nudge','Finance team · now','Month-end close is still mostly manual. Try the reconciliation skill on this month’s accounts.',['Open skill','Later']],['c','CH','Champion match','Sales · 2 min ago','Ana from Customer Success can run call prep with your reps. Thursday works for 4 of 6.',['Book','Not now']],['p','TP','Coaching session','Finance · 1 h ago','Your transformation partner booked 45 minutes to rework the close checklist with the team.',['Add to calendar']],['s','★','Worth sharing','Customer Success · 3 h ago','The reply skill is now reused by 7 of 9 people. Share it with Sales as a playbook?',['Share','Dismiss']]];
 const S4=()=>`<section class="zs"><div class="in fu"><div><div class="k"><i></i>In the flow of work</div><h2>${H.follow[dir]}</h2>
@@ -1306,18 +1409,7 @@ const DAY=[['09:10','Sales','A teammate’s prompt','Prep me for my call with Ac
  ['15:30','Customer Success','Make it reusable','Draft a reply to this refund request.','Here’s a reply that keeps the tone warm and offers a credit.','You’ve written replies like this 6 times this week. Save it as a skill your team can reuse?','Save as skill','Reply time is a team goal'],
  ['16:50','Operations','Hand it to an agent','Pull this week’s numbers into the Friday report.','Here’s the report with this week’s figures.','This report runs the same way every Friday. Set it up as an agent, and just review it.','Set up agent','The same steps, every week'],
  ['17:20','Finance','Bring in a person','Why won’t these intercompany lines match?','The entity codes look different between the two ledgers.','Priya, your Finance Champion, fixed this last month. Book 15 minutes with her?','Book 15 min','Stuck on the same step three times']];
-const FLOWW=()=>`<section class="zs xd-sec"><div class="in"><div class="ctr"><div class="k"><i></i>In the flow of work</div><h2>The help comes to the work. <span class="mu">No one has to leave it.</span></h2>
- <p class="lds">The Engine works inside the AI your people already use, whichever it is. It spots the moments someone could do better, and helps right there: a quicker way, a teammate’s skill, or a person who can help.</p>
- <div class="xd-chips"><span>${CK}No new app</span><span>${CK}No time out of work</span><span>${CK}Works in any AI assistant</span></div></div>
- <div class="xd" data-run="day"><div class="xd-lb">One day at a 1,500-person company. Six kinds of help, each sent for a reason.</div>
- <div class="xd-tl"><div class="xd-line"><i></i></div>${DAY.map(([t,team,kind],i)=>`<button class="xd-s" data-i="${i}"><i></i><small>${t} · ${team}</small><b>${kind}</b></button>`).join('')}</div>
- <div class="xd-stage">${DAY.map(([t,team,kind,q,a,tip,btn,why],i)=>`<div class="xd-w" data-i="${i}"><div class="xd-bar"><span class="xd-dots"><i></i><i></i><i></i></span><b>Your AI assistant</b><em>${team}</em></div>
-  <div class="xd-body"><div class="xd-u"><div>${q}</div>${av(DAYP[i])}</div><div class="xd-a"><span class="xd-av"></span><div>${a}<i></i><i></i></div></div></div>
-  <div class="xd-m"><div class="xd-mh"><span class="m">M</span>${DAYH[i]?av(DAYH[i],'xd-hp'):''}<b>Mindstone</b><em>${kind}</em><span class="xd-why">Why now: ${why}</span></div><p>${tip}</p><div class="bt"><span>${btn}</span><span class="g">Not now</span></div></div>
-  <div class="xd-in"><span>Ask anything</span><i></i></div></div>`).join('')}</div>
- <p class="xd-cap">The same help shows up inside ChatGPT, Claude, Gemini, Copilot, or whatever your teams use.</p></div></div></section>`;
-const S5=()=>`<section class="zs stone" style="background:#F7F7FA"><div class="in"><div class="ctr"><h2>Ready for the boardroom.</h2></div>
- <div class="bento" data-run="bento">
+const BENTO=()=>`<div class="bento" data-run="bento">
  <div class="bx w4 zval"><small>Return</small><h3>See the return in dollars.</h3><p>Time saved, valued at the hourly rates you set, next to what you spend on each AI tool. And the business numbers each team is working to move.</p>
   <div class="zeq R hide"><div><span>Hours saved</span><b>420 h</b></div><i>×</i><div><span>Your rate</span><b>$85/h</b></div><i>=</i><div class="tot"><span>Finance, this quarter</span><b class="cnt" data-to="35700">$35,700</b></div></div>
   <div class="zbase R hide"><span>Days to close: before <b>7.0</b></span><span>now <b>3.1</b></span><span class="zpl g">Goal met</span></div><div class="xrt R hide"><div><span>Value from AI, all teams</span><b>$412k</b></div><div><span>Spend on AI tools</span><b>$96k</b></div><div><span>Return</span><b>4.3×</b></div></div></div>
@@ -1326,28 +1418,207 @@ const S5=()=>`<section class="zs stone" style="background:#F7F7FA"><div class="i
   <div class="xpv-ar">↓</div><div class="xpv-b"><small>Mindstone</small><b>Finance</b><span>412 prompts · 38 h saved</span></div></div></div>
  <div class="bx w3"><small>Build or buy</small><h3>More than a dashboard.</h3>
   <div class="ih"><div class="h"></div><div class="h">In-house</div><div class="h">Engine</div>${[['Usage across tools','y','y'],['Tied to your goals','n','y'],['Finds where work is stuck','n','y'],['Help in the flow of work','n','y'],['Champions and coaching','n','y']].map(([a,b,c],i)=>`<div class="R hide" style="transition-delay:${i*.2}s">${a}</div><div class="${b} R hide" style="transition-delay:${i*.2}s">${b==='y'?'✓':'—'}</div><div class="${c} R hide" style="transition-delay:${i*.2+.1}s">✓</div>`).join('')}</div></div>
- <div class="bx w3 zsetup"><small>Setup</small><h3>Works with the AI you already pay for.</h3><p>And your own agents. No new tool for your people to learn.</p>
-  <div class="zorb R hide"><div class="hub">Engine</div>${[['ChatGPT',''],['Claude',''],['Gemini',''],['Copilot','']].map(([t,k],i)=>`<span class="sat zs${i}"><i></i>${t}</span>`).join('')}<svg viewBox="0 0 400 200" preserveAspectRatio="none">${[[70,40],[330,40],[70,160],[330,160]].map(([x,y])=>`<path pathLength="1" d="M200 100 L${x} ${y}"/>`).join('')}</svg></div></div>
- </div></div></section>`;
-const CLOSE=()=>`<section class="zs closer2"><div class="in"><h2>See what AI is <span class="mu" style="color:#C4B5FD">really</span> doing for your business.</h2><p class="lds" style="margin-left:auto;margin-right:auto">Start a free trial. We’ll set it up with you.</p><div style="margin-top:30px"><span class="btn2">Register for a free trial</span></div></div></section>`;
+ <div class="bx w3 zsetup"><small>Setup</small><h3>Works with the AI you already pay for.</h3><p>Claude, ChatGPT and Microsoft 365 Copilot today, plus your agents. No new tool for your people to learn.</p>
+  <div class="zorb R hide"><div class="hub">Engine</div>${[['Claude',''],['ChatGPT',''],['Copilot',''],['Agents','']].map(([t,k],i)=>`<span class="sat zs${i}"><i></i>${t}</span>`).join('')}<svg viewBox="0 0 400 200" preserveAspectRatio="none">${[[70,40],[330,40],[70,160],[330,160]].map(([x,y])=>`<path pathLength="1" d="M200 100 L${x} ${y}"/>`).join('')}</svg></div></div>
+ </div>`;
+/* ---------- section copy per direction: three variants each ---------- */
+const CP={
+prob:{
+ m:[{h:'Somewhere between rollout and results, AI stalls. <span class="mu">Few can see where.</span>',l:'Some teams haven’t started. Some use AI every day but work the same way. Some changed the work, but no one can connect it to the numbers.',v:'gap'},
+    {h:'Usage is easy to count. <span class="mu">Impact isn’t.</span>',l:'Seats and logins show who opened the tool. They don’t show whether the work changed, or whether the business moved.',v:'ladder'},
+    {h:'Your board will ask what AI returned. <span class="mu">What will you show them?</span>',l:'Login counts won’t answer it. Neither will a few good stories from the teams that love it.',v:'ask'}],
+ i:[{h:'AI programs rarely fail. <span class="mu">They drift.</span>',l:'A team stalls. A workflow never changes. A tool goes quiet. By the time the quarterly review catches it, the quarter is gone.',v:'drift'},
+    {h:'You can see a team is behind. <span class="mu">Not what would fix it.</span>',l:'Dashboards tell you Finance is lagging. They don’t tell you why, or who should do what about it this week.',v:'gap'},
+    {h:'Rollout was the easy part. <span class="mu">Changing how people work is the job.</span>',l:'Every team needs something different: a better prompt, a skill, a coach. Guess wrong and the spend sits idle.',v:'ladder'}],
+ c:[{h:'Someone has to run AI change. <span class="mu">Most companies don’t have that person.</span>',l:'Track every team, find what’s stuck, line up help, report to the board. Today that job is split between leaders who already have one.',v:'role'},
+    {h:'AI change has no full-time owner. <span class="mu">It shows.</span>',l:'Some teams race ahead, others never start, and no one has the time to find out why.',v:'gap'},
+    {h:'A great Chief AI Officer is hard to find. <span class="mu">The work can’t wait for one.</span>',l:'Teams are choosing their own tools and building their own habits right now. Someone needs to steer it.',v:'role'}],
+ o:[{h:'You own the AI goal. <span class="mu">You don’t run the teams.</span>',l:'You’re accountable for AI paying off, but the work happens in every team. You need to see each one, and get each one moving.',v:'gap'},
+    {h:'Your CEO wants to know what AI is delivering. <span class="mu">Can you answer by Friday?</span>',l:'Usually that means piecing it together from four tools, a survey and a few anecdotes. Then doing it again next quarter.',v:'ask'},
+    {h:'Usage is up. <span class="mu">Now prove it matters.</span>',l:'Adoption gets you the first conversation with the board. Changed work and business results get you the next budget.',v:'ladder'}]},
+tour:{
+ m:[{h:'Measure what AI is changing. <span class="mu">Team by team.</span>',l:'From who’s using it, to which work changed, to what it’s returning. All tied to the goals that matter this quarter.',t:['How deep AI goes','Which work changed','What it’s returning','Where to act'],s:0},
+    {h:'From usage to impact. <span class="mu">In one view.</span>',l:'Every team, measured on the three things that matter: use, changed work, results.',t:['Use','Changed work','Results','Next moves'],s:0},
+    {h:'Every number your board will ask for. <span class="mu">Already measured.</span>',l:'Return on spend, by tool and by team, next to the work it changed.',t:['Adoption','Workflows','Return','Next moves'],s:2}],
+ i:[{h:'Know where to step in. <span class="mu">And what will help.</span>',l:'The Engine ranks the next moves for every team by their likely effect on a goal.',t:['Where to step in','Who’s ahead, who’s stuck','Which work has changed','What’s paying back'],o:[3,0,1,2],s:0},
+    {h:'Find the blocker. <span class="mu">Send the fix.</span>',l:'See which team is stuck, which step is holding it back, and the help most likely to work.',t:['Who’s stuck','The stuck step','The fix','The payback'],o:[0,1,3,2],s:0},
+    {h:'Know where AI is working. <span class="mu">And where it isn’t.</span>',l:'Every team in one view, with the next move for each.',t:['Who’s ahead, who’s stuck','Which work has changed','What’s paying back','Where to step in'],s:0}],
+ c:[{h:'Everything a Chief AI Officer would track. <span class="mu">Already tracked.</span>',l:'Adoption, changed work, return and next moves for every team, kept current every week.',t:['Every team’s progress','The work that changed','The return','This week’s plan'],s:0},
+    {h:'The Monday briefing a Chief AI Officer would write. <span class="mu">Written for you.</span>',l:'What moved, what’s stuck and what to do next, every week, for every team.',t:['What moved','What’s stuck','What it’s worth','What’s next'],o:[0,1,2,3],s:0},
+    {h:'Run AI like a function. <span class="mu">Not a side project.</span>',l:'Goals, progress, return and a plan for every team, in one place.',t:['Progress','Workflows','Return','Plan'],s:0}],
+ o:[{h:'The evidence to lead AI. <span class="mu">In one place.</span>',l:'See every team, know what’s working, and walk into any meeting with the numbers.',t:['Every team at a glance','What’s changed','What it’s worth','What to do next'],s:0},
+    {h:'See every team. <span class="mu">Get every team moving.</span>',l:'Know who needs help, and send it without chasing anyone.',t:['Who needs help','What’s stuck','Your next moves','The payback'],o:[0,1,3,2],s:0},
+    {h:'Walk into the board meeting <span class="mu">with the answer.</span>',l:'Return, changed work and the plan, ready when you’re asked.',t:['The return','The change','The teams','The plan'],o:[2,1,0,3],s:0}]},
+how:{
+ m:[{h:'Find the cause. <span class="mu">Then measure the fix.</span>',st:[['Connect the AI your teams already use.','ChatGPT, Claude, Copilot and your own agents. Nothing new for your people to learn.'],['Measure against the goal.','Finance used AI every day, but days to close didn’t move. Flat for six weeks.'],['Find the step that’s stuck.','Bank reconciliations, still done by hand, take most of the week.'],['Prove the change.','Close went from 7 days to 3.1, measured against the baseline you set.']]},
+    {h:'Measurement that tells you <span class="mu">what to do next.</span>',lay:'b'},
+    {h:'One goal, four steps. <span class="mu">From flat to fixed.</span>',lay:'c'}],
+ i:[{h:'Don’t just report the problem. <span class="mu">Fix it.</span>'},
+    {h:'Dashboards report the drift. <span class="mu">This corrects it.</span>',lay:'b'},
+    {h:'From a stalled number <span class="mu">to the step behind it.</span>',lay:'c'}],
+ c:[{h:'The weekly work of a Chief AI Officer. <span class="mu">Done every week.</span>',st:[['Track every team.','Usage, changed work and results, from the AI your teams already use.'],['Find what’s stuck.','Finance used AI daily, but close didn’t move: reconciliations were still done by hand.'],['Line up the help.','A skill in the assistant they use. A coach or Champion when it takes more.'],['Report the result.','Close went from 7 days to 3.1. It’s in the board pack, with the working.']]},
+    {h:'What a Chief AI Officer does on Monday. <span class="mu">Every Monday.</span>',lay:'b'},
+    {h:'Strategy is the easy part. <span class="mu">This is the follow-through.</span>',lay:'c'}],
+ o:[{h:'You set the goal. <span class="mu">It finds what’s in the way.</span>',st:[['Set the goal.','Close the books in 3 days. The Engine reads the AI your teams already use.'],['See what’s in the way.','Finance used AI daily, but reconciliations were still done by hand.'],['Send help, without chasing anyone.','A skill in the assistant they use. A coach or Champion when it takes more.'],['Show the result.','Close went from 7 days to 3.1. Ready for your next update.']]},
+    {h:'It does the follow-up. <span class="mu">You make the calls.</span>',lay:'b'},
+    {h:'From goal to result, <span class="mu">without the spreadsheet.</span>',lay:'c'}]},
+flow:{
+ m:[{h:'Help that shows up in the work. <span class="mu">And shows up in the numbers.</span>',l:'The Engine helps inside the AI your people already use, and tracks whether each kind of help moved the goal it was sent for.',v:'day'},
+    {h:'Measured where the work happens. <span class="mu">Helped there too.</span>',l:'No surveys, no extra tool. The same assistant your people use is where the Engine reads progress and offers help.',v:'surf'},
+    {h:'Every nudge, tied to a number.',l:'Six kinds of help, each sent for a reason and measured against a goal.',v:'kinds'}],
+ i:[{h:'The help comes to the work. <span class="mu">No one has to leave it.</span>',l:'The Engine works inside the AI your people already use, whichever it is. It spots the moments someone could do better, and helps right there.',v:'day'},
+    {h:'One Engine. <span class="mu">Every assistant your people use.</span>',l:'There’s no new app to open. The help appears inside the tool someone is already working in.',v:'surf'},
+    {h:'The right help, <span class="mu">at the moment it matters.</span>',l:'A quicker way, a teammate’s skill, a quick tip, or a person who can help. Sent for a reason, never at random.',v:'kinds'}],
+ c:[{h:'A coach for every employee. <span class="mu">Inside the tools they use.</span>',l:'What a Chief AI Officer would tell each person, if they had the time. Delivered in the moment, in their own assistant.',v:'day'},
+    {h:'Enablement that doesn’t need a calendar invite.',l:'The Engine reaches people inside the assistant they already use. No sessions to book, no new app.',v:'surf'},
+    {h:'The playbook, delivered <span class="mu">one moment at a time.</span>',l:'Six kinds of help a Chief AI Officer would send, sent automatically when they’ll land.',v:'kinds'}],
+ o:[{h:'Get every team moving. <span class="mu">Without pulling anyone out of work.</span>',l:'The Engine helps people inside the AI they already use. You don’t have to chase, schedule or remind.',v:'day'},
+    {h:'No new app to roll out. <span class="mu">No adoption campaign for the help.</span>',l:'It shows up inside whichever assistant each team already uses.',v:'surf'},
+    {h:'Help you’d send yourself. <span class="mu">If you had the time.</span>',l:'Six kinds of help, each sent when it will land.',v:'kinds'}]},
+field:{
+ m:[{h:'Measured against real transformations.',l:'The Engine’s benchmarks come from the coaching programs, AI Champion networks and PACE sessions Mindstone runs with companies like yours.',v:'a'},
+    {h:'Benchmarks from programs, <span class="mu">not guesswork.</span>',l:'Every program Mindstone runs shows what good looks like, team by team. The Engine measures you against it.',v:'b'},
+    {h:'Built on real AI transformations.',l:'Every program makes it sharper.',v:'c'}],
+ i:[{h:'It knows what moves teams. <span class="mu">Because it’s seen it.</span>',l:'The Engine learns which help works from the coaching programs, AI Champion networks and PACE sessions Mindstone runs.',v:'a'},
+    {h:'Every program teaches it <span class="mu">what to send next.</span>',l:'Which nudges people act on, when a coach beats a tip, what a Champion should do. Learned from real programs.',v:'b'},
+    {h:'Built on real AI transformations.',l:'Every program makes it sharper.',v:'c'}],
+ c:[{h:'The judgment of an experienced AI leader. <span class="mu">From real programs.</span>',l:'The Engine’s playbook comes from the coaching programs, AI Champion networks and PACE sessions Mindstone runs with companies like yours.',v:'a'},
+    {h:'Experience you can’t hire fast enough.',l:'Every program Mindstone runs adds to what the Engine knows about getting teams to change.',v:'b'},
+    {h:'Built on real AI transformations.',l:'Every program makes it sharper.',v:'c'}],
+ o:[{h:'Backed by people <span class="mu">who’ve done this before.</span>',l:'The Engine’s playbook comes from the coaching programs, AI Champion networks and PACE sessions Mindstone runs. And when you need people, they’re there.',v:'a'},
+    {h:'You’re not the first to own this.',l:'Every program Mindstone runs adds to what the Engine knows. You start with all of it.',v:'b'},
+    {h:'Built on real AI transformations.',l:'Every program makes it sharper.',v:'c'}]},
+trust:{
+ m:[{h:'Numbers that hold up <span class="mu">in the boardroom.</span>',v:'bento'},{h:'The questions your CFO will ask.',v:'qa'},{h:'Measure it yourself, <span class="mu">or measure it properly.</span>',v:'cmp'}],
+ i:[{h:'Ready to act on. <span class="mu">Ready to defend.</span>',v:'bento'},{h:'Before you say yes.',v:'qa'},{h:'More than a dashboard.',v:'cmp'}],
+ c:[{h:'Everything you’d expect <span class="mu">from a senior hire.</span>',v:'cmp'},{h:'Ready for the boardroom.',v:'bento'},{h:'What leaders ask first.',v:'qa'}],
+ o:[{h:'Built for the person <span class="mu">who has to answer for it.</span>',v:'bento'},{h:'What you’ll be asked. <span class="mu">And what you can say.</span>',v:'qa'},{h:'Build it, hire for it, <span class="mu">or have it working this month.</span>',v:'cmp'}]},
+close:{
+ m:['See what AI is <span class="mu" style="color:#C4B5FD">really</span> doing for your business.','Measure what matters. Start this month.','Get the numbers your board will ask for.'],
+ i:['Start steering AI change this week.','Find the stuck team. Send the fix.','See your next move, team by team.'],
+ c:['Put your Chief AI Officer to work.','The role, filled this month.','Run AI change like you hired for it.'],
+ o:['Lead your AI program with evidence.','Walk into your next review with the answer.','See every team. Get every team moving.']}};
+/* ---------- round 8: every section per direction, three variants ---------- */
+Object.assign(PE,{ceo:['Grace Turner',6],cfo:['Daniel Ross',2],it:['Ravi Patel',3],hr:['Ellen Moss',5],coo:['Tom Avery',0]});
+const PICK={};const pk=s=>Math.min(HEROPICK[dir],2);const cp=s=>CP[s][dir][pk(s)];
+const SEL=(s,lbl)=>`<div class="xtag" data-sec="${s}">${'ABC'[pk(s)]} · ${lbl}</div>`;
+const LD=l=>l?`<p class="lds">${l}</p>`:'';
+
+/* problem visuals */
+const V_GAP=()=>`<div class="xp" data-run="xp"><div class="xp-g">
+  <div class="xp-h xp-cap">What most leaders have today</div>
+  ${[['Rolled out','1,500','seats'],['Using it','1,204','active this week'],['Working differently','Anecdotes',''],['Moving the numbers','Not linked','']].map(([l,n,u],i)=>`<div class="xp-h ${i>1?'dk':''}"><span>${l}</span><b>${n}</b><em>${u}</em></div>`).join('')}
+  ${PT.map(([t,s,u,p,q,m,v],r)=>`<div class="xp-n"><b>${t}</b><span>${s}</span></div><div class="xp-c"><i class="xa1" style="--r:${r}"></i></div><div class="xp-c"><i class="xa2" style="--r:${r};--u:${u}"></i></div><div class="xp-c xp-q" style="--r:${r}"><span class="xp-say">${av(p)}${q}</span></div><div class="xp-c xp-q" style="--r:${r}"><span class="xp-met"><small>${m}</small><b>${v}</b><svg viewBox="0 0 16 16"><path d="M6.5 9.5l3-3M5 7.5L3.6 8.9a2.5 2.5 0 003.5 3.5L8.5 11M11 8.5l1.4-1.4a2.5 2.5 0 00-3.5-3.5L7.5 5"/><path d="M2 2l12 12"/></svg></span></div>`).join('')}
+  <div class="xp-fog"><span>Stories, not evidence. No line from AI to the numbers.</span></div></div></div>`;
+const V_LADDER=()=>`<div class="xld" data-run="xp">
+ <div class="xl-r" style="--r:0"><div class="xl-k"><small>01</small><b>People using AI</b><span class="zpl g">Measured</span></div>
+  <div class="xl-v xl-num">${[['Seats','1,500'],['Weekly active','1,204','▲ 8%'],['Prompts this week','48,310','▲ 12%']].map(([a,b,c])=>`<div><span>${a}</span><b>${b}</b>${c?`<em>${c}</em>`:''}</div>`).join('')}<svg viewBox="0 0 200 50" preserveAspectRatio="none"><path pathLength="1" d="${smooth([[0,44],[30,40],[60,38],[90,33],[120,28],[150,22],[180,14],[200,8]])}"/></svg></div></div>
+ <div class="xl-r" style="--r:1"><div class="xl-k"><small>02</small><b>Work that changed</b><span class="zpl w">Guesswork</span></div>
+  <div class="xl-v xl-ask"><div>${av('ceo')}<p><b>Grace Turner · CEO</b>Which teams actually work differently now?</p></div><div>${av('shead')}<p><b>Leo Grant · Sales</b>My reps love it. I think it’s saving time?</p></div></div></div>
+ <div class="xl-r" style="--r:2"><div class="xl-k"><small>03</small><b>Business results</b><span class="zpl r">Not linked</span></div>
+  <div class="xl-v xl-ask"><div>${av('cfo')}<p><b>Daniel Ross · CFO</b>We spent $96k on AI tools this quarter. What did we get for it?</p></div></div></div></div>`;
+const V_ASK=()=>`<div class="xk" data-run="xk"><div class="xk-chat"><div class="xk-h"><b># leadership</b><span>4 members</span></div>
+ <div class="xk-m">${av('ceo')}<div><b>Grace Turner</b><small>9:02 AM</small><p>Board is on Thursday. Can you send me what we’re getting from the AI rollout? Which teams, what it cost, what changed.</p></div></div>
+ <div class="xk-m xk-2">${av('lead')}<div><b>Laura Hayes</b><small>9:14 AM</small><p>On it. Pulling it together now.</p></div></div>
+ <div class="xk-typ">${av('lead')}<span><i></i><i></i><i></i></span></div></div>
+ <div class="xk-doc"><div class="xk-dh"><b>AI update for the board</b><span>Draft · 2 days in</span></div>
+ ${[['Usage','Up 8% this quarter','ChatGPT admin export','g'],['Teams using it','Most, but Finance is low','Copilot license report','w'],['Time saved','About 3 h a week, per a survey','Survey, 212 replies','w'],['Return on spend','?','Not tracked','r'],['What changed in the work','A few stories from Sales','Slack','w']].map(([a,b,c,k],i)=>`<div class="xk-row" style="--i:${i}"><span>${a}</span><b class="${k}">${b}</b><em>${c}</em></div>`).join('')}
+ <div class="xk-ft">Five sources. Two days. Still no answer to the question that matters.</div></div></div>`;
+const V_DRIFT=()=>{const X=w=>40+(w-1)/11*560,Y=v=>20+(100-v)/100*190;const L=[['Customer Success',[52,56,61,66,70,74,77,80,83,85,87,88],'#6366F1'],['Sales',[48,52,55,57,58,58,59,58,59,59,60,60],'#A5B4FC'],['Finance',[45,46,45,43,40,38,36,35,33,33,32,31],'#F43F5E']];
+ return `<div class="xr" data-run="xr"><div class="xr-h"><div><small>Progress toward this quarter’s AI goals</small><b>Three teams, one quarter</b></div><span>Week 12 · quarterly review</span></div>
+ <svg viewBox="0 0 740 250"><rect class="xr-band" x="40" y="${Y(75)}" width="560" height="${Y(55)-Y(75)}"/><text class="xr-bt" x="46" y="${Y(75)+14}">On track</text>
+ ${L.map(([n,v,c],i)=>`<path class="xr-l" style="--i:${i};stroke:${c}" pathLength="1" d="${smooth(v.map((y,j)=>[X(j+1),Y(y)]))}"/><text class="xr-n" style="--i:${i};fill:${c}" x="${X(12)+8}" y="${Y(v[11])+4}">${n}</text>`).join('')}
+ <line class="xr-rv" x1="${X(12)}" x2="${X(12)}" y1="10" y2="214"/><circle class="xr-c" cx="${X(3)}" cy="${Y(45)}" r="6"/>
+ <path class="xr-br" d="M${X(3)} 226 L${X(3)} 232 L${X(12)} 232 L${X(12)} 226"/><text class="xr-bt2" x="${(X(3)+X(12))/2}" y="228" text-anchor="middle">9 weeks before anyone looks</text>
+ </svg><div class="xr-note"><b>Finance starts to slip.</b> Week 3.</div></div>`};
+const V_ROLE=()=>`<div class="xo" data-run="xo"><div class="xo-h"><div><small>Role</small><b>Chief AI Officer</b></div><span class="zpl r">Not hired</span></div>
+ <div class="xo-th"><span>The work</span><span>Who does it today</span><span></span></div>
+ ${[['Set AI goals for every team','coo','Tom Avery, COO · once a year','Yearly','w'],['Track adoption and impact','it','Ravi Patel, IT · from license reports','Usage only','w'],['Find what’s holding teams back','','No one','Gap','r'],['Line up coaching and Champions','hr','Ellen Moss, HR · when asked','Ad hoc','w'],['Report the return to the board','cfo','Daniel Ross, CFO · from a survey','Estimate','w']].map(([a,p,b,s,k],i)=>`<div class="xo-r" style="--i:${i}"><b>${a}</b><span>${p?av(p):'<i class="xo-no"></i>'}${b}</span><span class="zpl ${k}">${s}</span></div>`).join('')}
+ <div class="xo-f">Split across four people. None of them full time.</div></div>`;
+const PV={gap:V_GAP,ladder:V_LADDER,ask:V_ASK,drift:V_DRIFT,role:V_ROLE};
+const S1=()=>{const c=cp('prob');return `<section class="zs xp-sec">${SEL('prob','Problem')}<div class="in"><div class="xp-top"><h2>${c.h}</h2>${LD(c.l)}</div>${PV[c.v]()}</div></section>`};
+
+/* product tour */
+const S2=()=>{const c=cp('tour'),o=c.o||[0,1,2,3];return `<section class="zs">${SEL('tour','Product')}<div class="in"><div class="ctr"><div class="k"><i></i>The Transformation Engine</div><h2>${c.h}</h2>${LD(c.l)}</div>
+ <div class="tour" data-run="tour" data-o="${o.join('')}" data-s="${c.s||0}"><div class="tabs2">${c.t.map((a,i)=>`<button class="tab2" data-i="${i}"><span class="pg"></span><b>${a}</b><span></span></button>`).join('')}</div>
+ <div class="zstage">${app()}</div>
+ <div class="cur"><svg viewBox="0 0 22 22" width="22" height="22"><path d="M3 2l15 8-6.5 1.5L8.5 18z" fill="#111827" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><span class="tag3">${av('lead')}</span></div></div></div></section>`};
+
+/* how it works */
+const S3=()=>{const c=cp('how'),st=(c.st||CP.how[dir][0].st||STEPS.map(s=>[s[1],s[2]])),lay=c.lay||'a';
+ if(lay==='c')return `<section class="zs dark">${SEL('how','How it works')}<div class="in"><div class="k"><i></i>How it works</div><h2>${c.h}</h2>
+ <div class="xh4" data-run="xh4">${st.map(([t,p],i)=>`<div class="xh4-c" style="--i:${i}"><div class="xh4-n">${String(i+1).padStart(2,'0')}</div>${canvas().replace('class="xg q0"',`class="xg q${i} xg-mini"`)}<b>${t}</b><p>${p}</p></div>`).join('')}</div></div></section>`;
+ return `<section class="zs dark">${SEL('how','How it works')}<div class="in"><div class="k"><i></i>How it works</div><h2>${c.h}</h2>
+ <div class="zm ${lay==='b'?'zm-b':''}" data-run="steer"><div class="zm-list">${st.map(([t,p],i)=>`<button class="zm-it" data-i="${i}"><span class="zm-bar"><i></i></span><small>${String(i+1).padStart(2,'0')}</small><b>${t}</b><p>${p}</p></button>`).join('')}</div>
+ <div class="zm-stage">${canvas()}</div></div></div></section>`};
+
+/* flow of work */
+const SURF=[['Chat assistant','chat'],['Assistant in your docs','doc'],['Assistant in email','mail'],['Assistant in spreadsheets','sheet']];
+const surfMock=k=>k==='chat'?`<div class="xs-chat"><div class="xs-u">Match these bank lines to the ledger.</div><div class="xs-a"><i></i><i></i><i></i></div></div>`
+ :k==='doc'?`<div class="xs-doc"><b>Month-end close notes</b>${'<i></i>'.repeat(6)}</div>`
+ :k==='mail'?`<div class="xs-mail"><div><span>To</span>controller@tarrowline.com</div><div><span>Subject</span>Reconciliation status</div>${'<i></i>'.repeat(4)}</div>`
+ :`<div class="xs-sheet">${Array.from({length:24},(_,i)=>`<i class="${i%6===0?'h':''}"></i>`).join('')}</div>`;
+const V_SURF=()=>`<div class="xs" data-run="surf"><div class="xs-stack">${SURF.map(([t,k],i)=>`<div class="xs-w" data-i="${i}"><div class="xs-bar"><span class="xd-dots"><i></i><i></i><i></i></span><b>${t}</b></div>${surfMock(k)}</div>`).join('')}
+ <div class="xs-card"><div class="xd-mh"><span class="m">M</span><b>Mindstone</b><em>A faster way</em></div><p>Your team has a reconciliation skill that does this in one step, in your template.</p><div class="bt"><span>Run the skill</span><span class="g">Not now</span></div></div></div>
+ <div class="xs-lb">${SURF.map(([t],i)=>`<span data-i="${i}">${t}</span>`).join('')}</div>
+ <p class="xd-cap">Same help, whichever assistant someone is working in.</p></div>`;
+const KIC=['<svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3"/><circle cx="16" cy="10" r="2.5"/><path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M14 14.5c2.8 0 5 1.6 5 4.5"/></svg>','<svg viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></svg>','<svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg>','<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></svg>','<svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16h5"/></svg>','<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.9 3.1-6.5 7-6.5s7 2.6 7 6.5"/></svg>'];
+const V_KINDS=()=>`<div class="xk6" data-run="xk6">${DAY.map(([t,team,kind,q,a,tip,btn,why],i)=>`<div class="xk6-c" style="--i:${i}"><span class="xk6-ic k${i}">${KIC[i]}</span><small>${team}</small><b>${kind}</b><p>${tip}</p><em>Sent because: ${why.charAt(0).toLowerCase()+why.slice(1)}</em></div>`).join('')}</div>`;
+const V_DAY=()=>`<div class="xd" data-run="day"><div class="xd-lb">One day at a 1,500-person company. Six kinds of help, each sent for a reason.</div>
+ <div class="xd-tl"><div class="xd-line"><i></i></div>${DAY.map(([t,team,kind],i)=>`<button class="xd-s" data-i="${i}"><i></i><small>${t} · ${team}</small><b>${kind}</b></button>`).join('')}</div>
+ <div class="xd-stage">${DAY.map(([t,team,kind,q,a,tip,btn,why],i)=>`<div class="xd-w" data-i="${i}"><div class="xd-bar"><span class="xd-dots"><i></i><i></i><i></i></span><b>Your AI assistant</b><em>${team}</em></div>
+  <div class="xd-body"><div class="xd-u"><div>${q}</div>${av(DAYP[i])}</div><div class="xd-a"><span class="xd-av"></span><div>${a}<i></i><i></i></div></div></div>
+  <div class="xd-m"><div class="xd-mh"><span class="m">M</span>${DAYH[i]?av(DAYH[i],'xd-hp'):''}<b>Mindstone</b><em>${kind}</em><span class="xd-why">Why now: ${why}</span></div><p>${tip}</p><div class="bt"><span>${btn}</span><span class="g">Not now</span></div></div>
+  <div class="xd-in"><span>Ask anything</span><i></i></div></div>`).join('')}</div>
+ <p class="xd-cap">The same help shows up in ChatGPT, Claude, Copilot, or whichever assistant your teams use.</p></div>`;
+const FV={day:V_DAY,surf:V_SURF,kinds:V_KINDS};
+const FLOWW=()=>{const c=cp('flow');return `<section class="zs xd-sec">${SEL('flow','Flow of work')}<div class="in"><div class="ctr"><div class="k"><i></i>In the flow of work</div><h2>${c.h}</h2>${LD(c.l)}
+ <div class="xd-chips"><span>${CK}No new app</span><span>${CK}No time out of work</span><span>${CK}Inside the assistant they use</span></div></div>${FV[c.v]()}</div></section>`};
+
+/* built on real transformations */
+const FIELD=()=>{const c=cp('field');const src=[['Coaching programs','Cohorts of people learning to work with AI'],['AI Champion networks','Department leads driving adoption'],['PACE sessions','Facilitated sessions that build capability']];
+ let viz;
+ if(c.v==='a')viz=`<div class="zf-viz" data-run="field"><div class="zf-src">${src.map(([t,p],i)=>`<div class="R hide" style="transition-delay:${i*.18}s"><b>${t}</b><span>${p}</span></div>`).join('')}</div>
+  <svg class="zf-lines" viewBox="0 0 80 300" preserveAspectRatio="none">${[50,150,250].map(y=>`<path pathLength="1" d="M0 ${y} C40 ${y} 40 150 80 150"/>`).join('')}</svg>
+  <div class="zf-pb R hide" style="transition-delay:.7s"><small>The Engine’s playbook</small>${['Which nudges people act on','Where teams stall, and why','What a Champion should do next','When to bring in a coach'].map((t,i)=>`<div class="R hide" style="transition-delay:${1+i*.25}s">${CK}${t}</div>`).join('')}<em><i></i>Sharpened by every program</em></div></div>`;
+ else if(c.v==='b')viz=`<div class="xq" data-run="field"><svg viewBox="0 0 400 400"><circle class="xq-ring" cx="200" cy="200" r="150"/><circle class="xq-dot" r="7"><animateMotion dur="8s" repeatCount="indefinite" path="M200 50 a150 150 0 1 1 -0.1 0"/></circle></svg>
+  <div class="xq-c"><small>The Engine</small><b>Gets sharper with every program</b></div>
+  ${[['Programs run','Coaching, Champions, PACE'],['Patterns learned','Where teams stall, what works'],['Help sent','In the flow of work'],['Results measured','Against each team’s goal']].map(([t,p],i)=>`<div class="xq-n q${i}"><b>${t}</b><span>${p}</span></div>`).join('')}</div>`;
+ else viz=`<div class="xb3">${src.map(([t,p],i)=>`<div class="R hide" style="transition-delay:${i*.15}s"><small>0${i+1}</small><b>${t}</b><span>${p}</span></div>`).join('')}</div>`;
+ return `<section class="zs zfield">${SEL('field','Credibility')}<div class="in ${c.v==='c'?'':'zf'}"><div class="${c.v==='c'?'ctr':''}"><div class="k"><i></i>Why it works</div><h2>${c.h}</h2>${LD(c.l)}</div>${viz}</div></section>`};
+
+/* objections */
+const QA=[['How do you put a number on AI?','Time saved, valued at the hourly rates you set, next to what you spend on each AI tool. Plus the business numbers each team is working to move.','$412k value · $96k spend · 4.3×'],
+ ['What happens to what people type?','Conversations stay in your own cloud, encrypted. Mindstone receives usage figures, not the conversations.','Stays in your environment'],
+ ['Why not build it in-house?','You can count usage in-house. Tying it to goals, finding the stuck step and sending help in the flow of work is the hard part. That’s what the Engine does.','Live in weeks, not quarters'],
+ ['Which AI tools does it work with?','Claude, ChatGPT and Microsoft 365 Copilot today, plus your own agents. Nothing new for your people to learn.','No new app']];
+const V_QA=()=>`<div class="xa4" data-run="bento">${QA.map(([q,a,t],i)=>`<div class="xa4-r R hide" style="transition-delay:${i*.12}s"><h3>${q}</h3><div><p>${a}</p><span class="zpl">${t}</span></div></div>`).join('')}</div>`;
+const V_CMP=()=>`<div class="xc3" data-run="bento"><div class="xc3-g"><div></div><div class="h">Build in-house</div><div class="h">Hire a Chief AI Officer</div><div class="h on">Transformation Engine</div>
+ ${[['Sees every team, every week','Usage only','With a team behind them','Yes'],['Ties AI to business goals','Months of work','Yes','Yes'],['Finds the step that’s stuck','No','Case by case','Yes, for every team'],['Helps people in the flow of work','No','No','Yes'],['Coaching and Champions','No','Has to build it','From Mindstone'],['Getting started','Quarters of build','Months to hire','Set up with you']].map(([a,b,c,d],i)=>`<div class="R hide" style="transition-delay:${i*.1}s">${a}</div><div class="n R hide" style="transition-delay:${i*.1}s">${b}</div><div class="n R hide" style="transition-delay:${i*.1}s">${c}</div><div class="y R hide" style="transition-delay:${i*.1+.05}s">${CK}${d}</div>`).join('')}</div></div>`;
+const S5=()=>{const c=cp('trust');const body=c.v==='qa'?V_QA():c.v==='cmp'?V_CMP():BENTO();return `<section class="zs stone" style="background:#F7F7FA">${SEL('trust','Objections')}<div class="in"><div class="ctr"><h2>${c.h}</h2></div>${body}</div></section>`};
+const CLOSE=()=>`<section class="zs closer2">${SEL('close','Close')}<div class="in"><h2>${CP.close[dir][pk('close')]}</h2><p class="lds" style="margin-left:auto;margin-right:auto">Start a free trial. We’ll set it up with you.</p><div style="margin-top:30px"><span class="btn2">Register for a free trial</span></div></div></section>`;
+CP.close[dir]&&0;
 
 /* ---------- motion ---------- */
 let TIM=[],OBS=[],GEN=0;const TO=(f,ms)=>TIM.push(setTimeout(f,ms));
 const grow=root=>root.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w);
 const RUN={
  usage(r){r.classList.add('run');if(RM)return;const g=GEN;r.querySelectorAll('.ct').forEach(e=>{let v=+e.dataset.v;const step=()=>{if(g!==GEN)return;v+=Math.ceil(Math.random()*(v>10000?40:3));e.textContent=v.toLocaleString('en-US');TO(step,500+Math.random()*700)};TO(step,600)})},
- tour(r){const T=[...r.querySelectorAll('.tab2')],V=[...r.querySelectorAll('.vw')],N=[...r.querySelectorAll('.nv[data-n]')],cr=r.querySelector('.crumb'),cur=r.querySelector('.cur');let i=0,auto=!RM;
-  const set=k=>{i=k;T.forEach((b,j)=>{b.classList.toggle('on',j===k);b.classList.toggle('hold',!auto)});V.forEach((v,j)=>{v.classList.toggle('on',j===k);if(j===k)grow(v);else v.querySelectorAll('[data-w]').forEach(e=>e.style.width=0)});N.forEach((n,j)=>n.classList.toggle('on',j===k));cr.textContent=VIEWS[k].crumb;
+ tour(r){const T=[...r.querySelectorAll('.tab2')],V=[...r.querySelectorAll('.vw')],N=[...r.querySelectorAll('.nv[data-n]')],cr=r.querySelector('.crumb'),cur=r.querySelector('.cur'),O=(r.dataset.o||'0123').split('').map(Number);let i=0,auto=!RM;
+  const set=k=>{i=k;T.forEach((b,j)=>{b.classList.toggle('on',j===k);b.classList.toggle('hold',!auto)});V.forEach((v,j)=>{v.classList.toggle('on',j===O[k]);if(j===O[k])grow(v);else v.querySelectorAll('[data-w]').forEach(e=>e.style.width=0)});N.forEach((n,j)=>n.classList.toggle('on',j===O[k]));cr.textContent=VIEWS[O[k]].crumb;
    if(auto)TO(()=>{if(auto&&i===k)go((k+1)%T.length)},7000)};
   const at=(el,dx,dy)=>{const a=r.getBoundingClientRect(),b=el.getBoundingClientRect();cur.style.transform=`translate(${b.left-a.left+dx}px,${b.top-a.top+dy}px)`};
-  const go=k=>{const nv=N[k];if(MOB()||!nv){set(k);return}at(nv,118,6);TO(()=>{cur.classList.remove('clk');void cur.offsetWidth;cur.classList.add('clk');set(k)},1050)};
-  T.forEach((b,j)=>b.onclick=()=>{auto=false;set(j)});N.forEach((n,j)=>n.onclick=()=>{auto=false;set(j)});
-  const st=r.querySelector('.zstage');const a=r.getBoundingClientRect(),b=st.getBoundingClientRect();cur.style.transform=`translate(${b.left-a.left+b.width*.62}px,${b.top-a.top+b.height*.55}px)`;set(0)},
+  const go=k=>{const nv=N[O[k]];if(MOB()||!nv){set(k);return}at(nv,118,6);TO(()=>{cur.classList.remove('clk');void cur.offsetWidth;cur.classList.add('clk');set(k)},1050)};
+  T.forEach((b,j)=>b.onclick=()=>{auto=false;set(j)});N.forEach((n,j)=>n.onclick=()=>{auto=false;set(O.indexOf(j))});
+  const st=r.querySelector('.zstage');const a=r.getBoundingClientRect(),b=st.getBoundingClientRect();cur.style.transform=`translate(${b.left-a.left+b.width*.62}px,${b.top-a.top+b.height*.55}px)`;set(+(r.dataset.s||0))},
  steer(r){const I=[...r.querySelectorAll('.zm-it')],cv=r.querySelector('.xg');let k=0,auto=!RM;
   const set=n=>{k=n;I.forEach((b,j)=>{b.classList.toggle('on',j===n);b.classList.toggle('done',j<n);b.classList.toggle('hold',!auto)});cv.className='xg q'+n;if(auto)TO(()=>{if(auto&&k===n)set((n+1)%4)},n===3?7000:5200)};
   I.forEach((b,j)=>b.onclick=()=>{auto=false;set(j)});set(RM?3:0)},
  mdi(){},
- xp(r){r.classList.add('run')},
+ xp(r){r.classList.add('run')},xk(r){r.classList.add('run')},xr(r){r.classList.add('run')},xo(r){r.classList.add('run')},xk6(r){r.classList.add('run')},xh4(r){r.classList.add('run')},
+ surf(r){const W=[...r.querySelectorAll('.xs-w')],L=[...r.querySelectorAll('.xs-lb span')];let k=0,auto=!RM;
+  const set=n=>{k=n;W.forEach((w,j)=>{const d=(j-n+W.length)%W.length;w.style.setProperty('--d',d);w.classList.toggle('on',d===0)});L.forEach((l,j)=>l.classList.toggle('on',j===n));if(auto)TO(()=>{if(auto&&k===n)set((n+1)%W.length)},3200)};
+  L.forEach((l,j)=>l.onclick=()=>{auto=false;set(j)});set(0)},
  day(r){const S=[...r.querySelectorAll('.xd-s')],W=[...r.querySelectorAll('.xd-w')],ln=r.querySelector('.xd-line i');let k=0,auto=!RM;
   const set=n=>{k=n;S.forEach((s,j)=>{s.classList.toggle('on',j===n);s.classList.toggle('done',j<n)});W.forEach((w,j)=>w.classList.toggle('on',j===n));ln.style.width=(n/(S.length-1)*100)+'%';
    if(auto)TO(()=>{if(auto&&k===n)set((n+1)%S.length)},6000)};
@@ -1373,7 +1644,7 @@ const show=()=>{const d=HB.D.find(x=>x.id===MAP[dir]),hi=Math.min(HEROPICK[dir],
  <div class="dirs" style="margin-top:10px"><span style="color:#64748B">Hero</span><span class="hsel">${d.opts.map((o,i)=>`<button data-h="${i}" class="${i===hi?'on':''}">${'ABC'[i]}</button>`).join('')}</span><span class="demo">Locked hero options for this direction.</span></div></div>
  <div class="page">${HB.frame(d,d.opts[hi])}${BAND()}${S1()}${S2()}${S3()}${FLOWW()}${FIELD()}${S5()}${CLOSE()}</div>`;
  HB.run();arm();try{history.replaceState(null,'','#'+dir+'-'+des)}catch(e){}};
-board.addEventListener('click',e=>{const b=e.target.closest('.hsel button');if(b){HEROPICK[dir]=+b.dataset.h;const y=scrollY;show();scrollTo(0,y)}});
+board.addEventListener('click',e=>{const x=e.target.closest('.xsel button');if(x){const s=x.parentNode.dataset.s,sec=x.closest('section'),top=sec.getBoundingClientRect().top;PICK[dir+'.'+s]=+x.dataset.k;show();const n=document.querySelector(`.xsel[data-s="${s}"]`).closest('section');scrollTo(0,scrollY+n.getBoundingClientRect().top-top);return}const b=e.target.closest('.hsel button');if(b){HEROPICK[dir]=+b.dataset.h;const y=scrollY;show();scrollTo(0,y)}});
 dirsEl.onclick=e=>{const b=e.target.closest('button');if(b){dir=b.dataset.d;show()}};
 desEl.insertAdjacentHTML('beforeend','<button id="ntb" style="margin-left:12px">Show notes</button>');
 document.getElementById('ntb').onclick=e=>{e.stopPropagation();NOTES=!NOTES;e.target.classList.toggle('on',NOTES);e.target.textContent=NOTES?'Hide notes':'Show notes';document.body.classList.toggle('notes',NOTES)};
