@@ -5,8 +5,9 @@ S='/tmp/claude-0/s/021253971849/scratchpad/'
 PICKS={ # Kofo, 14 Dec 2026. 0=A 1=B 2=C
  'm':{'hero':1,'feat':1,'proof':0,'how':1,'who':1,'faq':1},
  'i':{'hero':1,'feat':1,'proof':1,'how':2,'who':0,'faq':1},
+ 'c':{'hero':2,'feat':2,'proof':1,'how':1,'who':0,'faq':2},
 }
-LABEL={'m':'Measure AI page','i':'AI adoption page'}
+LABEL={'m':'Measure AI page','i':'AI adoption page','c':'Chief AI Officer page'}
 D=sys.argv[1];DES=sys.argv[2];OUT=sys.argv[3] if len(sys.argv)>3 else S+f'prod/{D}_{DES}.html'
 pk=PICKS[D]
 src=open(S+'build2.py').read();v3=open(S+'v3.js').read()
