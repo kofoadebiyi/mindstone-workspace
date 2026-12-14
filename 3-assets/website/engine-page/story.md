@@ -177,3 +177,31 @@ What changed
   - How it works and the help cards are also swipe rows, and the page is about a quarter shorter.
   - The avatar strip in "in the flow of work" is hidden on phones, and the assistant window is shorter.
   - Section headlines are left-aligned on phones, except the closing section.
+
+## Round 14 (14 Dec 2026): feature section positions, visuals come from the product
+
+**What Kofo said:** the feature copy stated facts instead of positioning ("Three numbers behind AI's impact" and its subhead didn't make sense). Each direction needs its own features, and A/B/C each test an angle. The visuals felt generic and fake. It wasn't clear what was the system and what was a person, and the "Nina, coach · Booked with Finance" card made no sense.
+
+**Copy approach:** the headline claims why this matters to the buyer. The subhead names the tension or the cost of the status quo. Feature titles say what the buyer gets.
+- A tests the buyer's question or job, B tests the capability, C tests who it serves.
+- Measurement A: "Answer the questions your board is asking about AI." B: "Measure every layer of impact." C: "Proof that holds up in every room."
+- Intervention A: "AI change that doesn't wait for you." B: "Adoption and return, driven by one system." C: "Everyone who has to make AI work gets what they need."
+- Chief AI Officer A: "Everything you'd hire a Chief AI Officer to do." B: "The work of a Chief AI Officer, from week one." C: "What a Chief AI Officer gives each part of the business."
+- Owner A: "Walk into every leadership meeting ready." B: "Know where to spend your time." C: "Make every AI call with evidence behind it."
+- The Measurement features stay on measurement only. They include no intervention.
+
+**Visuals:** rebuilt from the real Impact Dashboard and Rebel screens in the Mindstone Marketing Design System: Overview, Journey progress, Next steps, Compare and learn, Usage & cost, My team and Wins, plus the Rebel in-tool panel.
+- They use the Impact theme tokens (#F4F7FB ground, white cards, #6366F1 accent, icon tiles) and the product's own labels.
+- The colored glows and avatars are gone.
+- The in-tool visual now labels "You" in the AI assistant and the //m Mindstone suggestion separately.
+- The people visual is now the Champion view ("Check in with … · Send a nudge") plus coach office hours.
+
+**Built vs vision (check with product):**
+- Built, shown in design-system captures: journey stages (4 steps: Not using AI, Getting started, Apply, Business value), next actions, value estimate vs cost, compare and learn, workflows delegated, check-ins and nudges, wins, export, office hours, and the Rebel prompt suggestions.
+- To confirm:
+  - objectives by team with on-track status
+  - seat activation across Claude, ChatGPT and Copilot in one view
+  - champion candidates, which exist as a tool and are not seen as a screen
+  - Rebel offering a teammate's skill in-tool, which is likely vision
+- Business results: the product links wins to numbers the customer owns. It does not measure them directly, and the copy says so.
+- All figures are fictional Tarrowline demo data.
