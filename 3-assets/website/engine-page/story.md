@@ -369,3 +369,13 @@ Kofo set the headline, "The intelligent way to prove and scale AI ROI", and the 
 ## Round 28b: Kofo's adoption copy
 
 The adoption card on A, B and C now reads: "Pinpoint where adoption is thriving, stalling, or falling flat." with Kofo's body copy. The visuals are unchanged.
+
+## Round 28c: all four Measurement cards follow Kofo's pattern
+
+**The pattern:** the headline names the job the buyer gets done. The body first says why the usual measure falls short, then what you see and what you find.
+
+**New copy (same on A, B and C; visuals unchanged):**
+- **Adoption:** "Pinpoint where adoption is thriving, stalling, or falling flat." / "Usage metrics only tell half the story. See how your teams actually use AI day-to-day, and uncover the friction, blockers, and wins."
+- **Fluency:** "Know whether AI is becoming how the work gets done." / "One good week doesn't make a habit. See which teams keep coming back, reuse the skills they build, and keep their automations running."
+- **Impact:** "Prove what AI is worth, workflow by workflow." / "Time saved is a guess until it shows up in the numbers. See what each workflow costs now, in people's time and AI spend, next to what it cost before."
+- **Intervene:** "Step in the moment someone gets stuck." / "Reports tell you what happened last month. A nudge in the AI tool people already use helps them work smarter while the work is happening."
