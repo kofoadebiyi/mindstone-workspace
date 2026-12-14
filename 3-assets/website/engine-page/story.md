@@ -447,3 +447,12 @@ The adoption card on A, B and C now reads: "Pinpoint where adoption is thriving,
 ## Round 32: How it works, step 4
 Kofo: step 4 missed the mark. Steps 1–3 are what the customer does; step 4 had drifted into a different positioning line per direction ("Make the calls", "See what's working, and prove it").
 Change: step 4 is now the same ongoing loop on every direction. "Act on what it finds." The Engine nudges people inside their AI tools on its own; you and your AI Champions get the insights and next steps for the rest, and it tracks what changed. Visual: the Champion recommendation card.
+
+## Round 32b: How it works, rebuilt on Rebel's four steps
+Kofo: the header and subhead weren't clear (apply the lesson from the feature section: headline = what the buyer gets, subhead = how). Use what Rebel says.
+Steps (from Rebel): Get set up (we build your dashboard, you decide who sees what) → Connect your AI tools (approved through your own IT and security review) → Pick Champions, set goals (one per team, outcomes you already track) → See what's changing (usage, time saved, progress on goals, next steps). CTA: See it in action.
+Headers by hero letter:
+- A: "From AI activity to business results." (Rebel's line) / "We set it up with you and your IT team approves it. Your AI Champions lead the change, and you watch progress on the goals you already track."
+- B: "See results without running another project." / "We do the setup. You pick the Champions and the goals, and the Engine shows what's changing and what to do next."
+- C: "Up and running on the goals you already report on." / "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."
+New visuals: who sees what, IT approval on the connections card, Champions and goals per team (Legal still open), Finance change card with a next step. Demo data is fictional Tarrowline.
