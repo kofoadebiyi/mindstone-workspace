@@ -216,3 +216,10 @@ What changed
 - Avoided Akai's "numbers you can put in front of a board" wording.
 
 - Follow-up: "From … to …" headlines kept for B only, so the pattern is part of what B tests. A and C rewritten: "Know what AI is worth, and prove it.", "Keep AI change moving long after the launch.", "Your AI update, ready before anyone asks.", "Evidence behind every AI decision you make."
+
+## Round 16 (14 Dec 2026): feature sections say what the platform does
+
+Kofo: copy was not about the platform or its features ("know what AI is worth and prove it" is not its purpose). Benchmarks found in Mobbin: Dovetail "From noise to knowledge" (features as jobs) and Amplemarket "Built to power revenue heroes like you" (features by persona, outcome-led titles). Four other picks could not be opened from here.
+- Platform purpose used: it reads how people use AI, shows whether that is changing the work that matters and moving results, and steps in where it is not (measurement-model.md).
+- Headline = what the platform does in that direction's frame; line under it = how.
+- A = jobs you get done, B = capabilities, C = who it is built for. All 12 rewritten.
