@@ -126,3 +126,35 @@ Open
 - Feature 4 and the "in the flow of work" section overlap. Keep both, or let the feature carry it and cut the section?
 - Kofo's 7 picks: need screenshots or site names to check against.
 - All figures in the product moments are demo data for Tarrowline (fictional).
+
+## Round 11: features cut to three, copy and visuals simplified (14 Dec 2026)
+
+Kofo's feedback on round 10: the copy slid back into patterns she dislikes, the visuals explained instead of showing, and five screens was too much.
+
+What the Mobbin study showed about copy (Figma, Miro, Linear, Square, Overmind, Superhuman, Circle, Mixpanel, GitBook):
+- The feature title is a short phrase of 2 to 5 words, usually starting with a verb. Examples: "Always the latest version", "Multiplayer editing", "Watch your agents work", "Take any payment".
+- Each title gets one plain sentence about what you get, sometimes two. No eyebrow labels, numbering or lead-ins.
+- The section headline is one short line, with no subhead.
+
+What the study showed about visuals:
+- One floating UI element per feature, with a few words at most (Shopify Sidekick, Circle, Miro, Notion).
+- The motion carries the point: an event happens and you see the result.
+
+What changed
+- The five outcomes are grouped into three features:
+  - See: stalled or speeding up, and which teams need help.
+  - Prove: which investments pay off.
+  - Act: help in the flow of work, and where to send people.
+- Each feature has one product moment that plays out on screen:
+  - See: four team lines draw in, and Finance flattens and is flagged "Stalled".
+  - Prove: the return counts up to 4.3× as value and spend bars grow.
+  - Act: a request is typed into an assistant, Priya's skill is suggested, and then a coach is booked with Finance.
+- The copy is per direction: a short headline, then a 2 to 5 word title and one sentence for each feature.
+- The design is per hero letter:
+  - A: three cards.
+  - B: a list on the left and a stage on the right, playing on its own.
+  - C: one wide card with two below.
+
+Open
+- Kofo's 7 Mobbin picks are still unseen. They need screenshots or site names.
+- Feature "Act" and the "in the flow of work" section still overlap.
