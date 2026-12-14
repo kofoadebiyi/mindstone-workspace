@@ -462,3 +462,16 @@ Kofo (on B): likes the UI, but the "60% use it like a search engine" chip doesn'
 Changes:
 - Adoption: the chip is now an Insight card. "Everyone is active, but 9 of 15 only use AI to look things up." Recommended: "Share the ticket-summary skill with those 9 people." Buttons: Send nudge / Dismiss. On mobile it shows alone.
 - Fluency: Sankey of Finance's 24 workflows, 8 weeks ago → now. Manual 16 / one-off AI help 8 → manual 6, one-off AI help 5, reused skill 7, automation 4, agent 2. Header: "18 of 24 workflows now run on AI". Chips: "Skill reused 38×", "Agent matches bank lines". Fictional Tarrowline demo data.
+
+## Round 34: nudge "built for you", impact last, tips not lessons, copy pass
+Kofo:
+- Nudge: say "you've been doing this by hand, I built this for you, schedule it", not "someone else built a skill".
+- Put "Ground AI ROI" last, and sense-check it.
+- Intervention B: "2-minute lesson" is wrong. We help in the flow of work, so it should be a pop-up tip ("you've been iterating on this; you'll get better results if…").
+- Copy reads awkward, not like a B2B site ("Lift adoption with help that shows up mid-task").
+Changes:
+- Every nudge now reads: "You've matched these by hand for 4 weeks. I built you a skill that does it in one step." Buttons: Run once / Schedule weekly. Chip: "Runs every Monday".
+- Measurement order on A, B and C: adoption, fluency, nudge, intervene, impact.
+- Impact sense check: the copy promises operational outcomes, reclaimed capacity, and tokens spent versus value. The visuals now show all three: $16,600 back a month for $1,100 of AI spend; 7.0 → 3.4 days to close; 46 hours a week back. Math checks: $41,200 − $24,600 = $16,600 (40% lower cost), and the $24,600 includes the $1,100 of AI spend.
+- Lessons became tips: "You've rewritten this summary 4 times. You'll get it right first time if you paste an example of the format you want." The "Lesson" tags are now "Tip" or "Tips".
+- Copy pass on the Intervention, Chief AI Officer and Owner feature cards, e.g. "Drive adoption with real-time support.", "Equip AI Champions to redesign how work gets done.", "Focus effort where ROI comes fastest.", "Drive AI change in every team at once.", "Give every leader a Chief AI Officer's view.", "Fix problems as they happen, not after they're reported.", "Scale yourself through your AI Champions."
