@@ -379,3 +379,19 @@ The adoption card on A, B and C now reads: "Pinpoint where adoption is thriving,
 - **Fluency:** "Know whether AI is becoming how the work gets done." / "One good week doesn't make a habit. See which teams keep coming back, reuse the skills they build, and keep their automations running."
 - **Impact:** "Prove what AI is worth, workflow by workflow." / "Time saved is a guess until it shows up in the numbers. See what each workflow costs now, in people's time and AI spend, next to what it cost before."
 - **Intervene:** "Step in the moment someone gets stuck." / "Reports tell you what happened last month. A nudge in the AI tool people already use helps them work smarter while the work is happening."
+
+## Round 29: Kofo's copy for fluency and impact; intervene split into two cards
+
+- **Fluency:** "Chart the shift from manual to AI workflows."
+- **Impact:** "Ground AI ROI in outcomes that matter to your business."
+- **Nudges (learning in the flow of work):** "Nudge smarter habits without slowing teams down."
+- **Human intervention (new card):** "Target human support and intervention with better signals."
+- The em dashes in Kofo's body copy became commas.
+- The new card shows technical, cultural and personal bottlenecks, each with who should step in:
+  - A: the existing interventions card.
+  - B: three floating bottleneck cards.
+  - C: a "Where to step in" window.
+- Each grid now holds five cards:
+  - A: the fifth card is a full-width row.
+  - B: impact and intervention sit side by side.
+  - C: the fifth card is a full-width window row.
