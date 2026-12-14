@@ -1,29 +1,8 @@
 # Engine test page
 
-One review board for the Transformation Engine page test: `index.html`. Open it in a browser.
-- **Switches:** Direction (Measurement, Intervention, Chief AI Officer, Owner), Design (B Mindstone brand, C navy and ivory for homepage C), Hero A/B/C inside the board, and Show notes (demo labels and gaps; off by default).
-- **Links:** `#o-c` means direction, design. For example `#i-b` is Intervention in the Mindstone brand.
-- The story, coverage of the brief, built vs bet, gaps and Kofo's verdicts: `story.md`.
-- Earlier rounds (section-by-section options) are in git history.
-
-## Hero
-
-- **Moved from:** claude.ai artifact "Engine hero options", https://claude.ai/artifact/845y1m1rNGdmBEexHg4NwB (version 1797244808-8584, copied 14 Dec 2026). The repo copy is now the working source.
-- **Status:** locked set of heroes for the test (three per direction). B (Mindstone brand) and C (navy & ivory, homepage C) looks via the Design switch.
-- **Fixed on every option:** eyebrow "Transformation Engine by Mindstone", button "Register for a free trial", no product screen above the fold (words over a quiet motion background). Product views move to the sections below and use the fictional Tarrowline demo data, labelled as demo.
-
-## Directions and picks
-
-| Direction | The bet | Kofo's pick | Claude's pick |
-|---|---|---|---|
-| 1 · Measurement | Measure change that drives outcomes; diagnose workflow friction; intervene in the flow of work. | M-B: "Go beyond AI usage. Measure the business impact." (calm current) | M-A: "Measure AI's impact on the business, beyond usage." (converging lines) |
-| 2 · Intervention | The Engine reads the evidence and says what to do next, tied to a goal. | I-B: "The system for driving AI change and ROI" (ripples) | none |
-| 3 · Chief AI Officer in a box | Buyers without a CAIO want the role's work done, not another hire. | none yet | C-A: the box (wireframe cube) |
-| 4 · Enables the owner | The AI goal owner needs to be equipped to deliver it, not replaced. | none yet | O-A: "Show your leadership team what AI is delivering, and what comes next." (a team behind you) |
-
-The hero set is locked: all three options per direction go into the test.
-
-## Notes
-- Linking actions to a specific objective (Intervention) is roadmap direction, not shipped: treat it as a bet.
-- Customer logos (QIMA, Devolutions, Epignosis, Memrise, Risk Ledger) are in `img/`.
-- No numbers on the heroes. Figures in the product views are demo data, not claims.
+One file: `index.html`. Open it in a browser.
+- **Review board (top bar):** Message direction (Measurement, Intervention, Chief AI Officer, AI owner), Headline A/B/C, and Review notes (sources and launch checks; off by default).
+- **Links:** `#<direction><headline>`, for example `#i1` or `#o2`. Add `n` to turn notes on: `#c1n`.
+- **What changed in the Dec 2026 rebuild and why:** `CHANGES.md`. Earlier rounds are in git history.
+- Customer logos (QIMA, Devolutions, Epignosis, Memrise, Risk Ledger) are in `img/` and inlined in the page.
+- Figures in product views are fictional Tarrowline demo data, labelled on the page.
