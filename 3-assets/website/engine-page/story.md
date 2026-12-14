@@ -443,3 +443,7 @@ The adoption card on A, B and C now reads: "Pinpoint where adoption is thriving,
     - B: "Getting started takes two steps from you."
     - C: "You bring the tools and the goals. The Engine brings the know-how."
   - IT sign-off and setup time are still left to sales.
+
+## Round 32: How it works, step 4
+Kofo: step 4 missed the mark. Steps 1–3 are what the customer does; step 4 had drifted into a different positioning line per direction ("Make the calls", "See what's working, and prove it").
+Change: step 4 is now the same ongoing loop on every direction. "Act on what it finds." The Engine nudges people inside their AI tools on its own; you and your AI Champions get the insights and next steps for the rest, and it tracks what changed. Visual: the Champion recommendation card.
