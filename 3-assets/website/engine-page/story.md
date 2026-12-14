@@ -266,3 +266,19 @@ Kofo: headlines better, subs and features not; my "good" example still off. Comp
   - Subs are one breath.
 - What was wrong with my example: the title's verb was "see". The body narrated demo data that the visual already shows. It ran four sentences and ended on a weak payoff.
 - Applied to all 12 sections. Headlines were kept. A = outcome titles, B = labels with concrete bodies, C = "Role: what they get".
+
+## Round 22: each feature is a buyer problem, solved
+Kofo: round 21 copied the surface of the Mobbin examples and missed what makes them work. In "Turn hours of prospecting into minutes" and "Save 10 hours on research", the title names a problem the buyer has and says the feature solves it.
+- Lesson: for each feature, first write down the buyer's problem. Then the title states that problem solved, in the buyer's words. The body says how Mindstone solves it.
+- Problems used:
+  - coaching spread thin across teams that only look active
+  - rollouts fading back to manual
+  - no answer when finance asks about return
+  - AI cut off from the goals the board tracks
+  - fixing the wrong blocker
+  - help that doesn't stick
+  - not knowing a team is struggling
+  - pilots that never become how work gets done
+  - idle licences
+  - chasing reports and success stories
+- No invented numbers. Where Amplemarket would use a %, we use the before and after instead.
