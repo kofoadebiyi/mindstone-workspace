@@ -1,4 +1,4 @@
-# Scheduled tasks
+# Kofo's scheduled tasks
 
 Kofo's recurring automations, as of 2026-12-14. The full prompt for each one lives in the scheduled task itself. Ask Claude to show or change one by name. Run `/routines` for a health check.
 
