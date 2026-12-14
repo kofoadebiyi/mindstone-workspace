@@ -1,6 +1,8 @@
 # Transformation Engine: identity options
 
-**Draft: options for Kofo, not decided.** Nothing here is live. Nothing has been changed on the site, in the product or in Notion.
+**Decision (Kofo, 14 Dec 2026): the name stays "Transformation Engine". The company has decided it. Routes B–D (new names) are parked. Only Route A applies: build an identity around the existing name.**
+
+**Draft: options for Kofo.** Nothing here is live. Nothing has been changed on the site, in the product or in Notion.
 
 Prepared 14 Dec 2026. Question from Kofo: "Transformation Engine" feels too basic. Can the product have its own identity under Mindstone?
 
