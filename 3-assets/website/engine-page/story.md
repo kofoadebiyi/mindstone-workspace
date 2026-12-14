@@ -317,3 +317,13 @@ After a team call, Kofo set the three features to highlight: nudges, interventio
 - Each direction keeps its angle: A = jobs, B = the three features named plainly, C = by person.
 - Headlines changed where the old ones no longer fit: Owner A is now "Help every team without being in every team.", Owner B is now "Three ways to move every team."
 - Overlap to fix next: the "Help that shows up where people work" section below now repeats the nudge idea on these directions.
+
+## Round 26: Measurement feature section uses Kofo's headline, as a grid
+Kofo set the headline, "The intelligent way to prove and scale AI ROI", and the sub, "Track usage, fluency, and impact and intervene in the flow of work." She asked for a feature grid like three Mobbin links.
+- I couldn't open those links: they aren't in her saved Mobbin items, and the search doesn't return them. I used close grid patterns instead (Twenty, Linear, Attio, Miro): cards with product UI on top and a short title and line below.
+- There are four cards, the same for every hero letter: Usage (new screen showing active people by tool), Fluency (depth of use), Impact (cost and return), and Intervene in the flow of work (nudge in the AI tool).
+- A "Floating UI" picker on the section switches between three styles:
+  1. a single product card
+  2. the card plus floating chips and a cursor
+  3. an app window cropped off the card edge
+- Demo numbers match How it works: 612 / 488 / 391 / 96 people by tool.

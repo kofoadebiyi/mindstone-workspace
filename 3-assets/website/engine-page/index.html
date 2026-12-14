@@ -1344,6 +1344,46 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .f9-ls li.on{background:#EEF2FF;color:#0F172A;font-weight:600;box-shadow:inset 3px 0 0 #6366F1}.f9-ls li.on span{background:#6366F1;color:#fff}
 .f9-lf{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
 .f9-lf small{font-size:11px;color:#64748B}
+/* round 26: usage card, feature grid, floating UI styles */
+.f9-us{width:min(100%,340px)}
+.f9-ur{display:grid;grid-template-columns:10px 64px 1fr 34px;gap:8px;align-items:center;padding:7px 0;font-size:12px}
+.f9-ur .d{width:8px;height:8px;border-radius:50%}
+.f9-ur b{font-weight:600;color:#0F172A}
+.f9-ur i{height:8px;border-radius:99px;background:#F1F5F9;overflow:hidden}
+.f9-ur i em{display:block;height:100%;border-radius:99px;opacity:.85}
+.f9-ur .n{text-align:right;color:#64748B;font-variant-numeric:tabular-nums}
+.f9-uf{display:flex;justify-content:space-between;align-items:baseline;margin-top:8px;padding-top:10px;border-top:1px solid #EEF2F7;font-size:12px;color:#64748B}
+.f9-uf b{font-size:20px;color:#0F172A;letter-spacing:-.02em}
+.f9-fr{position:relative;display:flex;justify-content:center;align-items:center;width:100%;height:100%}
+.f9-wb,.f9-fl{display:none}
+.xsel button{font-size:12px}
+.f9-g4{position:relative}
+.f9-g4 .f7-4 .f7-cv{height:400px}
+/* style 2: floating chips and cursor */
+.st2 .f9-fl{display:flex;position:absolute;z-index:3;align-items:center;gap:8px;background:#fff;border:1px solid #E8EDF5;border-radius:12px;padding:8px 12px;font:600 12px Figtree,sans-serif;color:#0F172A;box-shadow:0 18px 36px -14px rgba(15,23,42,.28);animation:f9fl 5s ease-in-out infinite}
+.st2 .f9-fl-a{top:14%;right:6%}.st2 .f9-fl-a i.up{width:0;height:0;border:5px solid transparent;border-bottom:7px solid #16A34A;margin-top:-6px}
+.st2 .f9-fl-b{bottom:9%;left:5%}.st2 .f9-fl-b>span{display:flex;flex-direction:column;font-weight:500;color:#64748B;font-size:11px}.st2 .f9-fl-b b{color:#0F172A;font-size:12px}.st2 .f9-fl-b .xav{width:28px;height:28px;font-size:10px}
+.st2 .f9-fl-c{top:10%;left:5%;flex-direction:column;align-items:flex-start;gap:0;background:#ECFDF5;border-color:#A7F3D0}.st2 .f9-fl-c small{font-size:10.5px;color:#047857;font-weight:600}.st2 .f9-fl-c b{font-size:20px;color:#065F46;letter-spacing:-.02em}
+.st2 .f9-fl-d{bottom:16%;right:14%;background:none;border:0;box-shadow:none;padding:0;gap:2px;align-items:flex-start}.st2 .f9-fl-d em{font-style:normal;font-size:11px;background:#7C3AED;color:#fff;border-radius:6px;padding:2px 7px;margin-top:16px}
+@keyframes f9fl{50%{transform:translateY(-6px)}}
+/* style 3: cropped app window bleeding off the card */
+.st3 .f9-cv{align-items:flex-start!important;justify-content:flex-start!important;padding:36px 0 0 36px!important;overflow:hidden}
+.st3 .f9-fr{display:block;width:118%;height:auto;min-height:120%;background:#fff;border:1px solid #E4E8F1;border-radius:14px 0 0 0;box-shadow:0 30px 60px -30px rgba(15,23,42,.35);padding:0 0 0 0}
+.st3 .f9-wb{display:flex;align-items:center;gap:6px;height:34px;padding:0 14px;border-bottom:1px solid #EEF2F7;background:#FBFCFE;font:600 11px Figtree,sans-serif;color:#94A3B8}
+.st3 .f9-wb i{width:8px;height:8px;border-radius:50%;background:#E2E8F0}.st3 .f9-wb span{margin-left:8px}
+.st3 .f9-fr>.f9-k,.st3 .f9-fr>.f9-as{box-shadow:none!important;border:0!important;margin:0!important;width:min(100%,380px)!important;padding:18px 20px}
+.st3 .f9-fr>.f9-as{height:300px;position:relative}
+.st3 .f9-fr>.f9-as .f9-win2{border:0;box-shadow:none}
+@media (max-width:760px){.f9-g4 .xsel{display:none}}
+.st2 .f9-fl-b{bottom:auto;top:9%;left:auto;right:4%}
+.st2 .f9-fl-c{top:auto;bottom:12%;left:4%}
+.st2 .f9-fl-d{bottom:24%;right:28%}
+.st3 .f9-cv>.f9-fr{width:118%!important;max-width:none!important;flex:none!important;align-self:flex-start!important}
+.st3 .f9-fr>.f9-k,.st3 .f9-fr>.f9-as{width:420px!important;max-width:none!important}
+.st3 .f9-fr>.f9-as{height:310px}
+.st3 .f9-fr>.f9-as .f9-win2>.f9-bar{display:none}
+.st2 .f9-fl-c{bottom:auto;top:10%;left:auto;right:4%}
+.st3 .f9-cv>.f9-fr{width:126%!important}
 
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
@@ -2199,10 +2239,15 @@ V8.interv=()=>`<div class="f9-k f9-ns">${H9('Interventions','Where a person shou
 V8.learn=()=>`<div class="f9-k f9-ls">${H9('Learning in the flow of work','Hand AI the whole reconciliation','2-minute lesson, shown in Claude on the file that’s open')}
   <ol>${['Paste in this month’s bank export','Ask it to match lines and flag gaps','Check the 14 lines it flags'].map((t,i)=>`<li class="${i<1?'d':i===1?'on':''}" style="--i:${i}"><span>${i+1}</span>${t}</li>`).join('')}</ol>
   <div class="f9-lf"><small>Step 2 of 3</small>${BT9('Try it on this file','Done')}</div></div>`;
+V8.usage=()=>`<div class="f9-k f9-us">${H9('Usage','Who uses AI, and where','Last 30 days · 1,600 people')}
+  ${[['Claude',612,'#D97757'],['ChatGPT',488,'#10A37F'],['Copilot',391,'#2563EB'],['Gemini',96,'#8B5CF6']].map(([t,n,c],i)=>`<div class="f9-ur" style="--i:${i}"><span class="d" style="background:${c}"></span><b>${t}</b><i><em style="width:${Math.round(n/6.2)}%;background:${c}"></em></i><span class="n">${n}</span></div>`).join('')}
+  <div class="f9-uf"><span>Active this week</span><b>69%</b></div></div>`;
+const FL={usage:`<span class="f9-fl f9-fl-a"><i class="up"></i>+8% active this week</span>`,
+ depth:`<span class="f9-fl f9-fl-b">${av('priya')}<span><b>Priya Shah</b>Hands AI whole tasks</span></span>`,
+ worth:`<span class="f9-fl f9-fl-c"><small>Cost of this workflow</small><b>−40%</b></span>`,
+ nudge:`<span class="f9-fl f9-fl-d"><svg viewBox="0 0 22 22" width="22" height="22"><path d="M3 2l15 8-6.5 1.5L8.5 18z" fill="#111827" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><em>Felix</em></span>`};
 const F8={
- m:[{h:'See exactly where AI is paying off.',l:'',f:[['depth','Put coaching where it will pay off','See who hands AI whole tasks and who only asks it quick questions, team by team.'],['split','Catch teams sliding back to old habits','Track how much of each workflow people now do with AI, or hand to AI completely, week by week.'],['worth','Put a dollar figure on AI','People’s time plus AI spend for each workflow, next to what it cost before. The number your CFO wants.'],['goal','See which goals AI is moving','Link the work AI has changed to goals you already track, like closing the books faster.']]},
-    {h:'Every layer of AI impact, measured.',l:'',f:[['depth','Depth of use','Who hands AI whole tasks and who only asks it quick questions. Tells you where coaching will pay off.'],['split','Changed work','How much of each workflow people do alone, with AI, or hand to AI. Tells you whether the change is sticking.'],['worth','Return','People’s time plus AI spend, against the cost before AI. Tells you what AI saves, in dollars.'],['goal','Business outcomes','The goals you already track, linked to the work AI has changed. Tells you whether AI is moving the business.']]},
-    {h:'Answers for every leader who asks about AI.',l:'',f:[['goal','For your CEO: is AI moving our goals?','Progress on the goals you set, and the changed work behind each one.'],['worth','For your CFO: what are we getting back?','What each workflow costs now, in people’s time and AI, against what it cost before.'],['split','For operations: has the work really changed?','Which workflows run with AI now, and which have slid back.'],['depth','For team leads: who needs help?','Who hands AI real work and who is still at quick questions.']]}],
+ m:[{h:'The intelligent way to prove and scale AI ROI',l:'Track usage, fluency, and impact and intervene in the flow of work.',g:1,f:[['usage','Usage','See who uses AI, which tools, and how often, across every team.'],['depth','Fluency','Know who hands AI whole tasks and who still uses it like a search engine.'],['worth','Impact','Put a dollar figure on changed work, and link it to the goals you track.'],['nudge','Intervene in the flow of work','Nudges and short lessons reach people inside the AI tools they already use.']]},{h:'The intelligent way to prove and scale AI ROI',l:'Track usage, fluency, and impact and intervene in the flow of work.',g:1,f:[['usage','Usage','See who uses AI, which tools, and how often, across every team.'],['depth','Fluency','Know who hands AI whole tasks and who still uses it like a search engine.'],['worth','Impact','Put a dollar figure on changed work, and link it to the goals you track.'],['nudge','Intervene in the flow of work','Nudges and short lessons reach people inside the AI tools they already use.']]},{h:'The intelligent way to prove and scale AI ROI',l:'Track usage, fluency, and impact and intervene in the flow of work.',g:1,f:[['usage','Usage','See who uses AI, which tools, and how often, across every team.'],['depth','Fluency','Know who hands AI whole tasks and who still uses it like a search engine.'],['worth','Impact','Put a dollar figure on changed work, and link it to the goals you track.'],['nudge','Intervene in the flow of work','Nudges and short lessons reach people inside the AI tools they already use.']]}],
  i:[{h:'Get every team past the AI plateau.',l:'',f:[['nudge','Nudge people at the right moment','When someone does a task the slow way, a short prompt in their AI tool points to a better one, like a skill a colleague already built.'],['interv','Step in where a nudge isn’t enough','When a team is stuck on trust or purpose, the Engine recommends an intervention, like a workflow clinic or a leader conversation, and who should run it.'],['learn','Teach the skill while the task is open','A two-minute lesson inside the AI tool, built around the work in front of them. People learn by doing it.']]},
     {h:'An AI coach in every tool, for every employee.',l:'',f:[['nudge','Nudges','Short prompts inside Claude, ChatGPT, Copilot or Gemini, sent when the Engine sees a better way to do the task.'],['interv','Interventions','Recommended actions for leaders and AI Champions, from a check-in to a workflow clinic, when a team needs more than a prompt.'],['learn','Learning in the flow of work','Short lessons inside the AI tool, tied to the task at hand, so new skills stick.']]},
     {h:'The right help for everyone driving AI change.',l:'',f:[['nudge','For employees: a nudge at the right moment','A better way to do the task, shown in the AI tool they already use.'],['interv','For leaders and AI Champions: where to step in','The interventions worth their time, with the team and the reason.'],['learn','For anyone new to AI: learning inside the task','A short lesson on the work they’re doing, right where they’re doing it.']]}],
@@ -2212,9 +2257,11 @@ const F8={
  o:[{h:'Help every team without being in every team.',l:'',f:[['nudge','Let nudges do the first pass','Most people just need a pointer. The Engine sends it in their AI tool, so you don’t have to chase.'],['interv','Know where you’re needed','When it takes a person, you get the intervention to run, the team and the reason.'],['learn','Get people learning without booking a session','Short lessons in the AI tool, built around the task they’re doing.']]},
     {h:'Three ways to move every team.',l:'',f:[['nudge','Nudges','Prompts inside the AI tool when there’s a better way to do the task, sent automatically.'],['interv','Interventions','A ranked list of where you or your AI Champions should step in, with the reason.'],['learn','Learning in the flow of work','Short lessons inside the AI tool, tied to the task people are doing.']]},
     {h:'Built for whoever owns AI at your company.',l:'',f:[['nudge','Nudges that do the chasing for you','Every employee gets a pointer in their AI tool when there’s a better way.'],['interv','Interventions you can act on this week','Where to step in, who should run it, and why.'],['learn','Learning that happens in the work','Short lessons in the AI tool, on the task in front of them.']]}]};
-const F8CV=v=>`<div class="f7-cv f9-cv f9-v-${v}">${V8[v]()}</div>`;
+const F8CV=v=>`<div class="f7-cv f9-cv f9-v-${v}"><div class="f9-fr"><div class="f9-wb"><i></i><i></i><i></i><span>Mindstone</span></div>${V8[v]()}${FL[v]||''}</div></div>`;
 const F8M=F=>`<div class="f7-mob" data-run="f7m"><div class="f7-trk">${F.map(([v,t,p],i)=>`<div class="f7-sl" data-i="${i}">${F8CV(v)}<h3>${t}</h3><p>${p}</p></div>`).join('')}</div><div class="f7-nav"><span class="f7-ct"><b>1</b> / ${F.length}</span><span class="f7-dt">${F.map((x,i)=>`<i data-i="${i}"></i>`).join('')}</span></div></div>`;
 const FEAT=()=>{const k=pk('feat'),{h,l,f:F}=F8[dir][k];const hd=`<h2>${h}</h2>${LD(l)}`,M=F8M(F);
+ const fu=PICK[dir+'.fui']||0,FS=`<div class="xsel" data-s="fui"><span>Floating UI</span>${['1','2','3'].map((x,j)=>`<button data-k="${j}" class="${j===fu?'on':''}">${x}</button>`).join('')}</div>`;
+ if(F8[dir][k].g)return `<section class="zs f7 f9-g4 st${fu+1}">${FS}<div class="in"><div class="ctr">${hd}</div>${M}<div class="f7-3 f7-dk f7-4">${F.map(([v,t,p])=>`<div class="f7-card" data-run="f7">${F8CV(v)}<h3>${t}</h3><p>${p}</p></div>`).join('')}</div></div></section>`;
  if(k===0)return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div>${M}<div class="f7-3 f7-dk${F.length===4?' f7-4':''}">${F.map(([v,t,p])=>`<div class="f7-card" data-run="f7">${F8CV(v)}<h3>${t}</h3><p>${p}</p></div>`).join('')}</div></div></section>`;
  if(k===1)return `<section class="zs f7">${SEL('feat','Features')}<div class="in"><div class="ctr">${hd}</div>${M}<div class="f7-ac f7-dk" data-run="f7a"><div class="f7-ls">${F.map(([v,t,p],i)=>`<button data-i="${i}"><h3>${t}</h3><p>${p}</p><i><b></b></i></button>`).join('')}</div>
   <div class="f7-stg">${F.map(([v],i)=>`<div class="f7-sv" data-i="${i}">${F8CV(v)}</div>`).join('')}</div></div></div></section>`;
@@ -2279,7 +2326,7 @@ dirsEl.insertAdjacentHTML('beforeend',DIRS.map(([k,n])=>`<button data-d="${k}">$
 const show=()=>{const d=HB.D.find(x=>x.id===MAP[dir]),hi=Math.min(HEROPICK[dir],d.opts.length-1);
  dirsEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.d===dir));desEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===des));
  document.body.classList.toggle('dc',des==='c');document.body.classList.toggle('notes',NOTES);
- board.innerHTML=`<div class="why2"><span class="nt"><b>Round 25.</b> Fresh pass as a website copywriter: buyer-outcome headlines, one-line subs, feature titles that state the value, bodies that say how. A: jobs, B: capabilities, C: who it’s for. Demo company: Tarrowline (fictional).</span>
+ board.innerHTML=`<div class="why2"><span class="nt"><b>Round 26.</b> Fresh pass as a website copywriter: buyer-outcome headlines, one-line subs, feature titles that state the value, bodies that say how. A: jobs, B: capabilities, C: who it’s for. Demo company: Tarrowline (fictional).</span>
  <div class="dirs" style="margin-top:10px"><span style="color:#64748B">Hero</span><span class="hsel">${d.opts.map((o,i)=>`<button data-h="${i}" class="${i===hi?'on':''}">${'ABC'[i]}</button>`).join('')}</span><span class="demo">Locked hero options for this direction.</span></div></div>
  <div class="page">${HB.frame(d,d.opts[hi])}${BAND()}${FEAT()}${S3()}${FLOWW()}${FIELD()}${S5()}${CLOSE()}</div>`;
  HB.run();arm();try{history.replaceState(null,'','#'+dir+'-'+des)}catch(e){}};
