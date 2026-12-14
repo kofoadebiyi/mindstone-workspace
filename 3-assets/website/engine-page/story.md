@@ -306,3 +306,14 @@ Kofo's brief: the section explains how the Engine works so the claims are believ
 - Corrected a false claim: the old copy said "Your people don't install anything". It now says people add the Mindstone helper, framed as tips as they work, not surveillance. Gemini added to the tools.
 - Demo numbers lined up with the feature section: close 7.0 → 3.4, return $16,600 a month.
 - Not on the page by choice: IT sign-off, time to first view, and onboarding. Those are for sales.
+
+## Round 25: Intervention, Chief AI Officer and Owner lead with three features
+After a team call, Kofo set the three features to highlight: nudges, interventions and learning in the flow of work. This applies to Intervention, Chief AI Officer and Owner. Measurement keeps its four measurement features.
+- How I read the three:
+  - Nudges: short prompts in the person's AI tool when there's a better way, like a colleague's skill.
+  - Interventions: when a nudge isn't enough, the Engine recommends a person-led action (workflow clinic, leader conversation, Champion check-in) and who should run it.
+  - Learning in the flow of work: a short lesson inside the AI tool, built around the task that's open.
+- New visuals: a "Nudge" panel (the in-tool skill suggestion, relabeled), an "Interventions" card, and a "Learning in the flow of work" lesson card that is a vision mock-up, not a built screen.
+- Each direction keeps its angle: A = jobs, B = the three features named plainly, C = by person.
+- Headlines changed where the old ones no longer fit: Owner A is now "Help every team without being in every team.", Owner B is now "Three ways to move every team."
+- Overlap to fix next: the "Help that shows up where people work" section below now repeats the nudge idea on these directions.
