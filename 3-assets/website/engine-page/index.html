@@ -2337,6 +2337,315 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .pf-foot>div b em{font-style:normal;color:#A5B4FC}
 .dc .pf-foot>div b{font-family:Newsreader,Georgia,serif;font-weight:500}
 
+/* ===== zy_end (round 38): LOGO band, WHO, FAQ, CLOSE layout ===== */
+
+/* Logo band: label and logos as one centered group; 2 x 2 on phones */
+.zb2 .in{justify-content:center;gap:clamp(20px,3vw,40px)}
+.zb2 .zb-l{white-space:nowrap}
+@media(max-width:900px){.zb2 .in{flex-direction:column;gap:14px}}
+@media(max-width:520px){.zb2 .zlogos{display:grid;grid-template-columns:repeat(2,auto);justify-content:center;justify-items:center;gap:18px 40px}}
+
+/* Background rhythm: HOW is dark in letters A/B and light in C.
+   A/B: WHO white, FAQ tint. C: WHO tint, FAQ white with a hairline. */
+.ar-wa,.ar-wb,.dc .ar-wb{background:#fff}
+.ar-wc{background:#F5F5F9}.dc .ar-wc{background:#f3f1ec}
+.zs.pq1{background:#F5F5F9}.dc .zs.pq1{background:#f3f1ec}
+.zs.pq1-c,.dc .zs.pq1-c{background:#fff;border-top:1px solid #E6E8EE}
+.ar-wc .ar-stage{background:radial-gradient(90% 90% at 20% 0%,#EEF0FF 0,transparent 70%),#fff}
+
+/* WHO letter B: preview sized to the mocks */
+.ar-wb .ar-tv{min-height:360px}
+.ar-wb .ar-pane .ar-ui{transform:none}
+.ar-mob{display:none}
+@media(max-width:640px){
+ .ar-wb .ar-tabs{display:none}
+ .ar-mob{display:grid;gap:16px;margin-top:32px}
+ .ar-mob .ar-card .ar-tx{padding:20px 20px 4px}
+ .ar-mob .ar-card .ar-stage{background:transparent;padding:16px 16px 20px;min-height:0}
+}
+
+/* WHO letter C: one left edge for the left-column text, tighter rows, balanced lede */
+.ar-wc .lds{text-wrap:balance}
+.ar-row .ar-tx{width:100%;max-width:420px;box-sizing:border-box}
+@media(min-width:901px){.ar-rows{gap:14px;margin-top:32px}.ar-row{gap:56px}.ar-row .ar-stage{min-height:0;padding:24px}.ar-goal{margin-top:36px}}
+@media(max-width:900px){.ar-rows{gap:28px}.ar-row{gap:14px}}
+
+/* Employee weekly-email card */
+.ar-mail{padding:0;overflow:hidden}
+.ar-mh{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid #EEF0F6;background:#FAFAFD}
+.ar-mh b{display:block;font-size:13.5px;color:#0F172A}
+.ar-mh small{display:block;font-size:12px;color:#64748B}
+.ar-mi{flex:none;width:30px;height:30px;border-radius:9px;background:#F5F3FF;border:1px solid #DDD6FE;display:grid;place-items:center}
+.ar-mi .ar-mk{font-size:11px}
+.ar-mt{padding:14px 16px 4px}
+.ar-mt small{display:block;font-size:12px;color:#64748B;margin-bottom:4px}
+.ar-mt p{margin:0;font-size:13.5px;line-height:1.45}
+.ar-mf{display:flex;align-items:center;gap:10px;padding:10px 16px 14px}
+.ar-mf .ar-btn{margin-top:0}
+.ar-lk{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:#64748B}
+.ar-lk svg{width:12px;height:12px}
+
+/* FAQ: one column, max 820px, eyebrow, in every layout */
+.pq1 .pq-col{max-width:820px;margin:0 auto}
+.pq1 .pq-hd{margin-bottom:clamp(28px,3.5vw,48px);text-align:left}
+.pq1 .pq-hd h2,.pq1 .pq-hd .lds{margin-left:0;margin-right:0}
+
+/* Close: the CTA is a real link now */
+.closer2 a.btn2{text-decoration:none;position:relative}
+.closer2 a.btn2:focus-visible,.mcta:focus-visible{outline:3px solid #A5B4FC;outline-offset:3px}
+
+/* Mobile sign-up bar (zz_qc.css is not loaded by build2, so it lives here too) */
+.mcta{display:none;text-decoration:none}
+@media(max-width:760px){.mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;justify-content:center;align-items:center;min-height:48px;border-radius:12px;background:var(--act,#4F46E5);color:#fff;font:600 15px Figtree,sans-serif;box-shadow:0 8px 24px rgba(15,23,42,.25);transform:translateY(90px);transition:transform .3s}.mcta.on{transform:none}}
+
+/* ===== zy_feat (round 38): features section screens and layout ===== */
+/* demo-data caption under each features head */
+.zyf-demo{display:inline-flex;align-items:center;gap:7px;margin:16px 0 0;font:500 12.5px/1.3 Figtree,sans-serif;color:#94A3B8;letter-spacing:.01em}
+.zyf-demo i{width:6px;height:6px;border-radius:50%;background:#C7D2FE;flex:none}
+.dc .zyf-demo{color:#8A93A8}
+@media (max-width:900px){.zyf-demo{display:flex;font-size:12px}}
+
+/* "Coming soon" on the in-tool skill nudge */
+.zyf-soon{margin-left:auto;font:600 10px/1 Figtree,sans-serif;font-style:normal;letter-spacing:.04em;text-transform:uppercase;color:#92400E;background:#FEF3C7;border:1px solid #FDE68A;border-radius:999px;padding:4px 8px;white-space:nowrap}
+.mg-nd .h{display:flex;align-items:center;gap:6px}
+
+/* avatar initials always readable */
+.fmi .xav,.fco-s .xav{display:grid;place-items:center;color:#fff!important;font-weight:700;line-height:1;flex:none;border-radius:50%}
+.fmi-who .xav{width:34px;height:34px;font-size:12px}
+.fco-ld .xav,.fco-ch .xav{font-size:11px}
+.fco-mini .stk .xav{width:26px;height:26px;font-size:10px;margin-left:-4px;border:2px solid #fff}.fco-mini .stk .xav:first-child{margin-left:0}
+
+/* chips: the value is the emphasis, the label is quieter */
+.fmi-ch{font-weight:500;color:#475569}
+.fmi-ch b{color:#0F172A;font-weight:700}
+.fmi-ch.g{color:#047857;font-weight:600}.fmi-ch.g b{color:#065F46;font-weight:700}
+.fco-s .mg-chip b{font-weight:700}
+
+/* i: suggested next actions (no ranking, no $) */
+.fmi-rk.zyf-na .r{display:flex;align-items:center;gap:10px;padding:10px 6px;border-bottom:1px solid #F1F5F9;border-radius:0;background:none}
+.fmi-rk.zyf-na .r b{flex:1;min-width:0}
+.zyf-na .r:last-child{border-bottom:0}
+.fmi-rk.zyf-na .dot{display:block;flex:none;width:7px;height:7px;border-radius:50%;background:#8B5CF6}
+.fmi-rk.zyf-na .tm{flex:none;width:auto;height:auto;border-radius:999px;background:#F1F5F9;color:#475569;font:600 11px Figtree,sans-serif;padding:3px 9px;display:inline-block}
+
+/* m1: clinic chip pinned to the Procurement card */
+.fmi-fan .fmi-k.f1{position:relative}
+.fmi-fan .fmi-ch.zyf-cl{top:auto;bottom:-18px;right:-40px}
+
+/* o: AI update with the canon numbers side by side */
+.zyf-rep{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.zyf-rep>div{border:1px solid #EEF2F7;border-radius:10px;padding:9px 11px;background:#fff}
+.zyf-rep small{display:block;font-size:11px;color:#64748B}
+.zyf-rep b{display:block;font-size:19px;letter-spacing:-.01em;margin:2px 0 1px;white-space:nowrap;color:#0F172A}
+.zyf-rep em{font-style:normal;font-size:11px;color:#94A3B8}
+.zyf-rep .g{background:#ECFDF5;border-color:#A7F3D0}.zyf-rep .g b{color:#047857}
+.zyf-trk{display:flex;align-items:center;gap:7px;margin-top:10px;font-size:12.5px;font-weight:600;color:#15803D}
+.zyf-trk i{width:8px;height:8px;border-radius:50%;background:#22C55E}
+.mg-win .zyf-rep{grid-template-columns:repeat(4,minmax(0,1fr));max-width:640px}
+
+/* ---- letter 2 (m, i): copy no longer decides where the window starts; crops fall on padding ---- */
+.fmi-gc{grid-auto-rows:auto}
+.fmi-gc .fmi-c{display:grid;grid-template-rows:auto 1fr}
+.fmi-gc.fmi-n5 .c3 .fmi-t,.fmi-gc.fmi-n5 .c4 .fmi-t,.fmi-gc.fmi-n5 .c5 .fmi-t{min-height:230px;box-sizing:border-box}
+.fmi-gc.fmi-n5 .c1 .fmi-t,.fmi-gc.fmi-n5 .c2 .fmi-t{min-height:178px;box-sizing:border-box}
+.fmi-gc.fmi-n4 .fmi-t{min-height:182px;box-sizing:border-box}
+.fmi-gc .fmi-v{height:300px;min-height:0;flex:none}
+.fmi-gc .fmi-wm{padding-bottom:24px}
+.fmi-gc.fmi-n4 .c1 .fmi-v,.fmi-gc.fmi-n4 .c2 .fmi-v{height:330px}
+.fmi-gc .fmi-chat.c .fmi-tip{margin-bottom:2px}
+.zyf-t3 b{font-size:17px}
+
+/* ---- c/o letter 0: titles align, visuals sit in a fixed stage ---- */
+.fco.mgg-a .mg-v{flex:none;height:380px;min-height:0}
+.fco.mgg-a .mg-t{flex:1}
+.fco.mgg-a.mg4{grid-template-columns:repeat(10,minmax(0,1fr))}
+.fco.mgg-a.mg4 .c1{grid-column:span 6}.fco.mgg-a.mg4 .c2{grid-column:span 4}.fco.mgg-a.mg4 .c3,.fco.mgg-a.mg4 .c4{grid-column:span 5}
+.fco-s .mg-t h3{text-wrap:balance}.fco-s .mg-t h3 br{display:none}
+
+/* ---- c/o letter 1: no dead space, mini card overlaps the main card corner, one text scale ---- */
+.fco.mgg-b .c1 .fco-cc{zoom:1;width:min(400px,84%)}
+.fco.mgg-b.mg4 .c1 .mg-v{min-height:560px;flex:1}
+.fco.mgg-b.mg4 .c1 .fco-col{justify-content:flex-start;padding-top:36px;box-sizing:border-box}
+.fco-col.fco-has{flex-direction:column;justify-content:center;gap:0}
+.fco-col.fco-has>.fco-mini{position:relative;z-index:4;align-self:center;margin:0 0 -12px -42%}
+.fco.mgg-b.mg4 .c4 .mg-v{display:flex;justify-content:flex-end;padding-right:6%}
+.fco.mgg-b.mg4 .c4 .fco-col{justify-content:flex-end}
+
+/* ---- phone carousels: equal slides, no clipped labels ---- */
+@media (max-width:900px){
+ .f7-mob .f7-trk{align-items:stretch}
+ .f7-mob .f7-sl{display:flex;flex-direction:column}
+ .f7-mob .f7-sl .f7-cv.f9-cv,.fmi .f7-mob .f7-sl .f7-cv.f9-cv,.fco-s .f7-mob .f7-sl .f7-cv{flex:none;height:380px;min-height:0;box-sizing:border-box;display:flex;align-items:center;justify-content:center;overflow:hidden}
+ .f7-mob .f7-sl .f9-fr{width:100%}
+ .f7-mob .ad-bar i,.f7-mob .fmi-tb b,.f7-mob .fmi-fr b,.f7-mob .fco-tm b{white-space:normal;overflow:visible;text-overflow:clip}
+ .f7-mob .fmi-tb .r{grid-template-columns:minmax(0,1fr) auto;row-gap:3px;padding:4px 8px}.f7-mob .fmi-tb .r .ad-bar{grid-column:1/-1;height:11px}.f7-mob .fmi-tb .a{display:block;text-align:right;font-size:11.5px}
+ .f7-mob .fmi-ins{padding:9px 10px;margin-top:8px}.f7-mob .fmi-ins p{margin:4px 0 6px;font-size:12px}.f7-mob .fmi-ins .rc{font-size:11.5px;padding-top:6px}
+ .f7-mob .fco-ld .r{flex-wrap:nowrap}.f7-mob .fco-ld b{white-space:nowrap}.f7-mob .fco-ld em{font-size:10px;padding:2px 7px;white-space:nowrap}
+ .f7-mob .x-tl b{white-space:nowrap;font-size:11.5px}
+ .f7-mob .zyf-rep b{font-size:16px}
+ .f7-mob .fmi-fan .fmi-ch.zyf-cl{display:none}
+ .f7-mob .zyf-soon{font-size:9px;padding:3px 6px}
+}
+.fco.mgg-b.mg4 .c1 .fco-tm>div{padding-top:13px;padding-bottom:13px}
+.fco.mgg-b.mg4 .c1 .fco-col{padding-top:56px}
+
+/* ===== zy_mid (round 38): credibility band + How it works ===== */
+/* ---------- credibility band ---------- */
+.zm-pf h2{text-wrap:balance}.zm-pf .lds{text-wrap:pretty}
+.zm-pf .pf-hd .lds{max-width:640px}
+.zm-cap{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#C7D2FE}
+/* A: 1 Mindstone-wide number | Epignosis pair under one label */
+.zm-row{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+.zm-row>.pf-st{padding:62px 32px 8px 0}
+.zm-grp{padding:32px 0 0 32px;border-left:1px solid rgba(255,255,255,.22)}
+.zm-pair{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin-top:14px}
+.zm-pair .pf-st{padding:0}
+.zm-row .pf-st b{font-size:clamp(52px,6.4vw,96px)}
+.zm-pair .pf-st+.pf-st{padding-left:32px;border-left:1px solid rgba(255,255,255,.22)}
+/* B: same numeral size as 50+ */
+.zm-pf .pf-col .zm-own b{font-size:clamp(40px,4vw,60px)}
+.zm-pf .pf-col .lds{margin-bottom:16px!important;text-wrap:pretty}
+/* C */
+.zm-pf.pf-c .pf-hd .lds{margin-top:18px}
+.zm-fcap{margin-top:48px}
+.zm-foot{margin-top:14px!important}
+@media(max-width:900px){
+ .zm-row{grid-template-columns:1fr}
+ .zm-row>.pf-st{padding:24px 0 8px}
+ .zm-grp{padding:24px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.22)}
+ .zm-pair{grid-template-columns:1fr 1fr;gap:0 20px}
+ .zm-pair .pf-st+.pf-st{padding-left:20px}
+ .zm-row .pf-st b{font-size:clamp(44px,12vw,64px)}
+ .zm-pair .pf-st span{font-size:15px}
+ .pf-flow>div span{display:none}
+ .pf-flow>div{padding:12px 16px}
+ .pf-hero b{font-size:clamp(64px,19vw,96px)}
+ .zm-fcap{margin-top:36px}
+}
+
+/* ---------- How it works: text ---------- */
+.zm-how h2,.zm-how .how-tx b,.zm-how .how-rail b,.zm-how .how-step-m b{text-wrap:balance}
+.zm-how .lds,.zm-how .how-tx p,.zm-how .how-rail p{text-wrap:pretty}
+.zm-pl{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:#C7D2FE;text-decoration:underline;text-decoration-color:rgba(199,210,254,.45);text-underline-offset:3px}
+.zm-pl:hover{color:#fff}
+.zm-pl:focus-visible{outline:2px solid #A5B4FC;outline-offset:3px;border-radius:4px}
+.how-c .zm-pl{color:var(--ui,#4F46E5);text-decoration-color:currentColor}
+.how-fw>.zm-pl{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);margin:0;white-space:nowrap}
+/* A: screen on top at desktop, text first on phones */
+.zm-how.how-a .how-card .how-vis{order:-1}
+.zm-how.how-a .how-card .how-tx{border-top:1px solid rgba(255,255,255,.08)}
+.zm-how.how-a .how-vis{height:210px}
+/* B: stepper alignment + contrast + fuller stage */
+.zm-how .how-rail{align-items:start}
+.zm-how .how-rail button{display:flex;flex-direction:column;align-items:flex-start;height:100%;box-sizing:border-box}
+.zm-how .how-rail .how-dot{display:grid;flex:none}
+.zm-how .how-rail b{color:#A3ACC2}
+.zm-how .how-rail p{color:#8F99B8}
+.zm-how .how-rail .on b{color:#fff}.zm-how .how-rail .on p{color:#C2C9DB}
+.zm-how .how-rail button:focus-visible{outline:2px solid #A5B4FC;outline-offset:6px;border-radius:8px}
+@media(min-width:901px){
+ .zm-how .how-stage{height:300px}
+ .zm-how .how-fw{padding-bottom:30px}
+ .zm-how .how-fw .hv{transform:scale(1.35)}
+}
+/* C */
+.zm-how.how-c .how-tl li{grid-template-columns:40px minmax(0,1fr) 260px}
+.zm-how.how-c .how-vis .hv{width:260px}
+
+/* ---------- step screens ---------- */
+.zv{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 16px;max-width:260px}
+.zv .xav{width:44px;height:44px;border-radius:50%;font-size:14px}
+.zv-ms{background:#111827!important;display:grid;place-items:center}
+.zv-ms svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.zv-chip svg{width:14px;height:14px}
+/* 1 setup */
+.zv-pair{display:flex;align-items:center;gap:10px}
+.zv-pair figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.zv-pair figcaption{font-size:11.5px;font-weight:600;color:#4B5563}
+.zv-link{width:46px;height:2px;margin-bottom:20px;background:repeating-linear-gradient(90deg,#6366F1 0 5px,transparent 5px 9px);transform-origin:left;transform:scaleX(0);transition:transform .7s .2s ease}
+.zv-setup .zv-chip{opacity:0;transform:scale(.85);transition:opacity .4s .9s,transform .4s .9s cubic-bezier(.3,1.6,.5,1)}
+/* 2 tools */
+.zv-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.zv-t{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;font-weight:600;color:#374151}
+.zv-t i{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;position:relative}
+.zv-t i svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.zv-t.cl i{background:#D97757}.zv-t.gp i{background:#111827}.zv-t.co i{background:linear-gradient(135deg,#2563EB,#7C3AED 55%,#DB2777)}.zv-t.rb i{background:#4F46E5}
+.zv-t i::after{content:"";position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:50%;background:#16A34A;border:2px solid #fff;transform:scale(0);transition:transform .3s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(.25s + var(--i)*.18s)}
+.zv-tools .zv-chip svg{stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .4s 1.1s}
+/* 3 cloud */
+.zv-cloud{flex-direction:row;gap:0;align-items:center;justify-content:center}
+.zv-box{flex:none;border:1.5px dashed #818CF8;border-radius:12px;padding:8px 12px 12px;background:#F5F6FF}
+.zv-box small{display:flex;align-items:center;gap:4px;font-size:11px;font-weight:600;color:#4338CA;white-space:nowrap}
+.zv-box small svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.zv-bubs{display:flex;gap:6px;margin-top:8px;justify-content:center}
+.zv-bubs i{width:30px;height:30px;border-radius:8px;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 1px #E0E7FF}
+.zv-bubs svg{width:16px;height:16px;fill:#C7D2FE;stroke:#6366F1;stroke-width:1.6;stroke-linejoin:round}
+.zv-out{flex:1;min-width:56px;padding:0 6px}
+.zv-line{display:block;position:relative;height:2px;background:#D1D5DB;border-radius:2px}
+.zv-line::after{content:"";position:absolute;right:-2px;top:-4px;border:5px solid transparent;border-left:6px solid #D1D5DB;border-right:0}
+.zv-line b{position:absolute;top:-12px;left:0;width:24px;height:24px;border-radius:7px;background:#ECFDF5;display:grid;place-items:center;box-shadow:0 0 0 1px #A7F3D0;opacity:0}
+.zv-line b svg{width:14px;height:14px;fill:none;stroke:#059669;stroke-width:2.4;stroke-linecap:round}
+.zv-dst{flex:none;width:36px!important;height:36px!important;border-radius:10px!important}
+.zv-dst svg{width:18px;height:18px}
+/* 4 goal */
+.zv-goal{align-items:stretch;gap:12px;position:relative}
+.zv-ex{position:absolute;top:10px;right:12px;font-style:normal;font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6B7280}
+.zv-who{display:flex;align-items:center;gap:10px}
+.zv-who b{display:block;font-size:13.5px}.zv-who span{display:block;font-size:11.5px;color:#6B7280}
+.zv-bar{position:relative;height:10px;border-radius:6px;background:#EEF0F4;margin-top:16px}
+.zv-fill{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,#6366F1,#22C55E);width:var(--from);transition:width 1.2s .3s cubic-bezier(.3,.7,.2,1)}
+.zv-gm{position:absolute;left:var(--goal);top:-6px;bottom:-6px;width:2px;background:#111827;border-radius:2px}
+.zv-gm small{font-style:normal;position:absolute;bottom:100%;left:50%;transform:translateX(-50%);margin-bottom:2px;font-size:10.5px;font-weight:600;color:#111827;white-space:nowrap}
+.zv-nums{display:flex;align-items:baseline;gap:8px}
+.zv-nums s{color:#6B7280;font-size:14px}
+.zv-nums b{font-size:24px;letter-spacing:-.02em;color:#15803D}
+.zv-nums span{font-size:12px;color:#4B5563}
+.zv-back{all:unset;margin-left:auto;align-self:center;position:relative;display:grid;font-size:12px;font-weight:600;border-radius:8px;cursor:default}
+.zv-back span{grid-area:1/1;display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:6px 11px;border-radius:8px;transition:opacity .35s 1.6s}
+.zv-back span:first-child{background:#4F46E5;color:#fff}
+.zv-back span:last-child{background:#F0FDF4;color:#15803D;box-shadow:inset 0 0 0 1px #BBF7D0;opacity:0}
+.zv-back svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* play state: when the step is in view (A, C) or on stage (B) */
+.zm-how .run .zv-link,.zm-how .how-fw.on .zv-link{transform:none}
+.zm-how .run .zv-setup .zv-chip,.zm-how .how-fw.on .zv-setup .zv-chip{opacity:1;transform:none}
+.zm-how .run .zv-t i::after,.zm-how .how-fw.on .zv-t i::after{transform:none}
+.zm-how .run .zv-tools .zv-chip svg,.zm-how .how-fw.on .zv-tools .zv-chip svg{stroke-dashoffset:0}
+.zm-how .run .zv-line b,.zm-how .how-fw.on .zv-line b{animation:zvSend 2.6s .4s ease-in-out infinite}
+.zm-how .run .zv-fill,.zm-how .how-fw.on .zv-fill{width:var(--to)}
+.zm-how .run .zv-back span:first-child,.zm-how .how-fw.on .zv-back span:first-child{opacity:0}
+.zm-how .run .zv-back span:last-child,.zm-how .how-fw.on .zv-back span:last-child{opacity:1}
+@keyframes zvSend{0%{left:0;opacity:0}15%{opacity:1}80%{opacity:1}100%{left:calc(100% - 24px);opacity:0}}
+@media (prefers-reduced-motion:reduce){
+ .zv *{transition:none!important;animation:none!important}
+ .zv-link{transform:none}.zv-setup .zv-chip{opacity:1;transform:none}.zv-t i::after{transform:none}.zv-tools .zv-chip svg{stroke-dashoffset:0}
+ .zv-line b{opacity:1;left:calc(50% - 12px)}.zv-fill{width:var(--to)}.zv-back span:first-child{opacity:0}.zv-back span:last-child{opacity:1}
+}
+
+/* ---------- phones ---------- */
+@media(max-width:1100px){.zm-how.how-c .how-tl li{grid-template-columns:40px minmax(0,1fr)}}
+@media(max-width:900px){
+ .zm-how.how-a .how-card .how-vis{order:0;height:auto;padding:4px 20px 22px;background:none}
+ .zm-how.how-a .how-card .how-tx{border-top:0;padding-bottom:16px}
+ .zm-how .how-cards{gap:12px}
+ .zm-how.how-a .how-card .how-tx{padding:18px 18px 12px}
+ .zm-how.how-a .how-card .how-vis{padding:2px 18px 18px}
+ .zm-how .how-fw{padding:18px}
+ .zm-how .how-fw .hv{margin-top:14px}
+ .zv{padding:12px 14px;gap:10px}
+ .zv .xav{width:36px;height:36px;font-size:12px}
+ .zv-pair figcaption{font-size:11px}
+ .zv-t i{width:34px;height:34px;border-radius:10px}
+ .zv-bubs i{width:26px;height:26px}
+ .zv-bar{margin-top:14px}
+ .how-fw>.zm-pl{position:static;transform:none;display:inline-block;margin-top:14px;white-space:normal}
+ .zm-how.how-c .how-vis .hv{width:100%;max-width:300px}
+ /* B shows every step at once on phones: show the end state, no auto-play */
+ .zm-how.how-b .zv-link{transform:none}.zm-how.how-b .zv-setup .zv-chip{opacity:1;transform:none}.zm-how.how-b .zv-t i::after{transform:none}
+ .zm-how.how-b .zv-tools .zv-chip svg{stroke-dashoffset:0}.zm-how.how-b .zv-fill{width:var(--to)}
+ .zm-how.how-b .zv-back span:first-child{opacity:0}.zm-how.how-b .zv-back span:last-child{opacity:1}
+}
+
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
 <div class="top">
@@ -3788,65 +4097,60 @@ document.addEventListener('click',e=>{const b=e.target.closest('.pq-i button');i
 ORDER=['BAND','FEAT','PROOF','S3','FAQ','CLOSE'];
 
 /* part: zx_copy.js */
-/* ===== zx_copy: final narrative copy (parts/copy_v2.md). Loads after every section part. Hero + m features stay locked. ===== */
+/* ===== zx_copy: round 38 copy (r38/copy_principles.md). Loads after every section part. Hero + m features stay locked. ===== */
+const HOW_ST=last=>[
+ ['Agree the goals and the baseline','A transformation partner works with your leaders to pick the goals and record where each team starts, like days to close in Finance.'],
+ ['Connect the AI tools you already pay for','Your admins connect Claude, ChatGPT, Microsoft 365 Copilot or Rebel. Your IT approves each one, and conversations stay in your own cloud.'],
+ ['Name an AI Champion in each team','Each Champion owns their team’s goal and gets a playbook for moving it.'],
+ last];
+const CV_SUB='Fill in a short form. A transformation partner sets up the Engine with you, on the AI tools you already use.';
 const CV={
  how:{
-  m:{h:['Start from a real baseline. Prove every gain against it.','An expert sets it up on the AI tools you already pay for, with a baseline you agree on.'],
-     st:[['Expert setup, real baseline','A Mindstone transformation partner maps your baseline, so every gain has a starting point.'],
-         ['Your tools, your environment','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
-         ['Goals leadership already trusts','Each team’s goal ties to a number you already report, like days to close. One AI Champion per team owns it.'],
-         ['Show the return, then spread it','See which goals are moving and why. Suggested next steps help what works spread first.']]},
-  i:{h:['Start steering without another rollout.','No new tool for your people. The Engine works inside the AI they already use, set up with an expert.'],
-     st:[['Expert setup, real baseline','A Mindstone transformation partner sets it up and maps your baseline. Not another internal project.'],
-         ['Help inside tools people use','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
-         ['A Champion in every team','One AI Champion per team, steering toward goals tied to outcomes you already report.'],
-         ['Act on what’s changing','See where each team is stuck or moving, with a suggested next step.']]},
-  c:{h:['The groundwork an AI leader would do, done with you.','An expert sets it up on your tools and goals. Your data stays in your environment.'],
-     st:[['Expert setup, not a search','A Mindstone transformation partner sets up the Engine and maps your baseline with your team.'],
-         ['Your tools, your environment','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
-         ['A Champion in every team','One AI Champion per team, with goals tied to outcomes your leaders already report.'],
-         ['Every leader acts on it','Each leader sees what’s changing across teams, with suggested next steps.']]},
-  o:{h:['You stay in charge, with an expert to get you started.','Your tools, your data, your goals. A transformation partner sets it up, then hands it to you.'],
-     st:[['Expert setup, real baseline','A Mindstone transformation partner sets up the Engine and maps your baseline with you.'],
-         ['Your tools, your environment','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
-         ['Your goals, your Champions','One AI Champion per team, with goals tied to outcomes you already report upward.'],
-         ['You decide what’s next','See what’s changing, with suggested next steps. You choose what to back.']]}},
+  m:{h:['From a real baseline to a return you can prove.','A transformation partner sets it up with you on the tools you already use, so every gain is measured from where you started.'],
+     st:HOW_ST(['Track the return and grow it','See which goals are moving, what AI costs, and the next step for each team.'])},
+  i:{h:['Set up with you. Working inside the tools your people already use.','There’s no new app to roll out. A transformation partner sets it up and supports your Champions until you run it yourselves.'],
+     st:HOW_ST(['Act on what changes each week','See which teams need support, with a next step, an owner and a way to tell it worked.'])},
+  c:{h:['The groundwork an AI leader would spend months on, done with you.','A transformation partner sets the baseline, connects your tools and names your Champions with you.'],
+     st:HOW_ST(['Every leader acts on the same picture','Each leader sees progress against the goals, with the next step for each team.'])},
+  o:{h:['Set up with an expert. Run by you.','A transformation partner sets it up and helps with your first leadership review, then hands it to your team.'],
+     st:HOW_ST(['Report the return and decide what’s next','Take the numbers to leadership, and choose which next steps to back.'])}},
  proof:{
-  m:{h:'Impact starts with daily use. We know how to get there.',l:'The Engine’s signals and playbooks are built on what Mindstone learned coaching people and running AI Champion programs inside real companies.'},
-  i:{h:'Every nudge and playbook comes from real programs.',l:'The Engine’s interventions are built on what Mindstone’s coaching and AI Champion programs showed works inside real companies.'},
-  c:{h:'The experience an AI leader would bring, built in.',l:'The Engine is built on what Mindstone learned coaching people and running AI Champion programs inside real companies.'},
-  o:{h:'Built on what worked in real AI programs.',l:'The Engine gives you what Mindstone learned coaching people and running AI Champion programs inside real companies.'}},
+  m:{h:'Built on what got real teams using AI every day.',l:'The Engine’s signals, tips and playbooks come from Mindstone’s coaching and AI Champion programs inside real companies.'},
+  i:{h:'Every tip and playbook comes from programs that worked.',l:'The Engine’s interventions are built from what Mindstone’s coaching and AI Champion programs showed works inside real companies.'},
+  c:{h:'The experience an AI leader would bring, built in.',l:'The Engine is built from what Mindstone learned coaching professionals and running AI Champion programs inside real companies.'},
+  o:{h:'Playbooks proven in real AI programs, ready for your teams.',l:'The Engine gives you what Mindstone learned coaching professionals and running AI Champion programs inside real companies.'}},
  who:{
-  m:{h:'Leaders see the return. Teams see what to do next.',r:['See the return against your goals, and know what to back next.','See where your team is stuck, and the playbook to move it.','Get tips and ready-made skills inside the AI tools you use.']},
-  i:{h:'Leaders, Champions and employees each get the help they need.',r:['See which teams need you, and which next move pays most.','Know what your team needs, with a playbook to deliver it.','Get skills and tips in the moment, inside your AI tools.']},
-  c:{h:'One system the whole company can use.',r:['Every leader sees how teams use AI and the next move, not a secondhand summary.','Each team’s Champion gets playbooks and support to lead the change.','Skills and tips arrive inside the AI tools you already use.']},
-  o:{h:'Built for the AI owner. Useful to everyone you lead.',r:['The overview, the return and what to back next, ready for review.','Playbooks and support to lead the change in their team.','Skills and tips inside the AI tools they already use.']}},
+  m:{h:'Leaders see the return. Champions and teams see what to do next.',r:['See what AI is returning against your goals, and where to invest next.','See where your team is stuck, with a playbook to move it.','Get a weekly tip based on how you actually use AI.']},
+  i:{h:'Help at every level, from the leader to the person doing the work.',r:['Get a Thursday email naming the teams that need support, and the next step.','Get a playbook for what your team needs right now.','Get a tip each week based on how you use AI.']},
+  c:{h:'One system every leader can use, not one person’s update.',r:['See every team’s progress yourself, without waiting for a report.','Lead the change in your team, with a playbook and support.','Get a tip each week based on how you use AI.']},
+  o:{h:'Built for the person who owns AI. Useful to everyone you lead.',r:['The numbers and the next step, ready for your leadership review.','A playbook and support to lead the change in their team.','A tip each week based on how they use AI.']}},
  stack:{
-  m:['Measures the AI tools you already pay for.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins, with prompts and replies kept in your environment.'],
-  i:['Help shows up where the work happens.','Nudges and tips reach people inside Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins.'],
-  c:['Runs on the AI tools you already pay for.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins and approved by your own IT.'],
-  o:['Works with the AI tools you already own.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins and approved by your own IT.']},
+  m:['Measures the AI tools you already pay for.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins.'],
+  i:['Works with the AI tools your people already use.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins.'],
+  c:['Runs on the AI tools you already pay for.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins.'],
+  o:['Works with the AI tools you already own.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins.']},
  close:{
-  m:['Show what AI is worth, then grow it.','Try it on one team and see what AI is really worth there.'],
-  i:['Turn your AI rollout into results, team by team.','See where the Engine would step in first, for your teams and your goals.'],
-  c:['Put AI leadership in every team.','See how the Engine would cover your teams, your tools and your goals.'],
-  o:['Lead AI change with the evidence in hand.','See what the Engine would show you about your teams and your goals.']},
+  m:['See what AI is really returning, team by team.',CV_SUB],
+  i:['Find out which teams need help first.',CV_SUB],
+  c:['Give every team the support of a Chief AI Officer.',CV_SUB],
+  o:['Walk into your next leadership review with the evidence.',CV_SUB]},
+ closeSub:'Fill in a short form. A transformation partner sets up the Engine with you, on the AI tools you already use.',
  ix:{
-  i:{h:'Steer every team past what stalls AI change.',l:'Help for each person, a plan for each Champion, and the next move for you.',f:[
-     ['Drive daily adoption with real-time support','When someone does a task by hand for weeks, the Engine builds them a skill to run or schedule. Tips fix weak prompts as they work.'],
-     ['Give every Champion a plan to redesign work','AI Champions get playbooks for what their team needs next, like a 30-minute coaching session when a team is eager but no workflow has changed.'],
-     ['Put effort where ROI comes fastest','Suggested next actions point to the workflows with the biggest returns, so they get worked on first.'],
-     ['Bring in a person before a team stalls','The Engine flags technical, cultural and personal blockers early and flags them to the leader, so the right person steps in.']]},
-  c:{h:'The reach of a Chief AI Officer, in every team at once.',l:'One hire can’t sit in every team. The Engine can, and your whole leadership team can use it.',f:[
-     ['Reach every team this week, not this year','The Engine reads how each team uses AI and steps in where it’s needed. No hiring search, and no one calendar to wait on.'],
-     ['Give every leader the view, not a briefing','Each leader sees adoption, fluency and impact against goals they already own. Decisions don’t queue behind one person.'],
-     ['Catch problems in the work, with fixes lined up','Nudges and tips reach people inside their AI tools. Blockers are flagged early, with suggested next actions.'],
-     ['Keep the know-how when people move on','Playbooks, skills and progress live in the system, not in one person’s head. Whoever picks it up starts where things stand.']]},
-  o:{h:'You own AI results. Now you can show them.',l:'You set the direction and make the calls. The Engine brings the evidence and the options.',f:[
-     ['Show leadership what AI is delivering','Report adoption, fluency and impact against goals your company already tracks, with time saved and AI spend side by side.'],
-     ['See what each team needs, without chasing','The Engine shows how each team works with AI and flags where people are stuck.'],
-     ['Back your AI Champions with tested playbooks','Each Champion gets the next move for their team, built on what worked in real Mindstone programs, like a 30-minute coaching session.'],
-     ['Decide where to invest next, with the analysis done','Suggested next actions arrive tied to your goals. You choose what to back. Nudges and Champions carry it into the work.']]}}};
+  i:{h:'Know where AI change is stalling, and act on it this week.',l:'Reports tell you adoption is flat. The Engine shows which teams are stuck and gives you the next step.',f:[
+     ['Drive adoption with real-time support','Generic coaching rarely changes daily habits. Each person gets tips based on how they actually use AI, and repeated manual tasks are spotted so they can become a skill.'],
+     ['Give every AI Champion a plan for their team','Champions are keen but often unsure what to do next. They get a playbook for their team’s situation, from a 4-week start plan to rituals that keep it going.'],
+     ['Know the next step for every team','A chart without an owner changes nothing. Each suggested next step comes with an owner, the steps to take and how you’ll know it worked.'],
+     ['Step in before a team stalls','Usage drops quietly. Every Thursday, leaders get a short email naming the teams that need support, so the right person steps in early.']]},
+  c:{h:'The work of a Chief AI Officer, done across every team.',l:'Set the baseline, find the stuck teams, back the Champions, report the return. The Engine does this every week, where every leader can see it.',f:[
+     ['Cover every team from the first month','A new AI leader takes months to learn how each team works. The Engine shows how every team uses AI as soon as your tools are connected.'],
+     ['Put the same picture in front of every leader','No waiting for one person’s monthly update. Every leader sees adoption, fluency and impact against the goals their teams own.'],
+     ['Catch problems while the work is happening','The Engine flags the teams that need support and suggests the next step, with an owner and a way to tell it worked.'],
+     ['Keep what works when people move on','When an AI leader leaves, much of what they know leaves too. Skills, playbooks and progress stay in the Engine, so the next person starts where things stand.']]},
+  o:{h:'You own the AI results. The Engine gives you the evidence.',l:'When leadership asks what AI is delivering, answer with numbers from your own teams and a plan for what comes next.',f:[
+     ['Show leadership what AI is delivering','Adoption, time saved and AI spend in one report, set against goals your company already tracks. No more pulling numbers from four admin consoles.'],
+     ['See which teams need you, without chasing','Instead of asking every team for an update, see how each one uses AI and which need support this week.'],
+     ['Back your AI Champions with a proven playbook','Champions get guide cards, rituals and a 4-week start plan from Mindstone’s AI Champion programs, so they know what to do when a team says it has no time.'],
+     ['Decide what to back next','Suggested next steps come with an owner and a measure of success. You choose which to back, and your Champions carry them into the work.']]}}};
 
 /* How it works: per-direction head (same for A/B/C) and steps; screen 1 becomes the baseline */
 ['m','i','c','o'].forEach(d=>{HOW_COPY[d].head=[0,1,2].map(()=>CV.how[d].h);HOW_COPY[d].steps=CV.how[d].st;
@@ -3854,37 +4158,35 @@ const CV={
 HOW_COPY.ui.tools=['Claude','ChatGPT','Copilot'];HOW_COPY.ui.approved='Approved by your IT';
 HOW_COPY.ui.champ=['Priya Shah','Finance Champion','Goal: 3 days'];
 HOW_COPY.ui.next=['7.0','3.4','days to close','Next','Share the close skill'];
+HOW_COPY.ui.privacyLink='How we handle your data';
 HOW_V.acc=()=>`<div class="hv hv-ch">${av('lead')}<div><b>Baseline set</b><span>Finance · month-end close</span></div><em class="hv-goal">7.0 days</em></div>`;
 
 /* Credibility band */
 ['m','i','c','o'].forEach(d=>{PROOF_COPY.head[d]=CV.proof[d]});
-PROOF_COPY.kicker='Where it comes from';PROOF_COPY.resultsNote='Figures from Mindstone coaching and AI Champion programs, before the Engine.';
+PROOF_COPY.kicker='Where it comes from';PROOF_COPY.resultsNote='';
 
-/* FAQ: shared answers (m wording), per-direction overrides from copy_v2 */
+/* FAQ: one shared set; c swaps the in-house question for the Chief AI Officer one */
 FAQ_COPY.head={m:'What leaders ask us first.',i:'What leaders ask us first.',c:'What leaders ask us first.',o:'What leaders ask us first.'};
 FAQ_COPY.sub='Anything else? Your transformation partner will walk you through it.';
-FAQ_COPY.order=['roi','data','who','tools','setup','build'];
+FAQ_COPY.order=['roi','watched','data','reports','tools','setup','build'];
 FAQ_COPY.items={
- roi:{q:'How do you prove ROI?',a:'A Mindstone transformation partner maps your baseline against goals you already report. The Engine then tracks each team’s AI use, estimated time saved and AI spend, and progress on those goals. You see value created set against what AI costs, measured from a real starting point.'},
- data:{q:'Can Mindstone read our people’s conversations?',a:'Prompts and replies are stored by the collector, software that runs in your own cloud. You hold its keys and storage, and conversations are encrypted with a key Mindstone never receives. Mindstone sees usage figures: activity, cost, estimated time saved, and the names of tools and skills used. The one exception is success stories, which share filtered text and can be turned off.'},
- who:{q:'Who in our company sees individual data?',a:'Leaders see everyone’s AI usage by name. AI Champions see only their own teams. Admins manage the directory but don’t see per-person usage. Only the person sees their own learning tips.'},
+ roi:{q:'How do you measure ROI?',a:'Against a baseline you agree at the start, with three numbers. Time saved: an AI estimate for each conversation, valued at an hourly rate you set for each team. AI spend: seats and usage for each tool. Goal progress: the measures your teams already report, like days to close. You see the value created next to what AI costs.'},
+ watched:{q:'Will our people feel watched?',a:'Be open with them from the start. Leaders see AI usage by name, and AI Champions see only their own teams. The Engine shows how much people use AI and what kind of work it does for them, not what they wrote. The Thursday leader email shows team counts only, never names.'},
+ data:{q:'Can Mindstone read our conversations?',a:'No. Prompts and replies are stored by the collector, software that runs in your own cloud, encrypted with a key Mindstone never receives. Mindstone sees usage figures: activity, cost, estimated time saved and the names of tools and skills used. The one exception is success stories, which share filtered text and can be turned off. The Engine is hosted on Google Cloud in the EU, and a DPA is available on request.'},
+ reports:{q:'Why not use Copilot’s or ChatGPT’s own admin reports?',a:'Those reports count activity inside one tool. The Engine puts Claude, ChatGPT, Copilot and Rebel in one view for each person, sets that use against your goals and your AI spend, and suggests the next step for each team.'},
  tools:{q:'Which AI tools does it work with?',a:'Claude (Claude Cowork), ChatGPT (ChatGPT Work and Codex), Microsoft 365 Copilot, and Rebel, Mindstone’s own AI workspace. Your admins connect each one. Copilot connects through your own Microsoft Entra app, with nothing installed on people’s computers.'},
- setup:{q:'What happens when we start a free trial?',a:'You fill in a short form. A named Mindstone transformation partner then sets it up with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then helps read the signals and prepare leadership reviews, until you run it yourselves.'},
- build:{q:'Why not build it in-house?',a:'You could count usage. Proving ROI also needs a baseline, a collector that keeps conversations in your environment, and a model of what real progress looks like. The Engine brings all three, built on what Mindstone learned coaching 10,000+ professionals, plus a partner to set it up.'}};
-FAQ_COPY.dir={m:{},
- i:{roi:{a:'Your transformation partner maps a baseline against goals you already report. The Engine tracks AI use, estimated time saved and AI spend per team, and progress on each goal. You see each team’s numbers before and after the Engine steps in, so you can judge which interventions worked.'},
-    data:{a:'Prompts and replies are stored by the collector, software that runs in your own cloud. You hold its keys and storage, and conversations are encrypted with a key Mindstone never receives. Mindstone sees usage figures: activity, cost, estimated time saved, and the names of tools and skills used. The one exception is success stories, which share filtered text and can be turned off.'},
-    setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then supports your Champions and workflow redesign, until you run it yourselves.'},
-    build:{a:'A usage dashboard is the easy part. Knowing which intervention to run, for which team, and when, is the hard part. The Engine’s nudges, playbooks and rankings are built on what Mindstone learned coaching 10,000+ professionals, with a transformation partner to step in when a person is needed.'}},
- c:{roi:{a:'Your transformation partner maps a baseline against goals your leaders already report. The Engine tracks each team’s AI use, estimated time saved and AI spend, and progress on those goals. Every leader sees the same figures for their teams, so the case doesn’t rest on one person’s report.'},
-    setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then helps prepare leadership reviews and supports Champions, until you run it yourselves.'},
-    build:{q:'Does this replace a Chief AI Officer?',a:'No. It gives whoever leads AI reach into every team at once. Every leader sees their own teams’ progress, and the playbooks and progress stay in the system when people move on.'}},
- o:{roi:{a:'Your transformation partner maps a baseline against goals you already report. The Engine tracks each team’s AI use, estimated time saved and AI spend, and progress on those goals. You walk into leadership reviews with figures you can trace, and the partner can help prepare them.'},
-    setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then steps back as your team takes over.'},
-    build:{a:'You could pull usage data together. You’d still need a baseline, a collector that keeps conversations in your environment, and the know-how to pick the right fix for each team. The Engine brings that, built on what Mindstone learned coaching 10,000+ professionals. You keep the decisions.'}}};
+ setup:{q:'What happens when we start a free trial?',a:'You fill in a short form. A transformation partner then sets it up with you: a kickoff with your leaders, choosing AI Champions, connecting your AI tools and recording your baseline. They help you read the first results and prepare your first leadership review.'},
+ build:{q:'Why not build it in-house?',a:'You could count usage yourselves. Proving the return also takes a baseline, a collector that keeps conversations in your own cloud, a way to value time saved, and playbooks for when a team is stuck. The Engine brings all four, with a transformation partner to set it up.'}};
+FAQ_COPY.dir={m:{},i:{},o:{},
+ c:{build:{q:'Why not hire a Chief AI Officer?',a:'One hire has one calendar and can’t sit in every team. When they leave, much of the know-how leaves too. The Engine covers every team at once, every leader can use it, and the progress stays in the system.'}}};
 
 /* Who it's for + stack */
-['m','i','c','o'].forEach(d=>{const w=CV.who[d],A=ARCH_COPY[d];A.whoH=w.h;
+const WHO_L={m:'Leaders, AI Champions and employees each get their own view, set against the same goals.',
+ i:'Each level gets a different kind of help, aimed at the same goals.',
+ c:'Leaders, AI Champions and employees each get their own view, so nobody waits on one person for the picture.',
+ o:'You set the goals. Leaders, AI Champions and employees each get what they need to move them.'};
+ARCH_COPY.c.lead[0]='See every team for yourself.';ARCH_COPY.o.lead[0]='Go into reviews with evidence.';
+['m','i','c','o'].forEach(d=>{const w=CV.who[d],A=ARCH_COPY[d];A.whoH=w.h;A.whoL=WHO_L[d];
  A.lead=[A.lead[0],w.r[0]];A.champ=[ARCH_COPY._.champ[0],w.r[1]];A.emp=[ARCH_COPY._.emp[0],w.r[2]];
  A.stackH=CV.stack[d][0];A.stackL=CV.stack[d][1]});
 
@@ -3893,7 +4195,184 @@ FAQ_COPY.dir={m:{},
 
 /* Close: same CTA as the hero */
 ['m','i','c','o'].forEach(d=>{C5.close[d]=[0,1,2].map(()=>CV.close[d][0])});
-SEC.CLOSE=()=>`<section class="zs closer2">${SEL('close','Close')}<div class="in"><h2>${CV.close[dir][0]}</h2><p class="lds" style="margin-left:auto;margin-right:auto">${CV.close[dir][1]}</p><div style="margin-top:30px"><span class="btn2">Register for a free trial</span></div></div></section>`;
+SEC.CLOSE=()=>`<section class="zs closer2">${SEL('close','Close')}<div class="in"><h2>${CV.close[dir][0]}</h2><p class="lds" style="margin-left:auto;margin-right:auto">${CV.close[dir][1]}</p><div style="margin-top:30px"><a class="btn2" href="#register">Register for a free trial</a></div></div></section>`;
+
+/* part: zy_end.js */
+/* ===== zy_end (round 38): structure and layout fixes for LOGO band, WHO, FAQ, CLOSE. No copy changes:
+   every visible string is read from the existing copy objects (ARCH_COPY, CV, FAQ_COPY) or from the variables below. ===== */
+
+/* ---------- Logo band: label from a variable, label sits right before the logos, real alt names ---------- */
+const END_BAND={label:'Trusted by teams at', /* lead: set the label text here */
+ logos:[['qima','QIMA'],['epignosis','Epignosis'],['memrise','Memrise'],['risk-ledger','Risk Ledger']]};
+SEC.BAND=()=>`<section class="zband zb2"><div class="in"><span class="zb-l">${END_BAND.label}</span><div class="zlogos">${END_BAND.logos.map(([f,n])=>`<img class="lg-${f}" src="${(window.LOGOSRC||{})[f]||'img/'+f+'.svg'}" alt="${n}">`).join('')}</div></div></section>`;
+
+/* ---------- WHO: employee screen becomes a weekly-email card (strings live in ARCH_COPY._.ui.empMail) ---------- */
+ARCH_COPY._.ui.empMail=ARCH_COPY._.ui.empMail||{
+ from:'Mindstone',subj:'Your AI tips this week',note:'Only you see these tips',
+ tips:[[ARCH_COPY._.ui.emp[1],ARCH_COPY._.ui.emp[2]]],btn:ARCH_COPY._.ui.emp[3]};
+const END_LOCK='<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5.5 7V5.2a2.5 2.5 0 015 0V7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+ARCH_UI.emp=()=>{const m=ARCH_C().ui.empMail;return `<div class="ar-ui ar-mail"><div class="ar-mh"><span class="ar-mi">${ARCH_MK}</span><div><b>${m.subj}</b><small>${m.from}</small></div></div>
+ ${m.tips.map(([t,p])=>`<div class="ar-mt"><small>${t}</small><p>${p}</p></div>`).join('')}
+ <div class="ar-mf"><span class="ar-lk">${END_LOCK}${m.note}</span><span class="ar-btn g">${m.btn}</span></div></div>`};
+
+/* WHO render: same three layouts; letter 1 adds a stacked list for phones (tabs + preview only from 641px up) */
+SEC.WHO=()=>{const k=pk('who'),C=ARCH_C(),h=C.whoH,l=C.whoL,R=ARCH_R();
+ if(k!==1)return ARCH_WHO();
+ return `<section class="zs ar-who ar-wb">${SEL('who','Who it’s for')}<div class="in"><div class="ar-2h"><div><div class="k"><i></i>${C.whoK}</div><h2>${h}</h2></div>${LD(l)}</div>
+  <div class="ar-tabs" data-run="arTab"><div class="ar-tl">${R.map(([id,r,t,p],i)=>`<button data-i="${i}"><small>${r}</small><b>${t}</b><p>${p}</p><i><em></em></i></button>`).join('')}</div>
+  <div class="ar-tv">${R.map(([id],i)=>`<div class="ar-pane" data-i="${i}">${ARCH_UI[id]()}</div>`).join('')}</div></div>
+  <div class="ar-mob">${R.map(([id,r,t,p])=>`<div class="ar-card"><div class="ar-tx"><small>${r}</small><h3>${t}</h3><p>${p}</p></div><div class="ar-stage">${ARCH_UI[id]()}</div></div>`).join('')}</div></div></section>`};
+
+/* ---------- FAQ: one column (max 820px) in every layout, eyebrow, any number of items ---------- */
+FAQ_COPY.kicker=FAQ_COPY.kicker||'FAQ';
+SEC.FAQ=()=>{const k=pk('faq'),Q=FAQ_LIST(),h=FAQ_COPY.head[dir],sub=FAQ_COPY.sub;
+ return `<section class="zs pq pq1 pq1-${'abc'[k]}">${SEL('faq','FAQ')}<div class="in"><div class="pq-col"><div class="pq-hd"><div class="k"><i></i>${FAQ_COPY.kicker}</div><h2>${h}</h2><p class="lds">${sub}</p></div>
+  <div class="pq-acc">${Q.map((x,i)=>PROOF_ITEM(x,i,i===0)).join('')}</div></div></div></section>`};
+
+/* ---------- CLOSE: real link (copy unchanged, from CV.close) ---------- */
+SEC.CLOSE=()=>`<section class="zs closer2" id="register">${SEL('close','Close')}<div class="in"><h2>${CV.close[dir][0]}</h2><p class="lds" style="margin-left:auto;margin-right:auto">${CV.close[dir][1]}</p><div style="margin-top:30px"><a class="btn2" href="#register">Register for a free trial</a></div></div></section>`;
+
+/* mobile bar: create it now as a real link, so zz_mcta.js finds it and only toggles it */
+(()=>{if(document.querySelector('.mcta'))return;const b=document.createElement('a');b.className='mcta';b.href='#register';b.textContent='Register for a free trial';document.body.appendChild(b)})();
+
+/* part: zy_feat.js */
+/* ===== zy_feat (round 38): features section screens, demo data and layout fixes. No headline/card copy changes. =====
+   Demo canon (Tarrowline): close 7.0 -> 3.4 days (goal 3); $16,600 back a month for $1,100 of AI; 46 hours a week;
+   18 of 24 Finance workflows; Priya Shah = Finance Champion; Leo Grant = Procurement. One skill-usage count: 38 uses.
+   Product answers (r38/answers.md): no cross-company benchmarks, no value ranking of next actions, leaders see the whole
+   company, Champion playbook is live, in-tool tips and the skill-building nudge are roadmap ("Coming soon"). */
+
+/* ---------- m + i (feat_mi) ---------- */
+/* "Where to step in": a signal read from usage data, not from reading conversations. Tags stay (locked m card 4). */
+FMI_BN[1]=['Cultural','#D97706','Procurement’s AI use flat for 3 weeks','Needs a leader'];
+FMI_BN[2]=['Personal','#9333EA','5 people in Finance haven’t used AI in 3 weeks','For your AI Champion'];
+
+/* i: suggested next actions. No $ per action, no ranking, nothing already done (bank reconciliation is done in m). */
+FMI_ROI.splice(0,FMI_ROI.length,['Automate invoice matching','Finance'],['Share the proposal skill','Sales'],['Run a trust clinic','Procurement']);
+FMI_P.roi=()=>`<div class="fmi-rk zyf-na">${FMI_ROI.map(([t,w])=>`<div class="r"><span class="dot"></span><b>${t}</b><em class="tm">${w}</em></div>`).join('')}</div>`;
+FMI_P.dg=()=>`<div class="fmi-dg">${FMI_TAG('Needs support','#D97706')}<b>Procurement: AI use flat for 3 weeks, 4 of 11 active</b><span>From this week’s usage</span></div>`;
+FMI_P.br=()=>`<div class="fmi-br">${av('shead')}<div><small>Next action for Leo Grant</small><b>Run a trust clinic</b></div>${FMI_BT('Open')}</div>`;
+FMI_P.human=()=>FMI_P.dg()+FMI_P.br();
+
+FMI_A.i.roi=()=>`<div class="fmi-k">${FMI_HD('Suggested next actions','This week')}${FMI_P.roi()}</div>`;
+FMI_B.i.roi=()=>FMI_COL(`<div class="fmi-k">${FMI_HD('Suggested next actions','This week')}${FMI_P.roi()}</div>`,FMI_CH('Across <b>3 teams</b>','tl')+FMI_CH('Tied to your goals','br','g'));
+FMI_C.i.roi=()=>FMI_WIN('Suggested next actions','This week',FMI_P.roi()+`<div class="fmi-goal">Each one has an owner, steps and a success measure</div>`);
+FMI_B.i.human=()=>FMI_COL(`<div class="fmi-k">${FMI_P.dg()}</div><div class="fmi-k fmi-k2">${FMI_P.br()}</div>`,FMI_CH('✓ Clinic booked for Thursday','tr','g'),'hu');
+FMI_A.i.human=()=>`<div class="fmi-k">${FMI_P.human()}</div>`;
+FMI_C.i.human=()=>FMI_WIN('Where to step in','Procurement',FMI_P.human());
+
+/* m1 adoption: no cross-company benchmark (removed), confidence no longer echoes the 3.4-day close */
+FMI_B.m.adopt=()=>FMI_COL(`<div class="fmi-k"><small class="fmi-ey">Customer Success · 15 people</small><div class="fmi-vs"><div class="mu"><span>Active</span><b>100%</b></div><div><span>Teammate or more</span><b>27%</b></div></div>${SBAR(FMI_TEAMS[0][2])}</div>
+   <div class="fmi-k fmi-k2">${FMI_P.insight()}</div>`,FMI_CH('Confidence <b>3.8 / 5</b>','tr'),'ad');
+/* m1 "Where to step in": the clinic chip sits on the Procurement (Cultural) card it belongs to */
+FMI_B.m.interv=()=>FMI_COL(`<div class="fmi-fan">${FMI_BN.map(([k,c,t,w],i)=>`<div class="fmi-k f${i}">${FMI_TAG(k,c)}<b>${t}</b><span>${w}</span>${i===1?FMI_CH('✓ Clinic booked for Thursday','tr zyf-cl','g'):''}</div>`).join('')}</div>`,'');
+/* m2 month-end close: value tile first so the dollar line is never cut */
+FMI_C.m.impact=()=>FMI_WIN('Month-end close','Finance',`<div class="fmi-tiles zyf-t3"><div><small>Days to close</small><b>7.0 → 3.4</b><em>Goal: 3</em></div><div><small>Hours back</small><b>46</b><em>a week</em></div><div class="g"><small>Value back</small><b>$16,600</b><em>a month, for $1,100 of AI</em></div></div>`);
+
+/* re-register (feat_mi copied function refs into V8 at load) */
+[['a',FMI_A],['b',FMI_B],['c',FMI_C]].forEach(([L,S])=>['m','i'].forEach(d=>Object.keys(S[d]).forEach(k=>{V8[`fmi${L}_${d}_${k}`]=S[d][k]})));
+/* "I built you a skill" nudge: roadmap for customers, so tag it */
+['a','b','c'].forEach(L=>[['m','nudge'],['i','adopt']].forEach(([d,k])=>{const key=`fmi${L}_${d}_${k}`,f=V8[key];
+ V8[key]=()=>f().replace('<span>Mindstone</span></div>','<span>Mindstone</span><em class="zyf-soon">Coming soon</em></div>')}));
+
+/* ---------- c + o (feat_co) ---------- */
+Object.assign(XC,{
+ cLive:()=>`<div class="fco-sig">${XT('Needs support','#F59E0B')}<b>Procurement: AI use flat for 3 weeks</b></div><div class="x-tl">${[['Mon','Flagged'],['Tue','Leo told'],['Thu','Clinic run']].map(([d,t])=>`<div class="on"><i></i><small>${d}</small><b>${t}</b></div>`).join('')}</div>`,
+ cKeep:()=>`<div class="fco-sk"><span class="ic">${MK9}</span><div><b>Bank reconciliation</b><span>Skill · used 38 times</span></div></div><div class="fco-path"><small>Now used in</small>${['Finance','Operations','Procurement'].map(t=>`<span>${t}</span>`).join('')}</div>`,
+ oMeet:()=>`<div class="zyf-rep">${[['Value back','$16,600','a month'],['AI spend','$1,100','a month'],['Time back','46 hrs','a week'],['Finance close','7.0 → 3.4','days · goal 3']].map(([l,v,s],i)=>`<div${i===0?' class="g"':''}><small>${l}</small><b>${v}</b><em>${s}</em></div>`).join('')}</div><div class="zyf-trk"><i></i>4 of 6 teams on track</div><div class="x-act">${XB('Share with leadership')}</div>`,
+ oChamp:()=>`<div class="fco-ch"><div class="p">${av('rep')}<div><b>Jordan Lee · Sales</b><span>“The team has no time.”</span></div></div><div class="fco-br"><small>${MK9}Suggested next move</small><b>A 30-minute coaching session on one task the team repeats.</b>${XB('Add to next actions')}</div></div>`,
+ oPlan:()=>`<div class="fco-pl">${[['Forecasting workflow · Sales',1],['Trust clinic · Procurement',1],['Lunch &amp; Learn · Pause?',0]].map(([t,on])=>`<div class="r"><i class="${on?'on':''}">${on?'✓':''}</i><b>${t}</b></div>`).join('')}</div><div class="x-act">${XB('Back these two')}</div>`});
+Object.assign(XW,{cLead:['Leaders','By team, last 28 days'],oMeet:['AI update · November',''],oPlan:['Suggested next actions','Tied to your goals']});
+Object.assign(XCH,{cLead:[['g','Sales fluency ▲ 9 pts']],cLive:[['g','Acted on in 3 days']],oChamp:[['g','A next move for every Champion']]});
+
+/* ---------- demo-data label on every features section ---------- */
+const ZYF_PREV=SEC.FEAT;
+SEC.FEAT=()=>{const h=ZYF_PREV(),a=h.indexOf('<div class="ctr">');if(a<0)return h;const b=h.indexOf('</div>',a);
+ return h.slice(0,b)+'<p class="zyf-demo"><i></i>Example · Tarrowline, a demo company</p>'+h.slice(b)};
+
+/* part: zy_mid.js */
+/* ===== zy_mid (round 38): credibility band structure + How it works step screens and layout.
+   No section copy here. Headlines, subs, step titles/bodies and band lines come from CV / HOW_COPY / PROOF_COPY (set by the lead).
+   Only the short words inside the step screens live in HOW_COPY.ui (screen labels). ===== */
+
+/* ---------- shared helpers ---------- */
+const ZM_NB=s=>String(s==null?'':s).replace(/(\d)-(week|month|day|minute|hour)/g,'$1‑$2'); /* keep "3-week" on one line */
+
+/* ---------- CREDIBILITY BAND ---------- */
+/* Letter 2 flow: PACE (internal jargon) out, transformation partners in. Lead may override PROOF_COPY.learned later. */
+PROOF_COPY.learned=PROOF_COPY.learned.map(r=>/^PACE/i.test(r[0])?['Transformation partners','who set it up with you']:r);
+PROOF_COPY.resultsNote='';           /* "before the Engine" note removed in every letter */
+if(!PROOF_COPY.caseLabel||PROOF_COPY.caseLabel==='At Epignosis')PROOF_COPY.caseLabel='At Epignosis, with a Mindstone AI Champion program';
+
+const ZM_L=x=>ZM_NB(x.l);
+const ZM_NUM=(x,i,cls='')=>`<div class="pf-st ${cls} ${RV(i,.15)}">${PROOF_B(x)}<span>${ZM_L(x)}</span><small class="demo">Source: ${x.src}</small></div>`;
+SEC.PROOF=()=>{const k=pk('proof'),P=PROOF_COPY,c=P.head[dir],K=`<div class="k"><i></i>${P.kicker}</div>`;
+ const own=P.stats.find(x=>!x.who)||P.stats[0], cs=P.caseStats.map(j=>P.stats[j]);
+ const lede=c.l?`<p class="lds">${c.l}</p>`:'';
+ /* A: Mindstone-wide number, then the Epignosis pair under one label */
+ if(k===0){const pair=P.rowStats.map(j=>P.stats[j]).filter(x=>x.who);
+  return `<section class="zs pf pf-a zm-pf">${SEL('proof','Credibility')}<div class="in"><div class="pf-hd">${K}<h2>${c.h}</h2>${lede}</div>
+  <div class="pf-row zm-row" data-run="pfnum">${ZM_NUM(own,0)}<div class="zm-grp"><small class="zm-cap">${P.caseLabel}</small><div class="zm-pair">${pair.map((x,i)=>ZM_NUM(x,i+1)).join('')}</div></div></div></div></section>`}
+ /* B: Epignosis card left; line + Mindstone-wide number right */
+ if(k===1)return `<section class="zs pf pf-b zm-pf">${SEL('proof','Credibility')}<div class="in"><div class="pf-hd">${K}<h2>${c.h}</h2></div>
+  <div class="pf-2" data-run="pfnum"><div class="pf-case ${RV(0)}"><small>${P.caseLabel}</small>${cs.map((x,i)=>`<div class="pf-cs ${i?'':'big'}">${PROOF_B(x)}<span>${ZM_L(x)}</span><small class="demo">Source: ${x.src}</small></div>`).join('')}</div>
+  <div class="pf-col">${lede}${ZM_NUM(own,1,'h zm-own')}</div></div></div></section>`;
+ /* C: big number + what the Engine is built from; Epignosis row under one label */
+ return `<section class="zs pf pf-c zm-pf">${SEL('proof','Credibility')}<div class="in"><div class="pf-hd">${K}<h2>${c.h}</h2>${lede}</div>
+  <div class="pf-big" data-run="pfnum"><div class="pf-hero ${RV(0)}">${PROOF_B(own)}<span>${ZM_NB(P.bigCaption)}</span><small class="demo">Source: ${own.src}</small></div>
+  <div class="pf-flow"><small>${P.flowLabel}</small>${P.learned.map(([a,b],i)=>`<div class="${RV(i+1,.15)}"><b>${a}</b><span>${b}</span></div>`).join('')}<div class="pf-eng ${RV(4,.15)}">${P.engine}</div></div></div>
+  <small class="zm-cap zm-fcap">${P.caseLabel}</small><div class="pf-foot zm-foot" data-run="pfnum">${P.footStats.map(j=>{const x=P.stats[j];return `<div>${PROOF_B(x)}<span>${ZM_L(x)}</span></div>`}).join('')}</div></div></section>`};
+
+/* ---------- HOW IT WORKS: step screens (actions, not text). Tarrowline demo data. ---------- */
+Object.assign(HOW_COPY.ui,{
+ setup:['Your partner','You','Baseline set'],
+ tools4:[['cl','Claude'],['gp','ChatGPT'],['co','Copilot'],['rb','Rebel']], approved:'Approved by your IT',
+ cloud:'Your cloud',
+ goal:['Priya Shah','Finance Champion','days to close','Goal','Back it','Backed'],
+ example:'Example'});
+if(HOW_COPY.ui.privacyLink==null)HOW_COPY.ui.privacyLink='See exactly what goes where'; /* placeholder; lead sets final text */
+HOW_COPY.ui.privacyHref=HOW_COPY.ui.privacyHref||'#privacy';
+
+const ZM_CK='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>';
+const ZM_MARK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17V8l7 5 7-5v9"/></svg>';
+const ZM_TOOL={cl:'<svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg>',
+ gp:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/></svg>',
+ co:'<svg viewBox="0 0 24 24"><path d="M12 4l7 8-7 8-7-8z"/></svg>',
+ rb:'<svg viewBox="0 0 24 24"><path d="M7 19V5h6a4 4 0 010 8H7m5 0l5 6"/></svg>'};
+const ZM_BUB='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H10l-4 4v-4H6a2 2 0 01-2-2z"/></svg>';
+const ZM_LOCK='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>';
+const ZM_BARS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19v-5M10 19V9M15 19v-7M20 19V5"/></svg>';
+
+HOW_V.setup=()=>{const [p,y,b]=HOW_COPY.ui.setup;return `<div class="hv zv zv-setup">
+ <div class="zv-pair"><figure><span class="xav zv-ms" title="Mindstone">${ZM_MARK}</span><figcaption>${p}</figcaption></figure>
+ <i class="zv-link" aria-hidden="true"></i>
+ <figure>${av('fin')}<figcaption>${y}</figcaption></figure></div>
+ <span class="hv-ok zv-chip">${b}${ZM_CK}</span></div>`};
+HOW_V.tools=()=>`<div class="hv zv zv-tools"><div class="zv-tiles">${HOW_COPY.ui.tools4.map(([c,n],i)=>`<span class="zv-t ${c}" style="--i:${i}"><i>${ZM_TOOL[c]}</i>${n}</span>`).join('')}</div><span class="hv-ok zv-chip">${ZM_CK}${HOW_COPY.ui.approved}</span></div>`;
+HOW_V.cloud=()=>`<div class="hv zv zv-cloud"><div class="zv-box"><small>${ZM_LOCK}${HOW_COPY.ui.cloud}</small><div class="zv-bubs"><i>${ZM_BUB}</i><i>${ZM_BUB}</i></div></div>
+ <div class="zv-out" aria-hidden="true"><i class="zv-line"><b>${ZM_BARS}</b></i></div><span class="xav zv-ms zv-dst" title="Mindstone">${ZM_MARK}</span></div>`;
+HOW_V.goal=()=>{const [n,r,u,g,bk,bd]=HOW_COPY.ui.goal,X=HOW_COPY.ui.example,from=7,to=3.4,goal=3,max=7.6;
+ const pc=v=>(v/max*100).toFixed(1)+'%';
+ return `<div class="hv zv zv-goal"><em class="zv-ex">${X}</em><div class="zv-who">${av('priya')}<div><b>${n}</b><span>${r}</span></div></div>
+ <div class="zv-bar" style="--from:${pc(from)};--to:${pc(to)};--goal:${pc(goal)}"><i class="zv-fill"></i><i class="zv-gm"><small>${g} ${goal}</small></i></div>
+ <div class="zv-nums"><s>7.0</s><b>3.4</b><span>${u}</span>${dir==='o'?`<button type="button" class="zv-back" tabindex="-1"><span>${bk}</span><span>${bd} ${ZM_CK}</span></button>`:''}</div></div>`};
+HOW_F.splice(0,HOW_F.length,'setup','tools','cloud','goal');
+
+/* ---------- HOW renderers (same structure as how.js, plus the step-3 privacy link slot) ---------- */
+const ZM_PRIV=2; /* step index that gets the "what goes where" link */
+const ZM_PL=i=>i===ZM_PRIV&&HOW_COPY.ui.privacyLink?`<a class="zm-pl" href="${HOW_COPY.ui.privacyHref}">${HOW_COPY.ui.privacyLink} <span aria-hidden="true">→</span></a>`:'';
+const ZM_HA=()=>`<section class="zs dark how how-a zm-how">${SEL('how',HOW_COPY.kicker)}<div class="in"><div class="how-hd">${HOW_HD(0)}</div>
+ <div class="how-cards" data-run="field">${HOW_S().map(([t,p],i)=>`<div class="how-card ${RV(i,.12)}"><div class="how-tx"><small>0${i+1}</small><b>${t}</b><p>${p}</p>${ZM_PL(i)}</div><div class="how-vis">${HOW_V[HOW_F[i]]()}</div></div>`).join('')}</div>${HOW_CTA()}</div></section>`;
+const ZM_HB=()=>`<section class="zs dark how how-b zm-how">${SEL('how',HOW_COPY.kicker)}<div class="in"><div class="how-hd ctr">${HOW_HD(1)}</div>
+ <div class="how-tabs" data-run="howB"><div class="how-rail">${HOW_S().map(([t,p],i)=>`<button data-i="${i}"><span class="how-dot">${i+1}</span><b>${t}</b><p>${p}</p><i class="how-pg"><em></em></i></button>`).join('')}</div>
+ <div class="how-stage">${HOW_F.map((x,i)=>`<div class="how-fw" data-i="${i}"><div class="how-step-m"><span class="how-dot">${i+1}</span><b>${HOW_S()[i][0]}</b><p>${HOW_S()[i][1]}</p></div>${HOW_V[x]()}${ZM_PL(i)}</div>`).join('')}</div></div>
+ <div class="ctr">${HOW_CTA()}</div></div></section>`;
+const ZM_HC=()=>`<section class="zs how how-c zm-how">${SEL('how',HOW_COPY.kicker)}<div class="in how-2c"><div class="how-side">${HOW_HD(2)}${HOW_CTA()}</div>
+ <ol class="how-tl" data-run="field">${HOW_S().map(([t,p],i)=>`<li class="${RV(i,.15)}"><span class="how-n">${i+1}</span><div class="how-tx"><b>${t}</b><p>${p}</p>${ZM_PL(i)}</div><div class="how-vis">${HOW_V[HOW_F[i]]()}</div></li>`).join('')}</ol></div></section>`;
+SEC.S3=()=>{const k=pk('how');return k===0?ZM_HA():k===1?ZM_HB():ZM_HC()};
+
+/* part: zz_label.js */
+END_BAND.label='Mindstone works with teams at';
 
 /* part: zz_mcta.js */
 /* mobile: sign-up bar while the hero and close are out of view */

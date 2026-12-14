@@ -514,3 +514,11 @@ Four QC agents with no prior context reviewed the page: copy, screens, design an
   - Single-column FAQ in A.
   - Sign-up bar on mobile once the hero is out of view.
 - Open for Kofo or product: tips inside Claude/ChatGPT/Copilot vs email and Rebel; skill building and scheduling; Champion playbooks; QIMA/Memrise/Risk Ledger logo clearance; 10,000+ figure; Epignosis clearance.
+
+## Round 38: copy rewrite (14 Dec 2026)
+- Studied B2B pages on Mobbin (Zaro, Lightdash, Retool, Apollo) and the approach of the Measurement section. Principles are in copy-principles.md.
+- Rewrote all unlocked copy: i, c and o features, the credibility heads, How it works, Who it's for, the FAQ and the close. Every claim checks against the verified product answers.
+- FAQ now has 7 questions, adding "Will our people feel watched?" and "Why not use Copilot's or ChatGPT's own admin reports?". The ROI answer explains the method.
+- The close says what happens next: a short form, then a transformation partner sets it up.
+- Logo label is now "Mindstone works with teams at". FAQ is one column. The close button and the mobile bar are real links.
+- Added aeo-checklist.md (how AI search sees the page).
