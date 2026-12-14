@@ -3,7 +3,7 @@
 Review board of above-the-fold heroes for the Transformation Engine page test. Open `index.html` in a browser (tabs: `#measure`, `#intervene`, `#caio`, `#owner`).
 
 - **Moved from:** claude.ai artifact "Engine hero options", https://claude.ai/artifact/845y1m1rNGdmBEexHg4NwB (version 1797244808-8584, copied 14 Dec 2026). The repo copy is now the working source.
-- **Status:** draft. Picking the message and background motion per direction. Next round: the section under the hero, three options each.
+- **Status:** locked set of heroes for the test (three per direction). B (Mindstone brand) and C (navy & ivory, homepage C) looks via the Design switch. Sections under the hero: `../section-options/`.
 - **Fixed on every option:** eyebrow "Transformation Engine by Mindstone", button "Register for a free trial", no product screen above the fold (words over a quiet motion background). Product views move to the sections below and use the fictional Tarrowline demo data, labelled as demo.
 
 ## Directions and picks
@@ -15,7 +15,7 @@ Review board of above-the-fold heroes for the Transformation Engine page test. O
 | 3 · Chief AI Officer in a box | Buyers without a CAIO want the role's work done, not another hire. | none yet | C-A: the box (wireframe cube) |
 | 4 · Enables the owner | The AI goal owner needs to be equipped to deliver it, not replaced. | none yet | O-A: "Show your leadership team what AI is delivering, and what comes next." (a team behind you) |
 
-Open decisions: picks for directions 3 and 4, and whether Measurement goes with M-B (Kofo) or M-A.
+The hero set is locked: all three options per direction go into the test.
 
 ## Notes
 - Linking actions to a specific objective (Intervention) is roadmap direction, not shipped: treat it as a bet.

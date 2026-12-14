@@ -2,6 +2,15 @@
 
 Draft, 14 Dec 2026. Three options per section for Kofo to pick from. Rendered on `index.html` in this folder, with a direction switcher (Measurement, Intervention, Chief AI Officer, Owner) that swaps only the headlines.
 
+## Hero and design (settled)
+- **Hero:** locked to the hero board (`../hero-options/`), three options per direction. Sections sit under any of them; the board shows the direction's heroes above the sections.
+- **Design:** every option comes in two looks. **B** is the Mindstone brand (Figtree, indigo and violet, motion wash), as on the hero board. **C** is Sully's homepage C system from the live test (te-c): ivory page, Newsreader serif headlines, navy bands, flat navy buttons, violet #6d28d9. In C, section 2 sits on a navy band and section 3 on stone, following te-c's rhythm. Both boards have a B/C switch. The C look departs from the brand rules in `art-direction.md` on purpose, because it has to match homepage C.
+
+## Kofo's verdicts (14 Dec)
+- Every variant must be one I'd call excellent. No fillers to make up three. (First round had weak options: tabs, plain feature rows, a plain FAQ, a hedged table. Replaced.)
+- The hero is locked; decide the sections' "how" from the goals without asking her.
+- She needs C (navy & ivory) versions alongside the Mindstone-brand B.
+
 ## The story, top to bottom
 
 | # | Section | The buyer's question it answers | "So what" for the buyer |
@@ -28,33 +37,24 @@ Shared line for section 1: "The Transformation Engine is software that connects 
 
 Shared line for section 2: "Watching AI happen doesn't change anything. The Engine spots where a team drifts off course, finds the cause in the work, and puts the right support in front of them: a nudge in the tools they already use, a Champion, or a transformation partner."
 
-## Section 1: what the Engine is (three options)
+## Section 1: what the Engine is
+Every option is one I'd ship; each wins on something different.
+- **1-A. Four answers** (my pick). Four paired panels, each a small product view: stalling ↔ speeding up; paying off ↔ not yet; needs help ↔ racing ahead; where to send people. Wins on speed: all four ideas in one glance.
+- **1-B. One screen, explained.** One staged Engine overview with numbered callouts (Section HQ's "meet your command center"). Wins on belief: it's visibly real software.
+- **1-C. Questions, answered.** The leader's own questions, each with the Engine's answer beside it. Wins on recognition: starts from what buyers ask on calls ("We are spending a lot of money on this. What does it mean?", verified buyer interview).
 
-- **1-A. Four answers.** Four paired panels, each a cropped product view: stalling ↔ speeding up; paying off ↔ not yet; needs help ↔ racing ahead; where to send people. One line each, positioned. Fastest to scan; reads as "here's what you'll know".
-- **1-B. One screen, explained.** One large staged Engine view (Tarrowline demo) with five callouts on it. Section HQ's "meet your command center" move. Most product-led; proves it's real software.
-- **1-C. Tabs by question.** The buyer's questions as tabs ("Where is AI stalling?", "What's paying off?", "Which teams need help?", "Where should our people go?"); each tab shows one screen and one line. Multiverse-home pattern. Most compact; one idea at a time.
+## Section 2: measure, diagnose, intervene
+- **2-A. Dashboard vs wheel.** What they have (a dashboard you watch) beside the same signal turned into cause, move and result. Wins on contrast; the most executive.
+- **2-B. One objective, steered** (my pick). One goal: measure across people, assistants and agents → diagnose the friction → intervene with a nudge, a Champion or a partner. Wins on substance; support reads as help, not policing.
+- **2-C. Course correction.** One goal over 12 weeks: drift, flag, support lands, the line bends back to target. Wins on feel: the steering wheel as a picture, with timing built in.
 
-My pick: **1-A** for this page. Kofo's v2 verdict was "I don't know what we're selling"; four plain answers right under the hero fix that fastest. 1-B is the strongest if we want product proof this early.
+Each carries one privacy line (built): leaders see team totals, never a named person's activity.
 
-## Section 2: measure, diagnose, intervene (three options)
-
-- **2-A. Dashboard vs wheel.** Two panels: on the left, a dashboard you watch (charts, nothing happens); on the right, the same signal turned into a cause, a move and a result. Category reframe. Most executive; carries "not another dashboard" literally.
-- **2-B. One objective, steered.** Tarrowline Marketing, "launch a campaign in 5 days, not 12": measure (use across people, assistants and agents) → diagnose (approvals and reporting still by hand) → intervene (a nudge in Slack, a Champion, a transformation partner) → days to launch fall. A worked example; shows support is timely and supportive, not policing.
-- **2-C. Three rows.** Measure / Diagnose / Intervene as three feature rows, each a positioned headline, one line and a screen. Section HQ pattern. Clearest, least distinctive.
-
-Each option carries one "support, not surveillance" line: leaders see team totals, never a named person's activity (built).
-
-My pick: **2-B**, with 2-A's contrast as its headline on the Intervention direction. It shows steering instead of saying it.
-
-## Section 3: objections (three options)
-
-The three objections are from buyer research (calibration, 11 Dec): proving the return, security/privacy/compliance, preferring to build in-house.
-
-- **3-A. Three questions, answered.** An open FAQ: one question per objection, in the buyer's words, two or three sentences each. Plain and direct; lowest design effort.
-- **3-B. Show the answer.** One visual per objection: how a number is worked out (baseline → change → hours × your rate → value); what a leader sees vs what stays private; "a chart you build" vs "the Engine". Strongest proof; answers with the product, not claims.
-- **3-C. The honest comparison.** One table: vendor usage reports, building in-house, a consultancy, the Engine. Rows: works across every AI tool; tied to your goals, not usage counts; shows how each number is made; private by design; says what to do next; people to help. Answers all three at once, but rows about rivals need care to stay fair.
-
-My pick: **3-B**. Kofo's note: what buyers doubt is the measures and the method, so show the method.
+## Section 3: objections
+From buyer research (calibration, 11 Dec): proving the return, security/privacy/compliance, preferring to build in-house.
+- **3-A. Try it on your own numbers.** Each objection becomes a trial step: connect (data stays private), set your baseline (numbers you trust), see where you stand (then decide build or buy). Wins on action. Leans on bet 8.
+- **3-B. Show the answer** (my pick). One visual per objection: the working behind a number; what a leader sees vs what stays private; what you get beyond a chart you'd build. Wins on trust.
+- **3-C. Build it vs the Engine.** Two columns against the real alternative, a usage dashboard built in-house, with trust and privacy in the rows. Wins on decision.
 
 Draft answers used in all three:
 - **"Will we believe the numbers?"** Every figure shows how it's worked out. You set the baseline and target for each goal, and time saved is valued at your own rate. You see change against the outcome, not a count of prompts.
@@ -79,6 +79,6 @@ Draft answers used in all three:
 - **Security and compliance specifics** (certifications, data residency, DPA): product/security lead. Without them, 3's security answer stays to what's built.
 - **A customer result for the Engine** we can publish: Social Proof Library / Kofo. Until then, proof is the product itself (demo data, labeled).
 - **Agents and assistants in measurement:** product team.
-- **Design version C:** see Sully's draft (te-c). Being reviewed now; sections will be restyled to match once confirmed.
+- **Trial details** for 3-A (what it includes, setup time): product team.
 
 All product views use the fictional Tarrowline demo company and are labeled as demo.

@@ -2,7 +2,7 @@
 <title>Engine hero options</title>
 <meta name="claude:search" content="A review page of above-the-fold hero options for a software landing page positioning test. Four direction tabs each show three rendered hero sections, cropped at the fold, with the reasoning for each and a recommended pick. It looks like a product design review board of website mockups.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: a design review board
    IDEA product design crit wall: real-size heroes cut at the fold, side by side in sequence
@@ -201,6 +201,16 @@ body{margin:0;background:var(--board);color:var(--ink);font:16px/1.55 Figtree,sy
 .amb{position:absolute;left:0;right:0;top:-68px;bottom:0;pointer-events:none;z-index:0}.amb canvas{width:100%;height:100%;display:block}
 .hero>*:not(.amb){position:relative;z-index:1}
 .strand{height:150px;max-width:900px;margin:34px auto 0}.strand canvas{width:100%;height:100%;display:block}
+
+/* DESIGN C: Sully's homepage C system, navy & ivory (te-c). Active when body has .dc */
+.des{display:flex;gap:8px;align-items:center;margin-top:12px}.des span{font-size:13px;color:#9CA3AF}
+.des button{background:#1F2937;color:#D1D5DB;border:1px solid #374151;border-radius:999px;padding:6px 14px;font:600 13px Figtree,sans-serif;cursor:pointer}.des button.on{background:#fff;color:#111827;border-color:#fff}
+.dc .field{background:#faf9f6}.dc .field::before{display:none}
+.dc .hero h2{font-family:Newsreader,Georgia,serif;font-weight:500;letter-spacing:-.015em;color:#101828}
+.dc .eb{color:#6d28d9;font-size:13px;letter-spacing:.09em;text-transform:uppercase}
+.dc .lede{color:#475569}
+.dc .btn{background:#0d1b33;border-radius:8px;box-shadow:none}
+.dc .nb{background:#0d1b33;border-radius:8px}.dc .logo{color:#0d1b33}
 .foot{margin-top:40px;font-size:14px;color:var(--mut)}
 @media(max-width:760px){
  .bet{grid-template-columns:1fr}.ohead{grid-template-columns:1fr}
@@ -214,6 +224,7 @@ body{margin:0;background:var(--board);color:var(--ink);font:16px/1.55 Figtree,sy
 <div class="top">
  <h1>Engine test: hero options</h1>
  <p>Three heroes per direction, rendered as they'd ship and cut at the fold. Proof, button and design are the same on every one, so you're only picking the message and what it shows. Reply with your pick per direction, for example "M-A, I-B", or comment on any line.</p>
+ <div class="des" id="des"><span>Design</span><button data-v="b">B · Mindstone brand</button><button data-v="c">C · Navy &amp; ivory</button></div>
  <div class="tabs" id="tabs"></div>
 </div>
 <div class="wrap" id="board"></div>
@@ -624,8 +635,11 @@ const show=id=>{
  runAnims();
  if(location.hash!=='#'+d.id)history.replaceState(null,'','#'+d.id);
 };
+let DES=location.hash.includes('-c')?'c':'b';const desEl=document.getElementById('des');
+const setDes=()=>{document.body.classList.toggle('dc',DES==='c');desEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===DES))};
+desEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){DES=b.dataset.v;setDes()}});setDes();
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(b.dataset.id);scrollTo(0,0)}});
-show(location.hash.slice(1));
+show(location.hash.slice(1).replace('-c',''));
 }
 </script>
 
