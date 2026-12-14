@@ -483,3 +483,12 @@ Changes:
 - Intervention screens cut to the point: nudge "I built you a skill for this." with a one-line tip; Champion card shows the problem and the recommended play only; next actions down to 3 rows; where to step in without sub-lines, brief "Run a trust clinic". Fewer chips.
 - Chief AI Officer (tool, not a hire; whole leadership team; built on what Mindstone's transformation partners learned at real companies): "Everything a Chief AI Officer does, without the hire." Cards: "Cover every team from day one." / "Put AI leadership in every leader's hands." / "Catch problems early, not at the quarterly review." / "Build AI know-how that stays with the company."
 - Owner (the Engine equips the owner; it doesn't do the job for them): "Everything you need to lead AI change." / "You own the outcome. The Engine gives you the evidence, the priorities and the support for your AI Champions, so you can lead with confidence." Cards: "Show leadership what AI is delivering." / "See what every team needs, without chasing." / "Back your AI Champions with proven playbooks." / "Decide where to invest next, with the data in hand."
+
+## Round 36: page rebuilt from section agents (14 Dec)
+- New order: logos → features → credibility → How it works → who it's for → AI stack → FAQ → close. Cut "inside the tools people use", "benchmarks" and "how the numbers are worked out".
+- Credibility band: built on what Mindstone learned coaching 10,000+ professionals [Kofo to confirm figure] and Epignosis results [confirm cleared]. No quotes, no Pearson/NatWest, no Devolutions.
+- How it works: benefit-led steps (expert setup and baseline, your tools and your environment, your goals and Champions, act on what's changing). Minimal screens.
+- FAQ: six factual answers from the privacy doc and Transformation Partner page.
+- New copy for Intervention, Chief AI Officer and Owner features. Hero and Measurement copy unchanged.
+- Gemini removed everywhere (not supported).
+- Next: QC agents reviewing copy, screens, design and facts; Sankey fix in progress.

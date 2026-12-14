@@ -1677,6 +1677,644 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .ad-sk path{opacity:.45!important}.ad-sk text{font-size:11.5px!important}
 .mgg-b.mg4 .c1 .xk1{top:calc(50% - 210px)!important;bottom:auto!important}.mgg-b.mg4 .c1 .xk2{top:calc(50% + 175px)!important;bottom:auto!important}
 
+/* ===== arch: WHO + STACK ===== */
+.ar-who,.ar-st{background:#fff}
+.ar-st{background:#F8F8FB}
+.dc .ar-st{background:#f3f1ec}
+.ar-who .ctr .lds,.ar-st .ctr .lds{margin-left:auto;margin-right:auto}
+.ar-who h3,.ar-st h3{margin:6px 0 6px;font-size:20px;letter-spacing:-.02em;color:var(--ink);line-height:1.2}
+.ar-tx small,.ar-tl small{font:600 12px Figtree,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ui)}
+.ar-tx p{margin:0;color:var(--body);font-size:15.5px;line-height:1.5}
+.ar-mk{font-weight:700;color:#7C3AED;letter-spacing:-.04em;font-size:13px}
+
+/* shared mini UI */
+.ar-ui{background:#fff;border:1px solid #E8EDF5;border-radius:16px;padding:16px;box-shadow:0 24px 48px -28px rgba(15,23,42,.35);font:500 13px/1.4 Figtree,sans-serif;color:#0F172A;width:100%;max-width:330px;box-sizing:border-box;text-align:left}
+.ar-uh{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#64748B;margin-bottom:12px}
+.ar-uh b{color:#0F172A}
+.ar-uh .xav{width:24px;height:24px;border-radius:7px;font-size:9px;box-shadow:none}
+.ar-ok{margin-left:auto;font:600 11px Figtree,sans-serif;font-style:normal;color:#065F46;background:#ECFDF5;border:1px solid #A7F3D0;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.ar-lead small,.ar-next small,.ar-wf span{color:#64748B;font-size:12px}
+.ar-big{font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1.05;margin-top:2px}
+.ar-big span{font-size:16px;font-weight:600;color:#64748B;letter-spacing:0}
+.ar-sub{color:#64748B;font-size:12.5px;margin-top:2px}
+.ar-bar{height:7px;border-radius:9px;background:#EEF0F6;margin:10px 0 12px;overflow:hidden}
+.ar-bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#818CF8,#6366F1)}
+.ar-chip{display:inline-flex;font:600 12px Figtree,sans-serif;color:#065F46;background:#ECFDF5;border:1px solid #A7F3D0;border-radius:999px;padding:5px 11px}
+.ar-wf{display:flex;justify-content:space-between;align-items:baseline}
+.ar-wf b{font-size:15px}
+.ar-next{border-top:1px solid #EEF0F6;padding-top:11px;display:grid;gap:5px}
+.ar-next b{font-size:14px}
+.ar-stp{display:flex;align-items:center;gap:6px;font-size:12px}
+.ar-stp em{font-style:normal;padding:2px 8px;border-radius:6px;background:#F1F5F9;color:#64748B}
+.ar-stp em.on{background:#EEF0FF;color:#4338CA;font-weight:600}
+.ar-stp i{font-style:normal;color:#94A3B8}
+.ar-btn{justify-self:end;margin-left:auto;width:fit-content;display:block;font:600 12px Figtree,sans-serif;padding:7px 12px;border-radius:9px;background:#7C3AED;color:#fff;margin-top:4px}
+.ar-u{margin-left:auto;width:fit-content;max-width:85%;background:#F1F5F9;border-radius:14px 14px 4px 14px;padding:9px 12px;font-size:13px}
+.ar-nd{margin-top:12px;border:1px solid #DDD6FE;background:linear-gradient(180deg,#F5F3FF,#fff);border-radius:14px;padding:12px}
+.ar-nd .h{display:flex;align-items:center;gap:6px;font:600 12px Figtree,sans-serif;color:#64748B}
+.ar-nd .h .xav{margin-left:auto;width:20px;height:20px;border-radius:50%;font-size:8px;box-shadow:none}
+.ar-nd p{margin:7px 0 8px;font-size:13.5px}
+.ar-ti{width:34px;height:34px;border-radius:10px;display:inline-grid;place-items:center;flex:none}
+.ar-ti svg{width:60%;height:60%}
+.ar-ti.sm{width:22px;height:22px;border-radius:7px}
+
+/* WHO A: three cards, UI on top */
+.ar-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.ar-card{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.ar-stage{background:radial-gradient(90% 90% at 20% 0%,#EEF0FF 0,transparent 70%),#F7F7FB;padding:28px 24px;display:grid;place-items:center;min-height:270px}
+.ar-card .ar-stage{height:310px;box-sizing:border-box;min-height:0}
+.ar-card .ar-tx{padding:22px 24px 26px}
+.dc .ar-card{border-color:#e4e0d6}.dc .ar-stage{background:radial-gradient(90% 90% at 20% 0%,#ede9fe 0,transparent 70%),#f3f1ec}
+
+/* WHO B + STACK C: tabs */
+.ar-2h{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:end}
+.ar-2h .lds{margin:0}
+.ar-tabs{display:grid;grid-template-columns:400px 1fr;gap:28px;margin-top:52px;align-items:stretch}
+.ar-tl{display:grid;gap:10px;align-content:start}
+.ar-tl button{all:unset;cursor:pointer;display:block;position:relative;padding:18px 20px 20px;border-radius:16px;border:1px solid transparent;transition:background .3s,border-color .3s}
+.ar-tl button b{display:block;font:700 19px/1.25 Figtree,sans-serif;letter-spacing:-.015em;color:#94A3B8;margin-top:4px;transition:color .3s}
+.ar-tl button p{margin:6px 0 0;font:400 15px/1.5 Figtree,sans-serif;color:var(--body);display:none}
+.ar-tl button small{color:#94A3B8}
+.ar-tl button.on{background:#fff;border-color:var(--line);box-shadow:0 18px 40px -30px rgba(15,23,42,.4)}
+.ar-tl button.on b{color:var(--ink)}.ar-tl button.on small{color:var(--ui)}
+.ar-tl button.on p{display:block}
+.ar-tl button i{position:absolute;left:20px;right:20px;bottom:9px;height:2px;background:#EEF0F6;border-radius:2px;overflow:hidden;opacity:0}
+.ar-tl button.on i{opacity:1}
+.ar-tl button i em{display:block;height:100%;width:0;background:var(--ui)}
+.ar-tl button.on:not(.hold) i em{animation:arP 5.2s linear forwards}
+.ar-tl button.hold i{display:none}
+@keyframes arP{to{width:100%}}
+.ar-tv{position:relative;border-radius:24px;background:radial-gradient(70% 80% at 80% 0%,#EEF0FF 0,transparent 70%),#F4F4F8;min-height:420px}
+.dc .ar-tv{background:radial-gradient(70% 80% at 80% 0%,#ede9fe 0,transparent 70%),#f3f1ec}
+.ar-pane{position:absolute;inset:0;display:grid;place-items:center;padding:32px;opacity:0;transform:translateY(10px);transition:opacity .45s,transform .45s;pointer-events:none}
+.ar-pane.on{opacity:1;transform:none;pointer-events:auto}
+.ar-pane .ar-ui{max-width:380px;transform:scale(1.08)}
+.ar-wb{background:#F8F8FB}.dc .ar-wb{background:#f3f1ec}
+.ar-wb .ar-tv{background:radial-gradient(70% 80% at 80% 0%,#EEF0FF 0,transparent 70%),#fff;border:1px solid var(--line)}
+
+/* WHO C: one goal, zig-zag rows */
+.ar-goal{margin:44px auto 0;width:fit-content;display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;background:#0F172A;color:#fff;border-radius:999px;padding:10px 12px 10px 20px;font:500 14px Figtree,sans-serif}
+.ar-goal span{color:#A5B4FC;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.ar-goal em{font-style:normal;background:rgba(255,255,255,.1);border-radius:999px;padding:5px 12px;color:#E2E8F0;font-size:13px}
+.ar-rows{position:relative;margin-top:40px;display:grid;gap:22px}
+.ar-rows::before{content:"";position:absolute;left:50%;top:-40px;bottom:40px;width:2px;background:linear-gradient(#C7D2FE,#EEF0FF);transform:translateX(-1px)}
+.ar-row{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.ar-row:nth-child(2) .ar-tx{order:2}
+.ar-row .ar-tx{max-width:420px;justify-self:end;text-align:left}
+.ar-row:nth-child(2) .ar-tx{justify-self:start}
+.ar-row .ar-stage{border-radius:22px;border:1px solid var(--line);min-height:250px;padding:28px}
+.ar-n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#EEF0FF;color:var(--ui);font:700 13px Figtree,sans-serif;margin-bottom:12px}
+
+/* STACK A: hub */
+.ar-hub{position:relative;height:380px;max-width:880px;margin:44px auto 0}
+.ar-ln{position:absolute;inset:0;width:100%;height:100%}
+.ar-ln path{fill:none;stroke:#C7D2FE;stroke-width:2;vector-effect:non-scaling-stroke;stroke-dasharray:6 6;opacity:0;transition:opacity .8s ease .2s;animation:arDash 1.6s linear infinite}
+.ar-hub.run .ar-ln path{opacity:1}
+@keyframes arDash{to{stroke-dashoffset:-12}}
+.ar-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#0F172A;color:#fff;border-radius:22px;padding:22px 28px;display:grid;gap:4px;text-align:center;box-shadow:0 30px 60px -30px rgba(79,70,229,.7)}
+.ar-core .ar-mk{color:#C4B5FD;font-size:16px}
+.ar-core b{font:700 17px Figtree,sans-serif;letter-spacing:-.01em}
+.ar-tp{position:absolute;transform:translate(-50%,-50%)}
+.ar-tool{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 18px 12px 12px;box-shadow:0 20px 40px -28px rgba(15,23,42,.4);font:600 16px Figtree,sans-serif;color:#0F172A}
+.ar-pts{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px;border-top:1px solid var(--line);padding-top:32px}
+.ar-pts b{font:700 17px Figtree,sans-serif;color:var(--ink)}
+.ar-pts p{margin:6px 0 0;color:var(--body);font-size:15px;line-height:1.5}
+
+/* STACK B: split + window */
+.ar-2c{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.ar-ul{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.ar-ul li{display:flex;gap:10px;color:var(--body);font-size:16px;line-height:1.5}
+.ar-ul b{color:var(--ink)}
+.ar-ul svg{width:18px;height:18px;flex:none;margin-top:3px;fill:none;stroke:var(--ui);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ar-win{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 40px 80px -48px rgba(15,23,42,.45);overflow:hidden}
+.ar-wt{display:flex;align-items:center;gap:6px;padding:12px 16px;border-bottom:1px solid #EEF0F6;font:600 12px Figtree,sans-serif;color:#64748B}
+.ar-wt i{width:9px;height:9px;border-radius:50%;background:#E2E8F0}
+.ar-wt span{margin-left:10px}
+.ar-tr{display:grid;grid-template-columns:34px 82px 1fr 84px auto;gap:12px;align-items:center;padding:14px 18px;border-bottom:1px solid #F1F3F8;font:600 14px Figtree,sans-serif;color:#0F172A}
+.ar-tr>i{height:8px;border-radius:9px;background:#F1F3F8;overflow:hidden}
+.ar-tr>i em{display:block;height:100%;border-radius:9px}
+.ar-tr>.ar-pp{color:#64748B;font-weight:500;font-size:13px;text-align:right}
+.ar-tot{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;background:#F8F8FB;font:500 13px Figtree,sans-serif;color:#64748B}
+.ar-tot b{color:#0F172A;font-weight:600}
+
+/* STACK C: same help, any tool */
+.ar-sw{display:grid;grid-template-columns:260px 1fr;gap:28px;margin-top:52px}
+.ar-tl4 button{display:flex;align-items:center;gap:12px;padding:16px 18px 18px}
+.ar-tl4 button b{margin:0;font-size:17px}
+.ar-tl4 button .ar-ti{opacity:.5;transition:opacity .3s}
+.ar-tl4 button.on .ar-ti{opacity:1}
+.ar-sw .ar-tv{min-height:340px;background:radial-gradient(70% 80% at 80% 0%,#EEF0FF 0,transparent 70%),#fff;border:1px solid var(--line)}
+
+@media(max-width:900px){
+ .ar-3{grid-template-columns:1fr;gap:16px;margin-top:36px}
+ .ar-stage{min-height:0;padding:24px 18px}
+ .ar-2h,.ar-2c{grid-template-columns:1fr;gap:16px}
+ .ar-2c{gap:36px}
+ .ar-tabs,.ar-sw{grid-template-columns:1fr;gap:16px;margin-top:32px}
+ .ar-tl4{grid-template-columns:repeat(2,1fr);gap:8px}
+ .ar-tl4 button{padding:12px 14px}
+ .ar-tl4 button b{font-size:15px}
+ .ar-tv{min-height:320px}.ar-sw .ar-tv{min-height:300px}
+ .ar-pane{padding:20px}.ar-pane .ar-ui{transform:none}
+ .ar-rows::before{display:none}
+ .ar-row{grid-template-columns:1fr;gap:18px}
+ .ar-row:nth-child(2) .ar-tx{order:0}
+ .ar-row .ar-tx{justify-self:start}
+ .ar-row .ar-stage{min-height:0;padding:22px 16px}
+ .ar-goal{border-radius:18px;padding:14px 16px;flex-direction:column;gap:6px}
+ .ar-hub{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+ .ar-ln{display:none}
+ .ar-core{position:static;transform:none;grid-column:1/-1;order:-1;padding:18px}
+ .ar-tp{position:static;transform:none}
+ .ar-tool{font-size:15px}
+ .ar-card .ar-stage{height:auto}
+ .ar-pts{grid-template-columns:1fr;gap:18px;margin-top:32px;padding-top:24px}
+ .ar-tr{grid-template-columns:30px 70px 1fr auto;padding:12px 14px;gap:10px}
+ .ar-tr>.ar-pp{display:none}
+ .ar-tr .ar-ti{width:30px;height:30px}
+ .ar-tot{flex-direction:column;gap:2px}
+}
+
+/* ===== feat_co: Chief AI Officer + Owner feature grids ===== */
+/* shared screen parts */
+.fco-s .xav{display:grid;place-items:center;line-height:1;flex:none;color:#fff!important;font-weight:700;border-radius:50%}
+.fco-s .mg-t h3{text-wrap:balance}
+.fco-tr{display:block;width:100%!important;height:44px!important;max-width:none!important;margin:4px 0 8px}
+.mg-win .fco-big{max-width:420px}
+.fco-tm{display:grid;grid-template-columns:1fr;gap:6px;margin-top:12px}
+.fco-tm>div{display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid #EEF2F7;background:#F8FAFC;border-radius:10px;padding:8px 11px}.fco-tm .x-tag{min-width:62px;text-align:center}
+.fco-tm b{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mg-win .fco-tm{grid-template-columns:repeat(3,minmax(0,1fr));max-width:640px}
+.fco-ld{margin-top:10px}
+.fco-ld .r{display:flex;align-items:center;gap:10px;padding:9px 8px;border-radius:10px}
+.fco-ld .r.on{background:#F5F3FF}
+.fco-ld .xav{width:30px;height:30px;font-size:10px}
+.fco-ld b{display:block;font-size:13px;font-weight:600}.fco-ld span{font-size:11.5px;color:#64748B}
+.fco-ld em{margin-left:auto;font:600 10.5px Figtree,sans-serif;font-style:normal;border-radius:99px;padding:3px 9px;white-space:nowrap}
+.fco-ld em.ok{color:#15803D;background:#DCFCE7}.fco-ld em.st{color:#B45309;background:#FEF3C7}
+.fco-sig{margin-top:10px;border:1px solid #FDE68A;background:#FFFBEB;border-radius:12px;padding:12px 13px}
+.fco-sig b{display:block;font-size:14px;line-height:1.35;margin-top:7px}
+.fco-s .x-tl .on:last-child i{background:#22C55E}
+.fco-sk{display:flex;align-items:center;gap:12px;margin-top:10px;border:1px solid #DDD6FE;background:#F5F3FF;border-radius:12px;padding:12px}
+.fco-sk .ic{width:34px;height:34px;border-radius:9px;background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 1px 2px rgba(15,23,42,.08)}
+.fco-sk b{display:block;font-size:14px}.fco-sk span{font-size:11.5px;color:#64748B}
+.fco-path{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px}.fco-path small{width:100%;font-size:11px;color:#64748B}
+.fco-path span{font:600 12px Figtree,sans-serif;background:#fff;border:1px solid #E2E8F0;border-radius:99px;padding:5px 10px;white-space:nowrap}
+.fco-path i{font-style:normal;color:#A78BFA;font-weight:700}
+.fco-big{margin-top:10px}.fco-big small{display:block;font-size:11px;color:#64748B}
+.fco-big b{display:block;font-size:34px;letter-spacing:-.02em;line-height:1.1;margin:2px 0 6px;color:#0F172A}
+.fco-big span{font-size:12.5px;color:#15803D;font-weight:600}
+.fco-nd{margin-top:6px}.fco-nd .r{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #F1F5F9}
+.fco-nd .r:last-child{border-bottom:0}.fco-nd b{font-size:13px;font-weight:600}.fco-nd .x-tag{min-width:70px;text-align:center}
+.fco-ch .p{display:flex;align-items:center;gap:10px;margin-top:10px}.fco-ch .xav{width:32px;height:32px;font-size:10.5px}
+.fco-ch .p b{display:block;font-size:13px}.fco-ch .p span{font-size:12px;color:#B45309}
+.fco-br{margin-top:12px;background:#F5F3FF;border-radius:12px;padding:11px 12px}
+.fco-br small{display:flex;align-items:center;gap:6px;font-size:10.5px;color:#6D28D9;font-weight:600}
+.fco-br b{display:block;font-size:13px;margin:5px 0 10px;line-height:1.4}
+.fco-pl{margin-top:6px}.fco-pl .r{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #F1F5F9}
+.fco-pl .r>i{width:18px;height:18px;border-radius:5px;border:1.5px solid #CBD5E1;flex:none;font-style:normal;font-size:11px;display:flex;align-items:center;justify-content:center;color:#fff}
+.fco-pl .r>i.on{background:#6366F1;border-color:#6366F1}.fco-pl b{font-size:13px;font-weight:600}
+.fco-s .x-act{margin-top:14px}
+/* A: product cards */
+.fco.mgg-a .mg-v{min-height:380px}
+.fco-k.f9-k{width:min(100%,360px);padding:18px}
+/* B: floating card, chips pinned to the card */
+.fco-col{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.fco-cc{position:relative;width:min(380px,86%);background:#fff;border:1px solid #E8EDF5;border-radius:18px;padding:18px 20px;box-shadow:0 24px 48px -24px rgba(15,23,42,.35);color:#0F172A;text-align:left;font-size:12px}
+.fco-cc .mg-chip{z-index:3}
+.fco-cc .fco-k1{left:-22px;top:-18px}
+.fco-cc .fco-k2{right:-22px;bottom:-18px}
+.fco-cc .fco-k1:last-child{left:auto;top:auto;right:-22px;bottom:-18px}
+.fco.mgg-b .mg-v{min-height:380px}
+.fco.mgg-b.mg4 .c1 .mg-v{min-height:440px}
+.fco.mgg-b.mg4 .c2 .mg-v,.fco.mgg-b.mg4 .c3 .mg-v{min-height:340px}
+.fco.mgg-b.mg4 .c4 .mg-v{min-height:340px}
+.fco.mgg-b .c1 .fco-cc{width:min(400px,80%);zoom:1.2}
+/* C: cropped app windows, content kept inside the visible area */
+.fco.mgg-c.mg4 .c2 .mg-v,.fco.mgg-c.mg4 .c3 .mg-v,.fco.mgg-c.mg4 .c4 .mg-v{flex:none;height:300px;min-height:0}
+.fco.mgg-c.mg4 .c2 .mg-t,.fco.mgg-c.mg4 .c3 .mg-t,.fco.mgg-c.mg4 .c4 .mg-t{flex:1}
+.fco.mgg-c.mg4 .c1 .mg-v{min-height:280px}
+.fco.mgg-c .c2 .mg-win,.fco.mgg-c .c3 .mg-win,.fco.mgg-c .c4 .mg-win{width:112%}
+.fco.mgg-c .c2 .mg-main,.fco.mgg-c .c3 .mg-main,.fco.mgg-c .c4 .mg-main{padding-right:calc(11% + 18px)}
+/* mobile carousel */
+.fco-s .f7-mob .fco-col{min-height:300px;padding:28px 0}
+.fco-s .f7-mob .fco-cc{width:90%;zoom:1;padding:16px}
+.fco-s .f7-mob .fco-tm .x-tag{min-width:0}.fco-s .f7-mob .fco-tm>div{padding:7px 9px}
+.fco-s .f7-mob .fco-cc .mg-chip{font-size:11px;padding:6px 10px}
+.fco-s .f7-mob .fco-cc .fco-k1{left:-6px;top:-16px}.fco-s .f7-mob .fco-cc .fco-k2,.fco-s .f7-mob .fco-cc .fco-k1:last-child{right:-6px;bottom:-16px;left:auto;top:auto}
+.fco-s .f7-mob .mg-win .fco-tm{grid-template-columns:1fr}
+.fco-s .f7-mob .fco-big b{font-size:28px}
+
+.mg-win .fco-tm b{white-space:normal;line-height:1.25}
+/* B tall card: a second, smaller floating card makes the collage */
+.fco-col.fco-has{flex-direction:column;gap:26px}
+.fco-mini{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #E8EDF5;border-radius:14px;padding:10px 14px;box-shadow:0 18px 36px -20px rgba(15,23,42,.35);font-size:12px;text-align:left;align-self:flex-start;margin-left:6%;animation:f9fl 7s ease-in-out infinite}
+.fco-mini b{display:block;font-size:12.5px}.fco-mini span{color:#64748B;font-size:11.5px}
+.fco-mini .stk{display:flex}.fco-mini .stk .xav{width:26px;height:26px;font-size:9px;margin-left:-7px;border:2px solid #fff}.fco-mini .stk .xav:first-child{margin-left:0}
+.fco-mini .f9-mk{color:#7C3AED}
+.fco-has .fco-cc{align-self:flex-end;margin-right:6%}
+.fco-s .f7-mob .fco-mini{display:none}.fco-s .f7-mob .fco-has .fco-cc{align-self:center;margin-right:0}
+
+/* ===== feat_mi: Measurement + Intervention feature section ===== */
+.fmi .f9-fr{width:100%;height:100%}
+.fmi .f9-cv svg.fmi-sp{width:100%;height:56px;display:block;margin-top:12px}
+
+/* --- A and C: compact two-row bento --- */
+.fmi-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;margin-top:56px}
+.fmi-n5 .c1{grid-column:span 7}.fmi-n5 .c2{grid-column:span 5}.fmi-n5 .c3,.fmi-n5 .c4,.fmi-n5 .c5{grid-column:span 4}
+.fmi-n4 .c1{grid-column:span 7}.fmi-n4 .c2{grid-column:span 5}.fmi-n4 .c3{grid-column:span 5}.fmi-n4 .c4{grid-column:span 7}
+.fmi-c{position:relative;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:#F4F7FB;border:1px solid #E8EDF5}
+.fmi-v{position:relative;height:300px;flex:none}
+.fmi .fmi-v .f7-cv.f9-cv{position:absolute;inset:0;aspect-ratio:auto;height:auto;min-height:0;padding:22px;border-radius:0;background:transparent;box-shadow:none;display:flex;align-items:center;justify-content:center}
+.fmi-t{padding:2px 28px 28px}
+.fmi-t h3{margin:0 0 6px;font-size:19px;line-height:1.28;letter-spacing:-.01em}
+.fmi-t p{margin:0;color:#64748B;font-size:15px;line-height:1.5;max-width:540px}
+.fmi-ga .c1 .fmi-v,.fmi-ga .c2 .fmi-v{height:350px}
+.fmi-ga .fmi-c{background:radial-gradient(80% 60% at 50% 30%,#EEF0FF,transparent 70%),#F4F7FB}
+/* C: text on top, app window cropped at the bottom right */
+.fmi-gc .fmi-t{padding:26px 28px 20px}
+.fmi-gc .fmi-v{flex:1;height:auto;min-height:250px}
+.fmi .fmi-gc .fmi-v .f7-cv.f9-cv{padding:0 0 0 28px;align-items:flex-start;justify-content:flex-start;overflow:hidden}
+.fmi-gc .f9-fr{display:block}
+
+/* --- B: stepped tabs on desktop --- */
+.fmi-tabs{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,64px);align-items:center;margin-top:56px}
+.fmi-tabs .f7-ls button{padding:18px 0}
+.fmi-tabs .f7-ls h3{margin:0;font-size:18.5px;line-height:1.3;letter-spacing:-.01em}
+.fmi-tabs .f7-ls p{color:#64748B;font-size:15px;line-height:1.5}
+.fmi-tabs .f7-ls button.on p{max-height:160px;margin-top:8px}
+.fmi-tabs .f7-stg{height:540px;border-radius:24px;overflow:hidden;border:1px solid #E8EDF5;background:radial-gradient(70% 55% at 50% 100%,#E9EBFF,transparent 75%),radial-gradient(50% 40% at 0% 0%,#F3EEFF,transparent 70%),#F7F8FC}
+.fmi-tabs .f7-sv{height:540px}
+.fmi-tabs.fmi-n4 .f7-stg,.fmi-tabs.fmi-n4 .f7-sv{height:470px}
+.fmi .fmi-tabs .f7-cv.f9-cv{aspect-ratio:auto;height:100%;padding:56px;background:transparent;box-shadow:none;border-radius:0;display:flex;align-items:center;justify-content:center}
+
+/* --- shared card bits --- */
+.fmi-k{position:relative;box-sizing:border-box;width:min(100%,380px);background:#fff;border:1px solid #E8EDF5;border-radius:16px;padding:16px 18px;box-shadow:0 24px 48px -24px rgba(15,23,42,.32);font:400 13px/1.4 Figtree,system-ui,sans-serif;color:#0F172A;text-align:left}
+.fmi-k.w4{width:min(100%,470px)}
+.fmi-hd{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.fmi-hd b{font-size:14px;font-weight:600}.fmi-hd small{font-size:11.5px;color:#64748B;white-space:nowrap}
+.fmi-bt{display:inline-block;font:600 11.5px Figtree,sans-serif;padding:6px 11px;border-radius:8px;background:#6D28D9;color:#fff;white-space:nowrap;flex:none}
+.fmi-bt.g{background:#fff;color:#334155;border:1px solid #E2E8F0}
+.fmi-tag{display:inline-block;font:600 10.5px Figtree,sans-serif;font-style:normal;padding:3px 8px;border-radius:99px;white-space:nowrap;flex:none;min-width:58px;text-align:center;box-sizing:border-box}
+.fmi-ey{display:block;font-size:12px;color:#64748B;margin-bottom:10px}.fmi-ey .gr{color:#15803D;font-weight:600}
+
+/* adoption */
+.fmi-tb .r{display:grid;grid-template-columns:118px 38px minmax(0,1fr);gap:10px;align-items:center;padding:6px 8px;border-radius:8px;font-size:12.5px}
+.fmi-tb .r b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fmi-tb .r.hl{background:#FFFBEB}.fmi-tb .a{color:#94A3B8}
+.fmi-tb .ad-bar{height:16px}
+.fmi-ins{margin-top:10px;border:1px solid #E0E7FF;background:#F8FAFF;border-radius:12px;padding:11px 12px}
+.fmi-ins .t{display:flex;align-items:center;gap:7px;font-size:12px;color:#4338CA}
+.fmi-ins .ic,.fmi-irow .ic{width:17px;height:17px;border-radius:50%;background:#E0E7FF;color:#4338CA;display:grid;place-items:center;font:700 10.5px Figtree,sans-serif;flex:none}
+.fmi-ins p{margin:6px 0 9px;font-size:12.5px;line-height:1.45}
+.fmi-ins .rc{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #E0E7FF;padding-top:9px;font-size:12px}
+.fmi-ins .rc small{display:block;font:700 9.5px Figtree,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#6D28D9;margin-bottom:2px}
+.fmi-irow{display:flex;gap:10px;align-items:center;margin-top:10px;border:1px solid #E0E7FF;background:#F8FAFF;border-radius:10px;padding:9px 12px;font-size:12px}
+.fmi-irow>span:nth-child(2){flex:1}
+.fmi-vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.fmi-vs span{display:block;font-size:11.5px;color:#64748B}.fmi-vs b{font-size:30px;letter-spacing:-.02em;color:#4338CA;line-height:1.15}.fmi-vs .mu b{color:#94A3B8}
+
+/* fluency: workflow shift */
+.fmi-sh>div{margin-bottom:12px}
+.fmi-sh small{display:block;font-size:11.5px;color:#64748B;margin-bottom:5px}
+.fmi-sb{display:flex;gap:2px;height:28px;border-radius:7px;overflow:hidden;background:#F8FAFC}
+.fmi-sb i{display:flex;align-items:center;justify-content:center;width:0;overflow:hidden;font:600 11px Figtree,sans-serif;font-style:normal;color:#1E1B4B;transition:width 1s cubic-bezier(.3,.7,.2,1) .35s}
+.fmi-sb i+i{transition-delay:.5s}
+.go .fmi-sb i{width:var(--w)}
+.fmi-sb .w{color:#fff}
+.fmi-lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11px;color:#64748B}
+.fmi-lg i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;vertical-align:0}
+.fmi-frh{display:flex;justify-content:space-between;font-size:11px;color:#94A3B8;padding-bottom:6px;border-bottom:1px solid #F1F5F9}
+.fmi-fr .r{display:grid;grid-template-columns:minmax(0,1fr) 78px 16px 78px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #F1F5F9;font-size:12.5px}
+.fmi-fr .r b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fmi-fr .mu{opacity:.5}.fmi-fr .fmi-ar{color:#94A3B8;text-align:center;font-size:12px;line-height:1}
+.fmi-pl{font:600 10.5px Figtree,sans-serif;font-style:normal;padding:3px 0;border-radius:99px;white-space:nowrap;text-align:center}
+.fmi-pl.s0{background:#F1F5F9;color:#475569}.fmi-pl.s1{background:#E0E7FF;color:#3730A3}.fmi-pl.s2{background:#6366F1;color:#fff}.fmi-pl.s3{background:#3730A3;color:#fff}
+
+/* nudge / chat */
+.fmi-app{display:flex;align-items:center;gap:6px;font:600 12.5px Figtree,sans-serif;margin-bottom:10px}.fmi-cl-ic{color:#D97757;font-size:14px}
+.fmi-u{margin-left:auto;width:fit-content;max-width:84%;background:#F1F5F9;border-radius:14px 14px 4px 14px;padding:9px 12px;font-size:13px}
+.fmi .fmi-chat .mg-nd{margin-top:12px;padding:12px}.fmi .fmi-chat .mg-nd p{margin:7px 0 10px;font-size:13px}
+.fmi-tip{margin-top:10px;border:1px solid #BBF7D0;background:#F0FDF4;border-radius:12px;padding:10px 12px;font-size:12.5px;display:flex;flex-direction:column;gap:3px}
+.fmi-tip b{display:flex;align-items:center;gap:6px;font:600 11.5px Figtree,sans-serif;color:#15803D}
+.fmi .fmi-chat .mg-nd{position:relative}.fmi .fmi-chat .mg-cur{left:auto;right:-16px;top:auto;bottom:-20px}
+.fmi .mg-nd .bt span{white-space:nowrap}
+.fmi-chat.c{padding:0}
+
+/* bottlenecks */
+.fmi-bn .r{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #F1F5F9}.fmi-bn .r:last-child{border-bottom:0;padding-bottom:2px}
+.fmi-bn b{display:block;font-size:12.5px;font-weight:600;line-height:1.35}.fmi-bn span{font-size:11.5px;color:#64748B}
+.fmi-fan{display:flex;flex-direction:column;gap:12px;width:100%}
+.fmi-fan .fmi-k{width:300px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:13px 16px}
+.fmi-fan .fmi-k b{font-size:13.5px;font-weight:600;line-height:1.35}.fmi-fan .fmi-k span{font-size:11.5px;color:#64748B}
+.fmi-fan .f1{margin-left:84px;border-color:#FDE68A;box-shadow:0 24px 44px -20px rgba(217,119,6,.35)}.fmi-fan .f2{margin-left:28px}
+
+/* impact */
+.fmi-kp{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.fmi-kp>div{background:#F8FAFC;border-radius:10px;padding:9px 12px}
+.fmi-kp small{display:block;font-size:11px;color:#64748B}.fmi-kp b{font-size:24px;letter-spacing:-.02em}.fmi-kp em{font-style:normal;font-size:11.5px;color:#94A3B8;margin-left:6px}
+.fmi-sv small{font-size:11px;color:#64748B}
+.fmi-sv>div{display:grid;grid-template-columns:70px minmax(0,1fr) 58px;gap:8px;align-items:center;font-size:12px;margin-top:6px}
+.fmi-sv i{display:block;height:8px;background:#F1F5F9;border-radius:99px;overflow:hidden}
+.fmi-sv i>em{background:#94A3B8}.fmi-sv i.g>em{background:#16A34A}
+.fmi-sv b{text-align:right;font-weight:600}
+.fmi-big{width:min(100%,340px)}
+.fmi-big small{display:block;font-size:12px;color:#64748B}
+.fmi-big>b{display:block;font-size:50px;letter-spacing:-.03em;color:#047857;line-height:1.1;margin-top:4px}
+.fmi-big>em{font-style:normal;font-size:13px;color:#64748B}
+.fmi .fmi-big svg{width:100%!important;height:58px!important;display:block;margin-top:12px;stroke:none}
+.fmi-tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fmi-tiles .g{grid-column:1/-1}
+.fmi-tiles>div{border:1px solid #EEF2F7;border-radius:10px;padding:10px}
+.fmi-tiles small{display:block;font-size:11px;color:#64748B}.fmi-tiles b{display:block;font-size:18px;letter-spacing:-.01em;margin:3px 0;white-space:nowrap}.fmi-tiles em{font-style:normal;font-size:11px;color:#94A3B8}
+.fmi-tiles .g{background:#ECFDF5;border-color:#A7F3D0}.fmi-tiles .g b{color:#047857}
+
+/* champions, ROI, human */
+.fmi-who{display:flex;gap:10px;align-items:center;margin-bottom:12px}.fmi-who .xav{width:32px;height:32px;font-size:11px}
+.fmi-who b{display:block;font-size:13.5px}.fmi-who span{font-size:11.5px;color:#64748B}
+.fmi-stk{border:1px solid #FDE68A;background:#FFFBEB;border-radius:10px;padding:10px 12px;margin-bottom:10px}
+.fmi-stk small{display:block;color:#B45309;font-size:11px}.fmi-stk b{font-size:13px;font-weight:600}
+.fmi-play{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#F5F3FF;border-radius:10px;padding:10px 12px}
+.fmi-play small{display:block;font-size:11px;color:#6D28D9}.fmi-play b{font-size:13px;font-weight:600}
+.fmi-rk .r{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 8px;border-radius:9px;font-size:12.5px}
+.fmi-rk .r b{font-weight:600}.fmi-rk .r.hl{background:#ECFDF5}
+.fmi-rk em{font-style:normal;width:22px;height:22px;border-radius:50%;background:#EEF2FF;color:#4338CA;display:grid;place-items:center;font:600 11px Figtree,sans-serif}
+.fmi-rk strong{color:#047857;font-size:13.5px;white-space:nowrap}.fmi-rk strong small{color:#94A3B8;font-weight:500;font-size:10.5px}
+.fmi-goal{margin-top:8px;font-size:11.5px;color:#64748B;border-top:1px solid #F1F5F9;padding-top:9px}
+.fmi-dg{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.fmi-dg b{font-size:14px;line-height:1.35;font-weight:600}.fmi-dg span{font-size:11.5px;color:#94A3B8}
+.fmi-br{display:flex;gap:10px;align-items:center;margin-top:12px;border:1px solid #FDE68A;background:#FFFBEB;border-radius:10px;padding:10px 12px}
+.fmi-br>div{flex:1;min-width:0}.fmi-br small{display:block;font-size:11px;color:#B45309}.fmi-br b{font-size:13px;font-weight:600}
+.fmi-br .xav{width:30px;height:30px;font-size:10.5px}
+
+/* --- B collage: chips anchored to the main card so they never drift --- */
+.fmi-col{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.fmi-an{position:relative;display:flex;flex-direction:column;align-items:center}
+.fmi-an>.fmi-k{width:380px}.fmi-an>.fmi-k.w4{width:440px}
+.fmi-col.ad .fmi-an>.fmi-k:first-child{width:360px}
+.fmi-k2{z-index:2;margin:-18px -70px 0 70px;width:320px!important}
+.fmi-k2 .fmi-ins{margin:0;border:0;background:none;padding:0}
+.fmi-col.hu .fmi-k2{margin-top:-10px}.fmi-k2 .fmi-br{margin:0;border:0;background:none;padding:0}
+.fmi-ch{position:absolute;z-index:4;display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid #E8EDF5;border-radius:999px;padding:8px 14px;font:600 13px Figtree,sans-serif;color:#0F172A;box-shadow:0 16px 32px -16px rgba(15,23,42,.32);white-space:nowrap;animation:f9fl 6s ease-in-out infinite}
+.fmi-ch b{color:#64748B;font-weight:600}
+.fmi-ch.g{background:#ECFDF5;border-color:#A7F3D0;color:#065F46}.fmi-ch.g b{color:#065F46}
+.fmi-ch.dsh{border:1.5px dashed #A5B4FC;background:#F8FAFF;color:#4338CA}
+.fmi-ch.tl{top:-22px;left:-56px}.fmi-ch.tr{top:-22px;right:-56px;animation-delay:-1.5s}
+.fmi-ch.bl{bottom:-22px;left:-56px;animation-delay:-3s}.fmi-ch.br{bottom:-22px;right:-56px;animation-delay:-4.5s}
+
+/* --- C windows --- */
+.fmi-w{box-sizing:border-box;width:calc(100% + 30px);min-height:calc(100% + 30px);background:#fff;border:1px solid #E2E8F0;border-radius:14px 0 0 0;box-shadow:0 30px 60px -30px rgba(15,23,42,.35);overflow:hidden;font:400 13px/1.4 Figtree,system-ui,sans-serif;color:#0F172A;text-align:left}
+.fmi-wt{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid #EEF2F7;background:#FBFCFE}.fmi-wt i{width:9px;height:9px;border-radius:50%;background:#E2E8F0}
+.fmi-wb{display:flex}
+.fmi-nav{width:118px;flex:none;border-right:1px solid #EEF2F7;padding:12px 8px;display:flex;flex-direction:column;gap:2px}
+.fmi-nav span{padding:6px 10px;border-radius:7px;color:#64748B;font-size:12.5px}.fmi-nav .on{background:#EEF2FF;color:#4338CA;font-weight:600}
+.fmi-wm{flex:1;min-width:0;padding:14px 48px 16px 18px}
+.fmi-wh{display:flex;gap:10px;align-items:baseline;justify-content:space-between;margin-bottom:12px}.fmi-wh b{font-size:14.5px;font-weight:600}.fmi-wh span{font-size:12px;color:#94A3B8}
+
+/* --- phones: shared carousel --- */
+.f7-mob .fmi-k,.f7-mob .fmi-an>.fmi-k,.f7-mob .fmi-an>.fmi-k.w4,.f7-mob .fmi-col.ad .fmi-an>.fmi-k:first-child{width:100%}
+.f7-mob .fmi-an{width:100%}
+.f7-mob .fmi-k2{margin:-12px -4px 0 22px;width:auto!important}
+.f7-mob .fmi-ch{font-size:11px;padding:6px 10px}
+.f7-mob .fmi-ch.tl{left:-6px;top:-16px}.f7-mob .fmi-ch.tr{right:-6px;top:-16px}.f7-mob .fmi-ch.bl{left:-6px;bottom:-16px}.f7-mob .fmi-ch.br{right:-6px;bottom:-16px}
+.f7-mob .fmi-col.ad .fmi-ch.tl{display:none}
+.f7-mob .fmi-fan .fmi-k{width:88%}.f7-mob .fmi-fan .f1{margin-left:12%}.f7-mob .fmi-fan .f2{margin-left:5%}
+.f7-mob .fmi-w{width:100%;min-height:0;border-radius:12px}.f7-mob .fmi-nav{display:none}.f7-mob .fmi-wm{padding:12px 14px}
+.f7-mob .fmi-tb .r{grid-template-columns:96px minmax(0,1fr)}.f7-mob .fmi-tb .a{display:none}
+.f7-mob .fmi-fr .r{grid-template-columns:minmax(0,1fr) 70px 70px}.f7-mob .fmi-fr .fmi-ar{display:none}
+.f7-mob .fmi-tiles{grid-template-columns:1fr 1fr}.f7-mob .fmi-tiles .g{grid-column:1/-1}
+.f7-mob .fmi-big>b{font-size:42px}
+.f7-mob .fmi-chat .mg-cur{display:none}
+.f7-mob .fmi-ins .rc{flex-wrap:wrap}
+.f7-mob .fmi-hd small{white-space:normal;text-align:right}
+@media (max-width:900px){.fmi .f7-sl .f7-cv.f9-cv{height:auto;min-height:330px;padding:24px 16px}}
+
+@media (prefers-reduced-motion:reduce){.fmi-sb i{width:var(--w);transition:none}.fmi-ch{animation:none}}
+.fmi-ga .c3 .fmi-v,.fmi-ga .c4 .fmi-v,.fmi-ga .c5 .fmi-v{height:320px}
+.f7-mob .fmi .mg-nd .bt,.f7-mob .mg-nd .bt{flex-wrap:wrap}.f7-mob .fmi-chat .mg-nd .bt span{padding:6px 9px;font-size:11px}
+.f7-mob .fmi-irow{flex-wrap:wrap}.f7-mob .fmi-irow>span:nth-child(2){flex:1 1 70%}
+.f7-mob .fmi-hd{flex-direction:column;align-items:flex-start;gap:2px}.f7-mob .fmi-hd small{text-align:left}
+.f7-mob .fmi-kp em{display:block;margin:0}
+.f7-mob .fmi-frh{display:none}.f7-mob .fmi-fr .r{grid-template-columns:minmax(0,1fr) 84px}.f7-mob .fmi-fr .r>em:first-of-type{display:none}
+.f7-mob .fmi-rk .r{gap:8px;padding:8px 6px}.f7-mob .fmi-rk strong small{display:none}
+.f7-mob .fmi-play{flex-wrap:wrap}.f7-mob .fmi-br .xav{display:none}
+
+/* ===== How it works (agent: how) ===== */
+.how .how-hd h2{max-width:860px}
+.how .how-hd.ctr h2,.how .how-hd.ctr .lds{margin-left:auto;margin-right:auto}
+.how .how-hd.ctr{text-align:center}
+
+/* --- shared step visuals: white UI moments, few words --- */
+.hv{background:#fff;color:#111827;border-radius:14px;padding:14px;font-size:13px;width:100%;max-width:260px;box-shadow:0 24px 48px -24px rgba(0,0,0,.45),0 0 0 1px rgba(17,24,39,.06);text-align:left}
+.hv .xav{width:28px;height:28px;font-size:10px;border-radius:8px;flex:none;display:grid;place-items:center;color:#fff;font-weight:600}
+.hv-acc>div{display:flex;align-items:center;gap:10px;padding:7px 0}
+.hv-acc>div+div{border-top:1px solid #F1F2F5}
+.hv-acc b{flex:1;font-weight:600;font-size:13.5px}
+.hv-tg{width:32px;height:18px;border-radius:9px;background:#E5E7EB;position:relative;flex:none;transition:background .3s}
+.hv-tg b{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .3s}
+.hv-tg.on{background:#16A34A}.hv-tg.on b{transform:translateX(14px)}
+.hv-con{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 14px}
+.hv-tools{display:flex;gap:10px;justify-content:center}
+.hv-tool{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:#374151}
+.hv-tool i{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-style:normal;font-size:19px;color:#fff;position:relative}
+.hv-tool i::after{content:"";position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:50%;background:#16A34A;border:2px solid #fff}
+.hv-tool.cl i{background:#D97757}.hv-tool.gp i{background:#111827}.hv-tool.co i{background:linear-gradient(135deg,#2563EB,#7C3AED 55%,#DB2777)}
+.hv-ok{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#15803D;background:#F0FDF4;border:1px solid #BBF7D0;border-radius:999px;padding:4px 10px}
+.hv-ok svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hv-ch{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;padding:16px}
+.hv-ch .xav{width:40px;height:40px;font-size:13px;border-radius:12px}
+.hv-ch b{display:block;font-size:14px}.hv-ch span{display:block;font-size:12px;color:#6B7280}
+.hv-goal{grid-column:1/-1;margin-top:10px;justify-self:start;font-style:normal;font-weight:600;font-size:12.5px;color:#4338CA;background:#EEF2FF;border-radius:999px;padding:5px 11px}
+.hv-nx{padding:14px}
+.hv-num{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.hv-num s{color:#9CA3AF;font-size:16px}
+.hv-num svg{width:20px;height:10px;fill:none;stroke:#9CA3AF;stroke-width:1.6;align-self:center}
+.hv-num b{font-size:26px;letter-spacing:-.02em;color:#15803D}
+.hv-num span{font-size:12px;color:#6B7280}
+.hv-act{margin-top:12px;border-left:3px solid #6366F1;background:#F5F6FF;border-radius:0 8px 8px 0;padding:8px 10px}
+.hv-act small{display:block;font-size:11px;font-weight:600;color:#4F46E5;margin-bottom:2px}
+.hv-act b{font-size:13px;font-weight:600;line-height:1.35}
+
+/* --- A: four cards --- */
+.how-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:52px}
+.how-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.how-a .how-vis{height:236px;display:grid;place-items:center;padding:20px;background:radial-gradient(90% 90% at 50% 0%,rgba(129,140,248,.22),transparent 70%)}
+.how-card .how-tx{padding:20px 22px 24px;border-top:1px solid rgba(255,255,255,.08)}
+.how-card>.how-tx small{font:600 12px ui-monospace,Menlo,monospace;color:#A5B4FC}
+.how-card>.how-tx b{display:block;font-size:19px;color:#fff;margin:8px 0 6px;letter-spacing:-.01em}
+.how-card>.how-tx p{margin:0;color:#A3ACC2;font-size:15px;line-height:1.5}
+
+/* --- B: stepper + stage --- */
+.how-tabs{margin-top:52px}
+.how-rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.how-rail button{all:unset;cursor:pointer;display:block;position:relative;padding-bottom:18px}
+.how-dot{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.25);color:#A3ACC2;transition:all .3s}
+.how-rail b{display:block;font-size:18px;color:#6B7699;margin:14px 0 6px;transition:color .3s}
+.how-rail p{margin:0;font-size:14.5px;line-height:1.5;color:#6B7699;transition:color .3s}
+.how-pg{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+.how-pg em{display:block;height:100%;width:0;background:#A5B4FC}
+.how-rail .on em{width:100%;transition:width 5s linear}.how-rail .on.hold em{transition:none}.how-rail .done em{width:100%}
+.how-rail .on .how-dot,.how-rail .done .how-dot{background:#fff;color:#111827;border-color:#fff}
+.how-rail .on b{color:#fff}.how-rail .on p{color:#A3ACC2}
+.how-stage{position:relative;height:340px;margin-top:28px;border-radius:24px;background:radial-gradient(70% 80% at 50% 30%,rgba(129,140,248,.25),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.08);overflow:hidden}
+.how-fw{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.how-fw.on{opacity:1;transform:none;pointer-events:auto}
+.how-fw .hv{transform:scale(1.3)}
+.how-step-m{display:none}
+.how-b .hw-cta{margin-top:36px}
+
+/* --- C: sticky header + timeline --- */
+.how-2c{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:start}
+.how-side{position:sticky;top:96px}
+.how-tl{list-style:none;margin:0;padding:0;position:relative}
+.how-tl::before{content:"";position:absolute;left:19px;top:20px;bottom:20px;width:2px;background:var(--line,#E5E7EB)}
+.how-tl li{display:grid;grid-template-columns:40px minmax(0,1fr) 250px;gap:20px;align-items:center;padding:22px 0;position:relative}
+.how-tl li+li{border-top:1px solid var(--line,#E5E7EB)}
+.how-n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--ui);color:#fff;font-weight:600;font-size:16px;position:relative;z-index:1;box-shadow:0 0 0 6px var(--bg,#fff)}
+.dc .how-n{box-shadow:0 0 0 6px #faf9f6}
+.how-c .how-tx b{display:block;font-size:19px;color:var(--ink);letter-spacing:-.01em}
+.how-c .how-tx p{margin:6px 0 0;color:var(--body);font-size:15px;line-height:1.5}
+.how-c .how-vis{display:flex;justify-content:flex-end}.how-c .how-vis .hv{width:250px}
+.how-c .hv{box-shadow:0 16px 36px -22px rgba(17,24,39,.35),0 0 0 1px rgba(17,24,39,.08)}
+
+@media (max-width:1100px){
+ .how-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .how-tl li{grid-template-columns:40px minmax(0,1fr);align-items:start}.how-c .how-vis{grid-column:2;justify-content:flex-start}
+}
+@media (max-width:900px){
+ .how-cards{grid-template-columns:1fr;gap:14px;margin-top:36px}
+ .how-a .how-vis{height:auto;padding:24px 20px}.how-c .how-vis .hv{width:100%;max-width:300px}
+ .how-a .how-card{display:grid;grid-template-columns:1fr}
+ .how-rail{display:none}
+ .how-tabs{margin-top:36px}
+ .how-stage{height:auto;background:none;border:0;border-radius:0;overflow:visible;display:grid;gap:14px}
+ .how-fw{position:static;opacity:1;transform:none;pointer-events:auto;display:block;padding:20px;border-radius:20px;background:radial-gradient(90% 90% at 50% 0%,rgba(129,140,248,.2),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.1)}
+ .how-fw .hv{transform:none;margin:16px auto 0}
+ .how-step-m{display:block;text-align:left}
+ .how-step-m b{display:block;font-size:18px;color:#fff;margin:10px 0 4px}
+ .how-step-m p{margin:0;color:#A3ACC2;font-size:15px;line-height:1.5}
+ .how-step-m .how-dot{background:#fff;color:#111827;border-color:#fff}
+ .how-b .ctr{text-align:left}
+ .how-2c{grid-template-columns:1fr;gap:36px}
+ .how-side{position:static}
+ .how-c .hw-cta{margin-top:28px}
+ .how-tl li{gap:14px;padding:20px 0;align-items:start}
+ .how-tl li .how-n{grid-row:1/3}
+ .how-tl::before{top:36px}
+ .how-b .how-hd.ctr{text-align:left}.how-b .how-hd.ctr h2,.how-b .how-hd.ctr .lds{margin-left:0}
+ .how-c .how-vis{margin-top:4px}
+}
+
+/* ===== part: proof ===== */
+/* PROOF band: tinted indigo, unlike the light features and the dark navy How it works */
+.zs.pf{background:radial-gradient(70% 90% at 100% 0%,#6366F1 0,transparent 60%),radial-gradient(60% 80% at 0% 100%,#7C3AED 0,transparent 60%),#3730A3;color:#fff;overflow:hidden}
+.dc .zs.pf{background:radial-gradient(70% 90% at 100% 0%,#7c3aed 0,transparent 60%),#4c1d95}
+.zs.pf h2{color:#fff}
+.zs.pf .k{color:#C7D2FE}
+.zs.pf .lds{color:#E0E7FF}
+.zs.pf .xtag{background:rgba(255,255,255,.1);color:#E0E7FF;border-color:rgba(255,255,255,.2)}
+.pf .pf-hd{max-width:860px}
+.pf .pf-hd .lds{max-width:620px;margin-top:18px}
+.pf .demo{display:block;margin-top:8px;font-size:11px;color:#C7D2FE;opacity:.85}
+.pf-st b,.pf-hero b{display:block;font-weight:700;letter-spacing:-.04em;line-height:.95;color:#fff;font-variant-numeric:tabular-nums}
+.pf-st b em,.pf-hero b em{font-style:normal;color:#A5B4FC}
+.dc .pf-st b,.dc .pf-hero b{font-family:Newsreader,Georgia,serif;font-weight:500}
+.pf-st span{display:block;margin-top:12px;font-size:16px;line-height:1.45;color:#E0E7FF;max-width:280px}
+.pf-tbc{display:inline-block!important;border:2px dashed rgba(255,255,255,.45);border-radius:12px;padding:0 .2em;line-height:1.05!important;color:#E0E7FF!important;font-size:.62em}
+.pf-row .pf-st b{min-height:.95em;display:flex!important;align-items:flex-end}
+.pf-row .pf-st b.pf-tbc{display:inline-flex!important}
+/* A: numerals in a row, split by rules */
+.pf-row{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(48px,6vw,80px);border-top:1px solid rgba(255,255,255,.22)}
+.pf-row .pf-st{padding:32px 32px 8px 0}
+.pf-row .pf-st+.pf-st{padding-left:32px;border-left:1px solid rgba(255,255,255,.22)}
+.pf-row .pf-st b{font-size:clamp(52px,6.4vw,96px)}
+.pf-src{margin:40px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-size:15px;color:#C7D2FE}
+.pf-src span{color:#fff;font-weight:600}
+.pf-src i{width:4px;height:4px;border-radius:50%;background:#A5B4FC}
+/* B: quote left, numerals stacked right */
+.pf-2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);margin-top:clamp(40px,5vw,64px);align-items:start}
+.pf-q{margin:0}
+.pf-q blockquote{margin:0;font-size:clamp(28px,3.2vw,46px);line-height:1.15;letter-spacing:-.02em;font-weight:600;color:#fff;text-wrap:balance}
+.dc .pf-q blockquote{font-family:Newsreader,Georgia,serif;font-weight:500}
+.pf-q figcaption{display:flex;align-items:center;gap:14px;margin-top:32px;font-size:15px;color:#C7D2FE}
+.pf-q figcaption b{display:block;color:#fff;font-size:16px}
+.pf-av{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.16);font-weight:700;font-size:14px;color:#fff}
+.pf-col .lds{margin:0 0 8px!important}
+.pf-col .pf-st{padding:24px 0;border-top:1px solid rgba(255,255,255,.22);display:grid;grid-template-columns:auto 1fr;gap:4px 20px;align-items:center}
+.pf-col .pf-st b{font-size:clamp(40px,4vw,60px)}
+.pf-col .pf-st span{margin:0}
+.pf-col .pf-st .demo{grid-column:1/-1;margin:0}
+/* C: one huge number + what the Engine learned from */
+.pf-big{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,6vw,96px);margin-top:clamp(40px,5vw,64px);align-items:end}
+.pf-hero b{font-size:clamp(72px,10.5vw,156px);white-space:nowrap}
+.pf-hero span{display:block;margin-top:20px;font-size:clamp(17px,1.4vw,20px);line-height:1.5;color:#E0E7FF;max-width:520px}
+.pf-flow{display:flex;flex-direction:column;gap:10px}
+.pf-flow small{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#C7D2FE;margin-bottom:6px}
+.pf-flow>div{padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.pf-flow>div b{display:block;font-size:16px;color:#fff}
+.pf-flow>div span{font-size:14px;color:#C7D2FE}
+.pf-flow .pf-eng{position:relative;margin-top:16px;background:#fff;color:#3730A3;font-weight:700;font-size:16px;text-align:center}
+.dc .pf-flow .pf-eng{color:#4c1d95}
+.pf-flow .pf-eng::before{content:"";position:absolute;left:50%;top:-17px;width:2px;height:16px;background:rgba(255,255,255,.5)}
+.pf-foot{margin:48px 0 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.22);display:flex;flex-wrap:wrap;gap:12px 40px;font-size:15px;color:#E0E7FF}
+.pf-foot .pf-tbc{font-size:15px;padding:2px 8px;border-radius:8px}
+@media(max-width:900px){
+ .pf-row{grid-template-columns:1fr}
+ .pf-row .pf-st,.pf-row .pf-st+.pf-st{padding:24px 0 4px;border-left:0}
+ .pf-row .pf-st+.pf-st{border-top:1px solid rgba(255,255,255,.22)}
+ .pf-2,.pf-big{grid-template-columns:1fr}
+ .pf-col .pf-st{grid-template-columns:1fr}
+}
+
+/* FAQ */
+.zs.pq{background:#F7F7FA}
+.dc .zs.pq{background:#f3f1ec}
+.pq-2{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(40px,6vw,96px);align-items:start}
+.pq h2{font-size:clamp(30px,3.4vw,46px)}
+.pq-hd .lds{margin-top:16px}
+.pq-b .pq-hd,.pq-c .pq-hd{margin-bottom:clamp(32px,4vw,56px)}
+.pq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;align-items:start}
+.pq-one{max-width:820px;margin:0 auto}
+.pq-c .pq-hd.ctr{text-align:center}
+.pq-c .pq-hd.ctr h2,.pq-c .pq-hd.ctr .lds{margin-left:auto!important;margin-right:auto!important}
+.pq-acc{border-top:1px solid #E2E4EA}
+.pq-i{border-bottom:1px solid #E2E4EA}
+.dc .pq-acc,.dc .pq-i{border-color:#e4e0d6}
+.pq-i h3{margin:0;font:inherit}
+.pq-i button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;width:100%;align-items:center;gap:16px;padding:22px 0;font-size:clamp(17px,1.35vw,19px);font-weight:600;color:var(--ink);letter-spacing:-.01em;line-height:1.35}
+.pq-i button:focus-visible{outline:2px solid var(--ui);outline-offset:4px;border-radius:6px}
+.pq-i button i{margin-left:auto;flex:none;width:14px;height:14px;position:relative}
+.pq-i button i::before,.pq-i button i::after{content:"";position:absolute;left:0;top:6px;width:14px;height:2px;border-radius:2px;background:#6B7280;transition:transform .3s}
+.pq-i button i::after{transform:rotate(90deg)}
+.pq-i.on button i::after{transform:rotate(0)}
+.pq-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease,visibility .35s;visibility:hidden}
+.pq-i.on .pq-p{grid-template-rows:1fr;visibility:visible}
+.pq-p>div{overflow:hidden}
+.pq-p p{margin:0;padding:0 32px 22px 0;color:var(--body);font-size:16px;line-height:1.6;max-width:680px}
+.pq-p a{color:var(--ui);font-weight:600}
+@media (prefers-reduced-motion:reduce){.pq-p,.pq-i button i::before,.pq-i button i::after{transition:none}}
+@media(max-width:900px){.pq-2,.pq-grid{grid-template-columns:1fr}.pq-p p{padding-right:0}}
+.pf-row .pf-st b.pf-tbc{font-size:clamp(34px,4vw,60px)}
+.pf-col .pf-st b{justify-self:start}
+.pf-row .pf-st span strong,.pf-foot span strong{color:#fff;font-weight:700}
+.pf-note{margin:28px 0 0;font-size:14px;color:#C7D2FE;max-width:640px}
+.pf-row~.pf-src{margin-top:14px}
+.pf-foot{display:grid!important;grid-template-columns:repeat(3,1fr);gap:24px 40px}
+.pf-foot>div b{font-size:clamp(36px,3.6vw,52px)}
+.pf-foot>div span{display:block;margin-top:8px;font-size:15px;line-height:1.45;color:#E0E7FF}
+.pf-case{padding:clamp(24px,3vw,40px);border-radius:24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);display:grid;grid-template-columns:1fr 1fr;gap:28px 32px}
+.pf-case>small{grid-column:1/-1;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#C7D2FE}
+.pf-cs.big{grid-column:1/-1}
+.pf-cs b{display:block;font-weight:700;letter-spacing:-.04em;line-height:.95;color:#fff;font-size:clamp(40px,4vw,60px)}
+.pf-cs.big b{font-size:clamp(80px,9vw,140px)}
+.pf-cs b em{font-style:normal;color:#A5B4FC}
+.dc .pf-cs b{font-family:Newsreader,Georgia,serif;font-weight:500}
+.pf-cs span{display:block;margin-top:10px;font-size:16px;line-height:1.45;color:#E0E7FF}
+.pf-col .pf-src{margin-top:16px}
+@media(max-width:900px){.pf-foot{grid-template-columns:1fr}.pf-case{grid-template-columns:1fr}}
+.pf-foot>div b{display:block;font-weight:700;letter-spacing:-.03em;color:#fff;line-height:1;font-variant-numeric:tabular-nums}
+.pf-foot>div b em{font-style:normal;color:#A5B4FC}
+.dc .pf-foot>div b{font-family:Newsreader,Georgia,serif;font-weight:500}
+
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
 <div class="top">
@@ -2235,10 +2873,10 @@ tour:{
     {h:'Know which team needs help before they ask.',l:'And send it without chasing anyone.',t:['Who needs help','What’s stuck','Your next moves','The payback'],o:[0,1,3,2],s:0},
     {h:'Walk into the board meeting with the return already worked out.',l:'Return, changed work and the plan, ready when you’re asked.',t:['The return','The change','The teams','The plan'],o:[2,1,0,3],s:0}]},
 how:{
- m:[{"h": "From AI activity to business results.", "l": "We set it up with you and your IT team approves it. Your AI Champions lead the change, and you watch progress on the goals you already track.", "f": ["acc", "src", "champ", "chg"], "st": [["Get set up.", "We build your dashboard with you. You decide who sees what."], ["Connect your AI tools.", "Claude, ChatGPT, Copilot or Gemini, approved through your own IT and security review."], ["Pick Champions. Set goals.", "One AI Champion per team. Goals tied to outcomes you already track, like days to close the books."], ["See what’s changing.", "Usage, time saved and progress on each goal, with clear next steps for you and your Champions."]]}, {"h": "See results without running another project.", "l": "We do the setup. You pick the Champions and the goals, and the Engine shows what’s changing and what to do next."}, {"h": "Up and running on the goals you already report on.", "l": "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."}],
- i:[{"h": "From AI activity to business results.", "l": "We set it up with you and your IT team approves it. Your AI Champions lead the change, and you watch progress on the goals you already track.", "f": ["acc", "src", "champ", "chg"], "st": [["Get set up.", "We build your dashboard with you. You decide who sees what."], ["Connect your AI tools.", "Claude, ChatGPT, Copilot or Gemini, approved through your own IT and security review."], ["Pick Champions. Set goals.", "One AI Champion per team. Goals tied to outcomes you already track, like days to close the books."], ["See what’s changing.", "Usage, time saved and progress on each goal, with clear next steps for you and your Champions."]]}, {"h": "See results without running another project.", "l": "We do the setup. You pick the Champions and the goals, and the Engine shows what’s changing and what to do next."}, {"h": "Up and running on the goals you already report on.", "l": "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."}],
- c:[{"h": "From AI activity to business results.", "l": "We set it up with you and your IT team approves it. Your AI Champions lead the change, and you watch progress on the goals you already track.", "f": ["acc", "src", "champ", "chg"], "st": [["Get set up.", "We build your dashboard with you. You decide who sees what."], ["Connect your AI tools.", "Claude, ChatGPT, Copilot or Gemini, approved through your own IT and security review."], ["Pick Champions. Set goals.", "One AI Champion per team. Goals tied to outcomes you already track, like days to close the books."], ["See what’s changing.", "Usage, time saved and progress on each goal, with clear next steps for you and your Champions."]]}, {"h": "See results without running another project.", "l": "We do the setup. You pick the Champions and the goals, and the Engine shows what’s changing and what to do next."}, {"h": "Up and running on the goals you already report on.", "l": "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."}],
- o:[{"h": "From AI activity to business results.", "l": "We set it up with you and your IT team approves it. Your AI Champions lead the change, and you watch progress on the goals you already track.", "f": ["acc", "src", "champ", "chg"], "st": [["Get set up.", "We build your dashboard with you. You decide who sees what."], ["Connect your AI tools.", "Claude, ChatGPT, Copilot or Gemini, approved through your own IT and security review."], ["Pick Champions. Set goals.", "One AI Champion per team. Goals tied to outcomes you already track, like days to close the books."], ["See what’s changing.", "Usage, time saved and progress on each goal, with clear next steps for you and your Champions."]]}, {"h": "See results without running another project.", "l": "We do the setup. You pick the Champions and the goals, and the Engine shows what’s changing and what to do next."}, {"h": "Up and running on the goals you already report on.", "l": "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."}]},
+ m:[{"h": "From AI activity to business results.", "l": "We set it up with you and your IT team approves it. Your AI Champions lead the change, and you watch progress on the goals you already track.", "f": ["acc", "src", "champ", "chg"], "st": [["Get set up.", "We build your dashboard with you. You decide who sees what."], ["Connect your AI tools.", "Claude, ChatGPT, Copilot or Rebel, approved through your own IT and security review."], ["Pick Champions. Set goals.", "One AI Champion per team. Goals tied to outcomes you already track, like days to close the books."], ["See what’s changing.", "Usage, time saved and progress on each goal, with clear next steps for you and your Champions."]]}, {"h": "See results without running another project.", "l": "We do the setup. You pick the Champions and the goals, and the Engine shows what’s changing and what to do next."}, {"h": "Up and running on the goals you already report on.", "l": "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."}],
+ i:[{"h": "From AI activity to business results.", "l": "We set it up with you and your IT team approves it. Your AI Champions lead the change, and you watch progress on the goals you already track.", "f": ["acc", "src", "champ", "chg"], "st": [["Get set up.", "We build your dashboard with you. You decide who sees what."], ["Connect your AI tools.", "Claude, ChatGPT, Copilot or Rebel, approved through your own IT and security review."], ["Pick Champions. Set goals.", "One AI Champion per team. Goals tied to outcomes you already track, like days to close the books."], ["See what’s changing.", "Usage, time saved and progress on each goal, with clear next steps for you and your Champions."]]}, {"h": "See results without running another project.", "l": "We do the setup. You pick the Champions and the goals, and the Engine shows what’s changing and what to do next."}, {"h": "Up and running on the goals you already report on.", "l": "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."}],
+ c:[{"h": "From AI activity to business results.", "l": "We set it up with you and your IT team approves it. Your AI Champions lead the change, and you watch progress on the goals you already track.", "f": ["acc", "src", "champ", "chg"], "st": [["Get set up.", "We build your dashboard with you. You decide who sees what."], ["Connect your AI tools.", "Claude, ChatGPT, Copilot or Rebel, approved through your own IT and security review."], ["Pick Champions. Set goals.", "One AI Champion per team. Goals tied to outcomes you already track, like days to close the books."], ["See what’s changing.", "Usage, time saved and progress on each goal, with clear next steps for you and your Champions."]]}, {"h": "See results without running another project.", "l": "We do the setup. You pick the Champions and the goals, and the Engine shows what’s changing and what to do next."}, {"h": "Up and running on the goals you already report on.", "l": "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."}],
+ o:[{"h": "From AI activity to business results.", "l": "We set it up with you and your IT team approves it. Your AI Champions lead the change, and you watch progress on the goals you already track.", "f": ["acc", "src", "champ", "chg"], "st": [["Get set up.", "We build your dashboard with you. You decide who sees what."], ["Connect your AI tools.", "Claude, ChatGPT, Copilot or Rebel, approved through your own IT and security review."], ["Pick Champions. Set goals.", "One AI Champion per team. Goals tied to outcomes you already track, like days to close the books."], ["See what’s changing.", "Usage, time saved and progress on each goal, with clear next steps for you and your Champions."]]}, {"h": "See results without running another project.", "l": "We do the setup. You pick the Champions and the goals, and the Engine shows what’s changing and what to do next."}, {"h": "Up and running on the goals you already report on.", "l": "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."}]},
 flow:{
  m:[{h:'Help that shows up where people work, and shows up in the numbers.',l:'When someone could do a task a better way, the Engine tells them inside the AI tool they already have open. Then it tracks whether that help moved the goal.'},
     {h:'Six kinds of help. Each one measured.',l:'Every suggestion is sent for a reason, and the Engine checks whether it worked.'},
@@ -2298,7 +2936,7 @@ const S2=()=>{const c=cp('tour'),o=c.o||[0,1,2,3];return `<section class="zs">${
 
 /* ================= 3. HOW IT WORKS (one small product moment per step, no charts) ================= */
 const FR={
- src:()=>`<div class="qf qf-src"><small>Connected</small>${[['Claude','612 people'],['ChatGPT','488 people'],['Copilot','391 people'],['Gemini','96 people']].map(([a,b],i)=>`<div style="--i:${i}"><i></i><b>${a}</b><span>${b}</span></div>`).join('')}<em class="qf-ok">✓ Approved by IT and security · 4 Nov</em></div>`,
+ src:()=>`<div class="qf qf-src"><small>Connected</small>${[['Claude','612 people'],['ChatGPT','488 people'],['Copilot','391 people'],['Rebel','96 people']].map(([a,b],i)=>`<div style="--i:${i}"><i></i><b>${a}</b><span>${b}</span></div>`).join('')}<em class="qf-ok">✓ Approved by IT and security · 4 Nov</em></div>`,
  goal:()=>`<div class="qf qf-goal"><div class="qf-h">${av('fin')}<div><b>Finance</b><span>Goal: close the books in 3 days</span></div></div><div class="qf-big"><b>7.0</b><span>days to close</span></div><div class="qf-row"><span class="zpl w">No change in 6 weeks</span><span>AI use: daily, 38 of 41 people</span></div></div>`,
  step:()=>`<div class="qf qf-step"><small>Where the 7 days go</small><div class="qf-bar">${CLOSESTEPS.map(([n,d],i)=>`<i class="${i===1?'hot':''}" style="flex-grow:${d};--i:${i}"></i>`).join('')}</div><div class="qf-lg">${CLOSESTEPS.map(([n,d],i)=>`<span class="${i===1?'hot':''}"><b>${d}d</b>${n}</span>`).join('')}</div><p><b>Reconciliations: 4.4 days.</b> Still matched by hand.</p></div>`,
  help:()=>`<div class="qf qf-help"><div class="qf-u">${av('fin')}<p>Match these bank lines to the ledger.</p></div><div class="qf-m"><div class="xd-mh"><span class="m">M</span><b>Mindstone</b><em>A faster way</em></div><p>Your team has a reconciliation skill that does this in one step.</p><div class="bt"><span>Run the skill</span><span class="g">Not now</span></div></div><div class="qf-also">${av('priya')}<span>Priya Shah, Finance Champion, is booked for Thursday</span></div></div>`,
@@ -2526,7 +3164,7 @@ V8.interv=()=>`<div class="f9-k f9-ns">${H9('Interventions','Where a person shou
 V8.learn=()=>`<div class="f9-k f9-ls">${H9('Tips in the flow of work','A better way, at the right moment','Shown in Claude while the work is open')}
   <div class="f9-tip"><div class="f9-tu"><span class="who">You</span>Make this summary shorter. No, shorter. Use bullets.</div><div class="f9-tm"><div class="f9-rh">${MK9}<span>Mindstone</span><em>Tip</em></div><p>You’ve rewritten this 4 times. Paste an example of the format you want, and you’ll get it first time.</p>${BT9('Add an example','Not now')}</div></div></div>`;
 V8.usage=()=>`<div class="f9-k f9-us">${H9('Usage','Who uses AI, and where','Last 30 days · 1,600 people')}
-  ${[['Claude',612,'#D97757'],['ChatGPT',488,'#10A37F'],['Copilot',391,'#2563EB'],['Gemini',96,'#8B5CF6']].map(([t,n,c],i)=>`<div class="f9-ur" style="--i:${i}"><span class="d" style="background:${c}"></span><b>${t}</b><i><em style="width:${Math.round(n/6.2)}%;background:${c}"></em></i><span class="n">${n}</span></div>`).join('')}
+  ${[['Claude',612,'#D97757'],['ChatGPT',488,'#10A37F'],['Copilot',391,'#2563EB'],['Rebel',96,'#8B5CF6']].map(([t,n,c],i)=>`<div class="f9-ur" style="--i:${i}"><span class="d" style="background:${c}"></span><b>${t}</b><i><em style="width:${Math.round(n/6.2)}%;background:${c}"></em></i><span class="n">${n}</span></div>`).join('')}
   <div class="f9-uf"><span>Active this week</span><b>69%</b></div></div>`;
 const FL={usage:`<span class="f9-fl f9-fl-a"><i class="up"></i>+8% active this week</span>`,
  depth:`<span class="f9-fl f9-fl-b">${av('priya')}<span><b>Priya Shah</b>Hands AI whole tasks</span></span>`,
@@ -2535,7 +3173,7 @@ const FL={usage:`<span class="f9-fl f9-fl-a"><i class="up"></i>+8% active this w
 const F8={
  m:[{h:'The intelligent way to prove and scale AI ROI',l:'Track adoption, fluency, impact, and intervene in the flow of work.',g:1,f:[['usage','Usage','See who uses AI, which tools, and how often, across every team.'],['depth','Fluency','Know who hands AI whole tasks and who still uses it like a search engine.'],['worth','Impact','Put a dollar figure on changed work, and link it to the goals you track.'],['nudge','Intervene in the flow of work','Nudges and short lessons reach people inside the AI tools they already use.']]},{h:'The intelligent way to prove and scale AI ROI',l:'Track adoption, fluency, impact, and intervene in the flow of work.',g:1,f:[['usage','Usage','See who uses AI, which tools, and how often, across every team.'],['depth','Fluency','Know who hands AI whole tasks and who still uses it like a search engine.'],['worth','Impact','Put a dollar figure on changed work, and link it to the goals you track.'],['nudge','Intervene in the flow of work','Nudges and short lessons reach people inside the AI tools they already use.']]},{h:'The intelligent way to prove and scale AI ROI',l:'Track adoption, fluency, impact, and intervene in the flow of work.',g:1,f:[['usage','Usage','See who uses AI, which tools, and how often, across every team.'],['depth','Fluency','Know who hands AI whole tasks and who still uses it like a search engine.'],['worth','Impact','Put a dollar figure on changed work, and link it to the goals you track.'],['nudge','Intervene in the flow of work','Nudges and short lessons reach people inside the AI tools they already use.']]}],
  i:[{h:'Get every team past the AI plateau.',l:'',f:[['nudge','Nudge people at the right moment','When someone does a task the slow way, a short prompt in their AI tool points to a better one, like a skill a colleague already built.'],['interv','Step in where a nudge isn’t enough','When a team is stuck on trust or purpose, the Engine recommends an intervention, like a workflow clinic or a leader conversation, and who should run it.'],['learn','Teach the skill while the task is open','A two-minute lesson inside the AI tool, built around the work in front of them. People learn by doing it.']]},
-    {h:'An AI coach in every tool, for every employee.',l:'',f:[['nudge','Nudges','Short prompts inside Claude, ChatGPT, Copilot or Gemini, sent when the Engine sees a better way to do the task.'],['interv','Interventions','Recommended actions for leaders and AI Champions, from a check-in to a workflow clinic, when a team needs more than a prompt.'],['learn','Learning in the flow of work','Short lessons inside the AI tool, tied to the task at hand, so new skills stick.']]},
+    {h:'An AI coach in every tool, for every employee.',l:'',f:[['nudge','Nudges','Short prompts inside Claude, ChatGPT, Copilot or Rebel, sent when the Engine sees a better way to do the task.'],['interv','Interventions','Recommended actions for leaders and AI Champions, from a check-in to a workflow clinic, when a team needs more than a prompt.'],['learn','Learning in the flow of work','Short lessons inside the AI tool, tied to the task at hand, so new skills stick.']]},
     {h:'The right help for everyone driving AI change.',l:'',f:[['nudge','For employees: a nudge at the right moment','A better way to do the task, shown in the AI tool they already use.'],['interv','For leaders and AI Champions: where to step in','The interventions worth their time, with the team and the reason.'],['learn','For anyone new to AI: learning inside the task','A short lesson on the work they’re doing, right where they’re doing it.']]}],
  c:[{h:'Everything a Chief AI Officer does, without the hire.',l:'',f:[['nudge','Nudge every team, every day','No Chief AI Officer can sit beside every employee. The Engine can, with a short prompt in their AI tool when there’s a better way.'],['interv','Plan the interventions','The Engine picks where a clinic, a Champion or a leader conversation will move things most, and lines it up.'],['learn','Coach people inside the work','Short lessons appear in the AI tool, built around the task people are doing.']]},
     {h:'A running AI program from week one.',l:'',f:[['nudge','Nudges','Sent to employees inside the AI tools they already use, from the first week.'],['interv','Interventions','A weekly plan of where a person should step in, ranked by what will move most.'],['learn','Learning in the flow of work','Lessons inside the AI tool, so nobody waits for the next workshop.']]},
@@ -2547,7 +3185,7 @@ const F8CV=v=>`<div class="f7-cv f9-cv f9-v-${v}"><div class="f9-fr"><div class=
 const F8M=F=>`<div class="f7-mob" data-run="f7m"><div class="f7-trk">${F.map(([v,t,p],i)=>`<div class="f7-sl" data-i="${i}">${F8CV(v)}<h3>${t}</h3><p>${p}</p></div>`).join('')}</div><div class="f7-nav"><span class="f7-ct"><b>1</b> / ${F.length}</span><span class="f7-dt">${F.map((x,i)=>`<i data-i="${i}"></i>`).join('')}</span></div></div>`;
 
 /* ===== round 27: Measurement grids, three approaches ===== */
-const TL=[['Claude',612,'#D97757'],['ChatGPT',488,'#10A37F'],['Copilot',391,'#2563EB'],['Gemini',96,'#8B5CF6']];
+const TL=[['Claude',612,'#D97757'],['ChatGPT',488,'#10A37F'],['Copilot',391,'#2563EB'],['Rebel',96,'#8B5CF6']];
 const CUR=(n,c='#7C3AED')=>`<span class="mg-cur"><svg viewBox="0 0 22 22" width="20" height="20"><path d="M3 2l15 8-6.5 1.5L8.5 18z" fill="#111827" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><em style="background:${c}">${n}</em></span>`;
 /* B: collage */
 V8.cUse=()=>`<div class="mg-col mg-cu">${TL.map(([t,n,c],i)=>`<span class="mg-chip p${i}"><i style="background:${c}"></i>${t}<b>${n}</b></span>`).join('')}
@@ -2719,6 +3357,513 @@ const arm=()=>{GEN++;TIM.forEach(clearTimeout);TIM=[];OBS.forEach(o=>o.disconnec
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);RUN[e.target.dataset.run](e.target)}}),{threshold:.3});
  document.querySelectorAll('[data-run]').forEach(el=>io.observe(el));OBS.push(io)};
 
+const SEC={BAND,FEAT,S3,FLOWW,FIELD,S5,CLOSE};let ORDER=['BAND','FEAT','S3','FLOWW','FIELD','S5','CLOSE'];
+/* part: arch.js */
+/* ===== arch: page architecture + WHO (for everyone responsible for AI success) + STACK (works across your AI stack) ===== */
+/* ===== ARCH_COPY: every visible string for WHO and STACK. Copywriters: edit here only. `_` is shared; a direction key overrides any field. ===== */
+const ARCH_COPY={
+ _:{
+  whoK:'Who it’s for',stackK:'Your AI stack',
+  roles:{lead:'Leaders',champ:'AI Champions',emp:'Employees'},
+  champ:['Know where to focus.','See which workflows are stuck and get a playbook to redesign them with AI.'],
+  emp:['Get help in the flow of work.','Nudges and tips inside the AI tools they already use, right when they need them.'],
+  goalK:'Tarrowline Finance goal',goalB:'Close the books in 3 days',
+  pts:[['One view of every tool','Usage, time saved and cost, compared side by side.'],['Help inside the tool in use','Nudges and tips appear where people already work.'],['Keep the tools you have','No switching. Add the Engine to the stack you’ve built.']],
+  core:'Transformation Engine',winT:'Connected AI tools · Tarrowline',winOk:'Connected',winPpl:'people',winTot:['All tools','Usage, time saved and cost in one view'],
+  ui:{lead:['Finance','On track','Month-end close','3.4',' days','from 7.0 · goal 3','$16,600 back each month'],
+      champ:['Priya Shah','Finance Champion','Workflows run with AI','18 of 24','Next to redesign','Intercompany matching','Manual','AI-assisted','Open playbook'],
+      emp:['Claude','Write the March variance commentary','You’ve rewritten this 4 times. Paste an example of the format you want.','Show me'],
+      nudges:[['Write the March variance commentary','You’ve rewritten this 4 times. Paste an example of the format you want.','Show me','fin'],
+       ['Match these bank lines to the ledger','You’ve done this by hand for 4 weeks. I built you a skill for it.','Run once','fin'],
+       ['Summarize this supplier contract','Your team has a contract-review skill. It checks the payment terms too.','Use the skill','x3'],
+       ['Draft the Q1 board update','Start from last quarter’s update. I can pull in the new numbers.','Start from Q4','priya']]}},
+ m:{whoH:'Built for everyone who owns AI success.',whoL:'Leaders see the return. AI Champions see where to focus. Employees get help in the moment.',
+    lead:['Prove the return, team by team.','Progress on the goals you already track, and what AI is worth next to what it costs.'],goal:'One goal, three views of it.',
+    stackH:'Every AI tool, measured the same way.',stackL:'Usage, time saved and cost across Claude, ChatGPT, Microsoft 365 Copilot and Rebel, in one view.'},
+ i:{whoH:'Help at every level of AI change.',whoL:'The Engine steps in for leaders, AI Champions and the people doing the work.',
+    lead:['Know where to step in.','See which teams are moving, which have stalled, and what it’s worth to fix.'],goal:'One goal. Help at every level.',
+    stackH:'Help that follows people into any AI tool.',stackL:'The Engine works across Claude, ChatGPT, Microsoft 365 Copilot and Rebel, so help reaches people in the tool they already have open.'},
+ c:{whoH:'Not one hire. Support at every level.',whoL:'A Chief AI Officer can’t sit in every team. The Engine works with your leaders, your AI Champions and every employee.',
+    lead:['Get the weekly read on AI.','Every team’s progress and return, ready for your next leadership meeting.'],goal:'One goal, worked on at every level.',
+    stackH:'One view across your whole AI stack.',stackL:'Every AI tool you pay for, compared on the same terms. Your people keep the tools they use.'},
+ o:{whoH:'Equip everyone who makes AI succeed.',whoL:'You own the outcome. The Engine gives your leaders, AI Champions and employees what each needs to get there.',
+    lead:['Lead with evidence.','Progress and return for every team, ready to share with your CEO and board.'],goal:'One goal. Everyone equipped for it.',
+    stackH:'Works across the AI tools you already have.',stackL:'Keep the tools you’ve rolled out. The Engine connects to Claude, ChatGPT, Microsoft 365 Copilot and Rebel.'}};
+const ARCH_C=()=>({...ARCH_COPY._,...ARCH_COPY[dir]});
+
+/* Tools the Engine reads today (privacy doc / parts/FACTS_V2.md): Claude (Cowork), ChatGPT (Work, Codex), Microsoft 365 Copilot, Rebel. Never Gemini. */
+const ARCH_T=[['Claude','#D97757',612],['ChatGPT','#10A37F',488],['Copilot','#2563EB',391],['Rebel','#4F46E5',96]];
+const ARCH_GL={Claude:'<svg viewBox="0 0 20 20"><path d="M10 2.5v15M2.5 10h15M4.7 4.7l10.6 10.6M15.3 4.7L4.7 15.3" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>',
+ ChatGPT:'<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="5.6" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="10" cy="10" r="1.6" fill="#fff"/></svg>',
+ Copilot:'<svg viewBox="0 0 20 20"><path d="M4 13.5c0-4 2.5-7.5 6-7.5s6 3.5 6 7.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><circle cx="7.4" cy="12.4" r="1.3" fill="#fff"/><circle cx="12.6" cy="12.4" r="1.3" fill="#fff"/></svg>',
+ Rebel:'<svg viewBox="0 0 20 20"><path d="M6.5 16V4h4.2a3.4 3.4 0 010 6.8H6.5M10.4 10.8L14 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'};
+const ARCH_TI=(n,c,s='')=>`<span class="ar-ti ${s}" style="background:${c}">${ARCH_GL[n]}</span>`;
+const ARCH_MK=`<span class="ar-mk">//m</span>`;
+
+/* ---------- WHO ---------- */
+const ARCH_R=()=>{const C=ARCH_C();return [['lead',C.roles.lead,...C.lead],['champ',C.roles.champ,...C.champ],['emp',C.roles.emp,...C.emp]]};
+/* product moments (Tarrowline) */
+const ARCH_UI={
+ lead:()=>{const u=ARCH_C().ui.lead;return `<div class="ar-ui ar-lead"><div class="ar-uh"><span>${u[0]}</span><em class="ar-ok">${u[1]}</em></div>
+  <small>${u[2]}</small><div class="ar-big">${u[3]}<span>${u[4]}</span></div><div class="ar-sub">${u[5]}</div>
+  <div class="ar-bar"><i style="width:88%"></i></div><div class="ar-chip">${u[6]}</div></div>`},
+ champ:()=>{const u=ARCH_C().ui.champ;return `<div class="ar-ui ar-champ"><div class="ar-uh">${av('priya')}<span><b>${u[0]}</b> · ${u[1]}</span></div>
+  <div class="ar-wf"><span>${u[2]}</span><b>${u[3]}</b></div><div class="ar-bar"><i style="width:75%"></i></div>
+  <div class="ar-next"><small>${u[4]}</small><b>${u[5]}</b><div class="ar-stp"><em>${u[6]}</em><i>→</i><em class="on">${u[7]}</em></div><span class="ar-btn">${u[8]}</span></div></div>`},
+ emp:()=>{const u=ARCH_C().ui.emp;return `<div class="ar-ui ar-emp"><div class="ar-uh">${ARCH_TI('Claude','#D97757','sm')}<span>${u[0]}</span></div>
+  <div class="ar-u">${u[1]}</div>
+  <div class="ar-nd"><div class="h">${ARCH_MK}<span>Mindstone</span>${av('fin')}</div><p>${u[2]}</p><span class="ar-btn g">${u[3]}</span></div></div>`}};
+const ARCH_WHO=()=>{const k=pk('who'),C=ARCH_C(),h=C.whoH,l=C.whoL,R=ARCH_R();
+ const hd=`<h2>${h}</h2>${LD(l)}`;
+ if(k===0)return `<section class="zs ar-who ar-wa">${SEL('who','Who it’s for')}<div class="in"><div class="ctr"><div class="k"><i></i>${C.whoK}</div>${hd}</div>
+  <div class="ar-3" data-run="field">${R.map(([id,r,t,p],i)=>`<div class="ar-card ${RV(i)}"><div class="ar-stage">${ARCH_UI[id]()}</div><div class="ar-tx"><small>${r}</small><h3>${t}</h3><p>${p}</p></div></div>`).join('')}</div></div></section>`;
+ if(k===1)return `<section class="zs ar-who ar-wb">${SEL('who','Who it’s for')}<div class="in"><div class="ar-2h"><div><div class="k"><i></i>${C.whoK}</div><h2>${h}</h2></div>${LD(l)}</div>
+  <div class="ar-tabs" data-run="arTab"><div class="ar-tl">${R.map(([id,r,t,p],i)=>`<button data-i="${i}"><small>${r}</small><b>${t}</b><p>${p}</p><i><em></em></i></button>`).join('')}</div>
+  <div class="ar-tv">${R.map(([id],i)=>`<div class="ar-pane" data-i="${i}">${ARCH_UI[id]()}</div>`).join('')}</div></div></div></section>`;
+ return `<section class="zs ar-who ar-wc">${SEL('who','Who it’s for')}<div class="in"><div class="ctr"><div class="k"><i></i>${C.whoK}</div>${hd}</div>
+  <div class="ar-goal"><span>${C.goalK}</span><b>${C.goalB}</b><em>${C.goal}</em></div>
+  <div class="ar-rows" data-run="field">${R.map(([id,r,t,p],i)=>`<div class="ar-row ${RV(i,.15)}"><div class="ar-tx"><span class="ar-n">${i+1}</span><small>${r}</small><h3>${t}</h3><p>${p}</p></div><div class="ar-stage">${ARCH_UI[id]()}</div></div>`).join('')}</div></div></section>`};
+
+/* ---------- STACK ---------- */
+const ARCH_STACK=()=>{const k=pk('stack'),C=ARCH_C(),h=C.stackH,l=C.stackL,ARCH_PTS=C.pts;
+ if(k===0){const P=[[16,22],[84,22],[16,78],[84,78]];
+  return `<section class="zs ar-st ar-sa">${SEL('stack','AI stack')}<div class="in"><div class="ctr"><div class="k"><i></i>${C.stackK}</div><h2>${h}</h2>${LD(l)}</div>
+  <div class="ar-hub" data-run="field"><svg class="ar-ln" viewBox="0 0 100 100" preserveAspectRatio="none">${P.map(([x,y])=>`<path d="M50 50 L${x} ${y}"/>`).join('')}</svg>
+   <div class="ar-core"><span class="ar-mk">//m</span><b>${C.core}</b></div>
+   ${ARCH_T.map(([n,c],i)=>`<div class="ar-tp" style="left:${P[i][0]}%;top:${P[i][1]}%"><div class="ar-tool ${RV(i+1,.15)}">${ARCH_TI(n,c)}<b>${n}</b></div></div>`).join('')}</div>
+  <div class="ar-pts">${ARCH_PTS.map(([t,p])=>`<div><b>${t}</b><p>${p}</p></div>`).join('')}</div></div></section>`}
+ if(k===1)return `<section class="zs ar-st ar-sb">${SEL('stack','AI stack')}<div class="in ar-2c"><div><div class="k"><i></i>${C.stackK}</div><h2>${h}</h2>${LD(l)}
+  <ul class="ar-ul">${ARCH_PTS.map(([t,p])=>`<li>${CK}<span><b>${t}.</b> ${p}</span></li>`).join('')}</ul></div>
+  <div class="ar-win" data-run="field"><div class="ar-wt"><i></i><i></i><i></i><span>${C.winT}</span></div>
+   ${ARCH_T.map(([n,c,p],i)=>`<div class="ar-tr ${RV(i,.1)}">${ARCH_TI(n,c)}<b>${n}</b><i><em style="width:${Math.round(p/6.4)}%;background:${c}"></em></i><span class="ar-pp">${p} ${C.winPpl}</span><em class="ar-ok">${C.winOk}</em></div>`).join('')}
+   <div class="ar-tot"><span>${C.winTot[0]}</span><b>${C.winTot[1]}</b></div></div></div></section>`;
+ const NUD=C.ui.nudges;
+ return `<section class="zs ar-st ar-sc">${SEL('stack','AI stack')}<div class="in"><div class="ctr"><div class="k"><i></i>${C.stackK}</div><h2>${h}</h2>${LD(l)}</div>
+  <div class="ar-sw" data-run="arTab"><div class="ar-tl ar-tl4">${ARCH_T.map(([n,c],i)=>`<button data-i="${i}">${ARCH_TI(n,c,'sm')}<b>${n}</b><i><em></em></i></button>`).join('')}</div>
+  <div class="ar-tv">${ARCH_T.map(([n,c],i)=>{const [q,t,b,p]=NUD[i];return `<div class="ar-pane" data-i="${i}"><div class="ar-ui ar-tw"><div class="ar-uh">${ARCH_TI(n,c,'sm')}<span>${n}</span></div><div class="ar-u">${q}</div><div class="ar-nd"><div class="h">${ARCH_MK}<span>Mindstone</span>${av(p)}</div><p>${t}</p><span class="ar-btn g">${b}</span></div></div></div>`}).join('')}</div></div>
+  <div class="ar-pts">${ARCH_PTS.map(([t,p])=>`<div><b>${t}</b><p>${p}</p></div>`).join('')}</div></div></section>`};
+
+/* tabs: auto-rotate until clicked */
+RUN.arTab=r=>{const B=[...r.querySelectorAll('.ar-tl button')],P=[...r.querySelectorAll('.ar-pane')];let k=0,auto=!RM;
+ const set=n=>{k=n;B.forEach((b,j)=>{b.classList.toggle('on',j===n);b.classList.toggle('hold',!auto)});P.forEach((p,j)=>p.classList.toggle('on',j===n));
+  if(auto)TO(()=>{if(auto&&k===n)set((n+1)%B.length)},5200)};
+ B.forEach((b,j)=>b.onclick=()=>{auto=false;set(j)});set(0)};
+
+SEC.WHO=ARCH_WHO;SEC.STACK=ARCH_STACK;
+/* Recommended order (Kofo: PROOF between features and How it works). FLOWW, FIELD and S5 are cut: FLOWW's job moves into WHO (employees) and STACK; FIELD into PROOF; S5 into FAQ. */
+const ARCH_ORDER=['BAND','FEAT','PROOF','S3','WHO','STACK','FAQ','CLOSE'];
+ORDER=ARCH_ORDER.filter(n=>SEC[n]);
+/* Parts load alphabetically, so PROOF/FAQ don't exist yet here and a later part may reset ORDER.
+   Lead: after all parts, set ORDER=ARCH_ORDER.filter(n=>SEC[n]) (or drop the ORDER line in proof.js). */
+
+/* part: feat_co.js */
+/* ===== feat_co: feature section for Chief AI Officer (c) and Owner (o) ===== */
+/* Copy: each card = a pain that blocks the hero promise, solved. Screens: one point each, few words, max 2 chips. */
+IX.c={h:'AI leadership in every team, without the hire.',
+ l:'One hire takes months to ramp up and can only be in a few rooms. The Engine works in every team from day one, and your whole leadership team can use it. It’s built on what Mindstone’s transformation partners have learned at real companies.',f:[
+ ['cEvery','Reach every team from day one.','No search, no ramp-up. The Engine nudges people, guides AI Champions and flags where a leader should step in, across every team at once.'],
+ ['cLead','Make every leader an AI leader.','Each leader sees how their team uses AI, what’s stuck and what to do next. Progress doesn’t wait on one person’s calendar.'],
+ ['cLive','Fix problems in days, not quarters.','The Engine spots trouble in the work as it happens, like a team that doesn’t trust AI’s output, and lines up the fix that week.'],
+ ['cKeep','Keep the know-how when people move on.','Skills and playbooks that work are shared across teams and stay with the company, not with one hire.']]};
+IX.o={h:'You lead the change. The Engine equips you.',
+ l:'Owning AI success means proving value, knowing where to push and backing the people doing the work. The Engine gives you the evidence and the next steps. The decisions stay yours.',f:[
+ ['oMeet','Show leadership what AI is returning.','Progress by team, the return so far and what comes next, in a view you can share as is.'],
+ ['oNeeds','Know what each team needs, without chasing.','See where every team is stuck and the right fix, whether that’s a nudge, a Champion session or your time.'],
+ ['oChamp','Set every AI Champion up to succeed.','Each Champion gets a brief for their team and help for the hard moments, drawn from what has worked at other companies.'],
+ ['oPlan','Decide where to invest next, with confidence.','The Engine drafts next month’s plan from what’s working. You choose what to back.']]};
+
+const FCO_T=[['Finance','Nudge','#7C3AED'],['Sales','Tip','#16A34A'],['Marketing','Playbook','#0EA5E9'],['Customer Success','Tip','#16A34A'],['Legal','Nudge','#7C3AED'],['Procurement','Leader','#F59E0B']];
+Object.assign(XC,{
+ cEvery:()=>`<div class="fco-tm">${FCO_T.map(([t,k,c],i)=>`<div style="--i:${i}"><b>${t}</b>${XT(k,c)}</div>`).join('')}</div>`,
+ cLead:()=>`<div class="fco-ld">${[['lead','Laura Hayes','Sales','On track','ok'],['shead','Leo Grant','Procurement','Needs help','st'],['ops','Marcus Bell','Operations','On track','ok']].map(([p,n,t,s,c],i)=>`<div class="r${i===1?' on':''}">${av(p)}<div><b>${n}</b><span>${t}</span></div><em class="${c}">${s}</em></div>`).join('')}</div>`,
+ cLive:()=>`<div class="fco-sig">${XT('Trust gap','#F59E0B')}<b>Procurement re-checks AI’s quote checks</b></div><div class="x-tl">${[['Mon','Spotted'],['Tue','Leo briefed'],['Thu','Fixed']].map(([d,t])=>`<div class="on"><i></i><small>${d}</small><b>${t}</b></div>`).join('')}</div>`,
+ cKeep:()=>`<div class="fco-sk"><span class="ic">${MK9}</span><div><b>Bank reconciliation</b><span>Skill · used 214 times</span></div></div><div class="fco-path"><small>Now used in</small>${['Finance','Operations','Procurement'].map(t=>`<span>${t}</span>`).join('')}</div>`,
+ oMeet:()=>`<div class="fco-big"><small>Back each month</small><b>$38,300</b><svg class="fco-tr" viewBox="0 0 200 44" preserveAspectRatio="none"><path d="M0 38 C30 37 50 34 80 27 S140 12 200 6 V44 H0Z" fill="#6366F1" fill-opacity=".08" stroke="none"/><path d="M0 38 C30 37 50 34 80 27 S140 12 200 6" fill="none" stroke="#6366F1" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg><span>4 of 6 teams on track</span></div><div class="x-act">${XB('Share with leadership')}</div>`,
+ oNeeds:()=>`<div class="fco-nd">${[['Finance','Nudge','#7C3AED'],['Marketing','Playbook','#0EA5E9'],['Procurement','Your time','#F59E0B'],['Legal','Tips','#16A34A']].map(([t,h,c])=>`<div class="r"><b>${t}</b>${XT(h,c)}</div>`).join('')}</div>`,
+ oChamp:()=>`<div class="fco-ch"><div class="p">${av('rep')}<div><b>Jordan Lee · Sales</b><span>“The team has no time.”</span></div></div><div class="fco-br"><small>${MK9}Suggested</small><b>Agree one short trial with a clear stop point.</b>${XB('Send brief')}</div></div>`,
+ oPlan:()=>`<div class="fco-pl">${[['Forecasting workflow in Sales',1],['Trust clinic for Procurement',1],['Pause Lunch &amp; Learn',0]].map(([t,on])=>`<div class="r"><i class="${on?'on':''}">${on?'✓':''}</i><b>${t}</b></div>`).join('')}</div><div class="x-act">${XB('Approve plan')}</div>`
+});
+Object.assign(XW,{cEvery:['This week','Every team, at once'],cLead:['Leaders','Each with their own view'],cLive:['Spotted in the work',''],cKeep:['Library',''],
+ oMeet:['AI update · November',''],oNeeds:['What each team needs',''],oChamp:['Champion support',''],oPlan:['Plan for December','Drafted for you']});
+Object.assign(XCH,{cEvery:[['g','Live in 6 teams']],cLead:[['g','Sales ▲ 9 pts']],cLive:[['g','Fixed in 3 days']],cKeep:[['g','Shared with 2 more teams']],
+ oMeet:[['g','Board-ready']],oNeeds:[['','No chasing']],oChamp:[['g','A brief for every Champion']],oPlan:[['','You decide']]});
+['cEvery','cLead','cLive','cKeep','oMeet','oNeeds','oChamp','oPlan'].forEach(k=>{
+ const hd=()=>{const [t,s]=XW[k];return H9('',t,s)};
+ V8['xa_'+k]=()=>`<div class="f9-k x-k fco-k">${hd()}${XC[k]()}</div>`;
+ V8['xb_'+k]=()=>`<div class="fco-col"><div class="fco-cc">${hd()}${XC[k]()}${(XCH[k]||[]).slice(0,2).map(([c,x],i)=>`<span class="mg-chip ${c} fco-k${i+1}">${x}</span>`).join('')}</div></div>`;
+ V8['xc_'+k]=()=>{const [t,s]=XW[k];return WIN(null,`<div class="mg-h"><b>${t}</b>${s?`<span>${s}</span>`:''}</div>${XC[k]()}`)};
+ delete V8['xcw_'+k];});
+const FCO_MINI={cEvery:()=>`<div class="fco-mini">${MK9}<div><b>Nudge sent · Finance</b><span>14 people shown a faster way</span></div></div>`,
+ oMeet:()=>`<div class="fco-mini"><span class="stk">${['shead','lead','ops'].map(p=>av(p)).join('')}</span><div><b>Shared with leadership</b><span>Opened by 5 of 6 leaders</span></div></div>`};
+['cEvery','oMeet'].forEach(k=>{const base=V8['xb_'+k];V8['xb_'+k]=()=>base().replace('<div class="fco-col">','<div class="fco-col fco-has">'+FCO_MINI[k]())});
+const FCO_prev=SEC.FEAT;
+SEC.FEAT=()=>{const h=FCO_prev();return (dir==='c'||dir==='o')?h.replace('mg4 f7-dk','mg4 fco f7-dk').replace('<section class="zs f7 mgs">','<section class="zs f7 mgs fco-s">'):h};
+
+/* part: feat_mi.js */
+/* ===== feat_mi: feature section (FEAT) for Measurement (m) and Intervention (i) =====
+   A = floating product cards in a compact two-row bento
+   B = floating collage (cards + chips), shown as a stepped tab layout on desktop
+   C = cropped app windows in a compact two-row bento, text on top
+   Phones (<=900px) use the shared swipe carousel (F8M) for all three. */
+const FMI_FEAT0=SEC.FEAT;
+
+/* Copy stays in the shared data objects (F8.m / MG for Measurement, IX.i for Intervention) so copywriters can swap it.
+   Visuals are matched to cards by the data key, falling back to position. */
+const FMI_KEYS={m:['adopt','flu','nudge','interv','impact'],i:['adopt','champ','roi','human']};
+const FMI_KMAP={adopt:'adopt',cAdopt:'adopt',aTeams:'adopt',stick:'flu',cStick:'flu',aStick:'flu',nudge:'nudge',cNud:'nudge',aNud:'nudge',interv:'interv',cInt:'interv',aInt:'interv',worth:'impact',cImp:'impact',aImp:'impact',
+ iAdopt:'adopt',iChamp:'champ',iRoi:'roi',iHuman:'human'};
+const FMI_DATA=(d,k)=>{const L='abc'[k];
+ if(d==='m'){const {h,l}=F8.m[k];return {h,l,f:MG[L].map(([v,t,p],i)=>[FMI_KMAP[v]||FMI_KEYS.m[i],t,p])}}
+ const X=IX.i;return {h:X.h,l:X.l,f:X.f.map(([v,t,p],i)=>[FMI_KMAP[v]||FMI_KEYS.i[i],t,p])}};
+
+/* ---- shared bits ---- */
+const FMI_ST=[['Manual','#CBD5E1'],['AI-assisted','#A5B4FC'],['Agentic','#6366F1'],['Autonomous','#3730A3']];
+const FMI_HD=(t,s)=>`<div class="fmi-hd"><b>${t}</b>${s?`<small>${s}</small>`:''}</div>`;
+const FMI_BT=(t,g)=>`<span class="fmi-bt${g?' g':''}">${t}</span>`;
+const FMI_CH=(t,pos,c='')=>`<span class="fmi-ch ${pos} ${c}">${t}</span>`;
+const FMI_PILL=s=>`<em class="fmi-pl s${s}">${FMI_ST[s][0]}</em>`;
+const FMI_STACK=v=>`<div class="fmi-sb">${v.map((n,j)=>n?`<i style="--w:${(n/24*100).toFixed(1)}%;background:${FMI_ST[j][1]}"><span${j>1?' class="w"':''}>${n}</span></i>`:'').join('')}</div>`;
+const FMI_LEG=`<div class="fmi-lg">${FMI_ST.map(([t,c])=>`<span><i style="background:${c}"></i>${t}</span>`).join('')}</div>`;
+const FMI_TEAMS=[['Customer Success',100,[0,60,13,20,7]],['Finance',93,[7,21,29,29,14]],['Sales',88,[12,44,26,14,4]],['Marketing',72,[28,38,20,10,4]]];
+const FMI_CHAT=(tip,cur)=>`<div class="fmi-app"><span class="fmi-cl-ic">✳</span>Claude</div><div class="fmi-u">Match these bank lines to the ledger</div>
+ <div class="mg-nd"><div class="h">${MK9}<span>Mindstone</span></div><p>You’ve done this by hand for 4 weeks. I built you a skill.</p><div class="bt"><span class="g">Run once</span><span>Schedule weekly</span></div>${cur?CUR('Felix'):''}</div>
+ ${tip?`<div class="fmi-tip"><b>${MK9} Tip</b><span>You’ve rewritten this 4 times. Paste an example of the format you want.</span></div>`:''}`;
+const FMI_BN=[['Technical','#0284C7','Copilot can’t open the ERP export','IT · 9 people blocked'],['Cultural','#D97706','Procurement doesn’t trust AI quote checks','Needs a leader'],['Personal','#9333EA','5 people in Finance haven’t moved in 3 weeks','For your AI Champion']];
+const FMI_TAG=(t,c)=>`<em class="fmi-tag" style="color:${c};background:${c}17">${t}</em>`;
+const FMI_ROI=[['Automate bank reconciliation','$16,600'],['Share the proposal skill','$9,200'],['Trust clinic for Procurement','$7,100']];
+const FMI_FLOW=[['Bank reconciliation',0,3],['Invoice matching',0,2],['Variance commentary',1,2],['Supplier queries',0,1],['Board pack',0,0]];
+/* cropped app window */
+const FMI_WIN=(title,sub,body,nav)=>`<div class="fmi-w${nav?' hasnav':''}"><div class="fmi-wt"><i></i><i></i><i></i></div><div class="fmi-wb">${nav?`<div class="fmi-nav">${nav.map((n,i)=>`<span class="${i===1?'on':''}">${n}</span>`).join('')}</div>`:''}<div class="fmi-wm"><div class="fmi-wh"><b>${title}</b>${sub?`<span>${sub}</span>`:''}</div>${body}</div></div></div>`;
+const FMI_NAV=['Overview','Teams','Workflows','Nudges','Value'];
+
+/* ---- body pieces (reused across styles) ---- */
+const FMI_P={
+ adoptRows:(n=4)=>`<div class="fmi-tb">${FMI_TEAMS.slice(0,n).map(([t,a,m],i)=>`<div class="r${i===0?' hl':''}"><b>${t}</b><span class="a">${a}%</span>${SBAR(m)}</div>`).join('')}</div>`,
+ insight:(btn=1)=>`<div class="fmi-ins"><div class="t"><span class="ic">!</span><b>Insight</b></div><p>Everyone is active, but <b>9 of 15</b> only use AI to look things up.</p><div class="rc"><span><small>Recommended</small>Share the ticket-summary skill with those 9.</span>${btn?FMI_BT('Send nudge'):''}</div></div>`,
+ shift:()=>`<div class="fmi-sh"><div><small>8 weeks ago</small>${FMI_STACK([16,8,0,0])}</div><div><small>Now</small>${FMI_STACK([6,9,6,3])}</div></div>${FMI_LEG}`,
+ flowRows:()=>`<div class="fmi-fr">${FMI_FLOW.map(([t,a,b])=>`<div class="r${a===b?' mu':''}"><b>${t}</b>${FMI_PILL(a)}<span class="fmi-ar">→</span>${FMI_PILL(b)}</div>`).join('')}</div>`,
+ bnRows:(who=1)=>`<div class="fmi-bn">${FMI_BN.map(([k,c,t,w])=>`<div class="r">${FMI_TAG(k,c)}<div><b>${t}</b>${who?`<span>${w}</span>`:''}</div></div>`).join('')}</div>`,
+ impact:()=>`<div class="fmi-kp"><div><small>Days to close</small><b>3.4</b><em>was 7.0</em></div><div><small>Hours back</small><b>46</b><em>a week</em></div></div>
+  <div class="fmi-sv"><small>Per month</small><div><span>AI spend</span><i><em style="--w:.066"></em></i><b>$1,100</b></div><div><span>Value back</span><i class="g"><em style="--w:1"></em></i><b>$16,600</b></div></div>`,
+ champ:()=>`<div class="fmi-who">${av('mkt')}<div><b>Chloe Park</b><span>AI Champion · Marketing</span></div></div>
+  <div class="fmi-stk"><small>Where the team is stuck</small><b>Excited about AI, but no workflow has changed</b></div>
+  <div class="fmi-play"><div><small>Next play</small><b>Learning Pod · 30 min</b></div>${FMI_BT('Add to Thursday')}</div>`,
+ roi:()=>`<div class="fmi-rk">${FMI_ROI.map(([t,v],i)=>`<div class="r${i===0?' hl':''}"><em>${i+1}</em><b>${t}</b><strong>${v}<small>/mo</small></strong></div>`).join('')}</div>`,
+ dg:()=>`<div class="fmi-dg">${FMI_TAG('Trust gap','#D97706')}<b>Procurement re-checks AI quote checks that were already right</b><span>Spotted in the work this week</span></div>`,
+ br:()=>`<div class="fmi-br">${av('ops')}<div><small>Brief for Marcus Bell</small><b>Run a trust clinic</b></div>${FMI_BT('Open')}</div>`,
+ human:()=>FMI_P.dg()+FMI_P.br()};
+
+/* ---- A: floating product cards ---- */
+const FMI_A={
+ m:{adopt:()=>`<div class="fmi-k w4">${FMI_HD('How each team uses AI','Last 28 days')}${FMI_P.adoptRows(3)}${FMI_P.insight()}</div>`,
+  flu:()=>`<div class="fmi-k">${FMI_HD('Finance workflows','18 of 24 now run with AI')}${FMI_P.shift()}</div>`,
+  nudge:()=>`<div class="fmi-k fmi-chat">${FMI_CHAT()}</div>`,
+  interv:()=>`<div class="fmi-k">${FMI_HD('Where to step in','3 bottlenecks this week')}${FMI_P.bnRows()}</div>`,
+  impact:()=>`<div class="fmi-k">${FMI_HD('Month-end close','Finance · goal: 3 days')}${FMI_P.impact()}</div>`},
+ i:{adopt:()=>`<div class="fmi-k fmi-chat">${FMI_CHAT(1)}</div>`,
+  champ:()=>`<div class="fmi-k">${FMI_P.champ()}</div>`,
+  roi:()=>`<div class="fmi-k">${FMI_HD('Next steps','Ranked by value to your goals')}${FMI_P.roi()}</div>`,
+  human:()=>`<div class="fmi-k">${FMI_P.human()}</div>`}};
+
+/* ---- B: collage, chips anchored to the main card ---- */
+const FMI_COL=(main,chips,cls='')=>`<div class="fmi-col ${cls}"><div class="fmi-an">${main}${chips}</div></div>`;
+const FMI_B={
+ m:{adopt:()=>FMI_COL(`<div class="fmi-k"><small class="fmi-ey">Customer Success · 15 people</small><div class="fmi-vs"><div class="mu"><span>Active</span><b>100%</b></div><div><span>Teammate or more</span><b>27%</b></div></div>${SBAR(FMI_TEAMS[0][2])}</div>
+   <div class="fmi-k fmi-k2">${FMI_P.insight()}</div>`,FMI_CH('Confidence <b>3.4 / 5</b>','tr')+FMI_CH('Other companies <b>20%</b>','tl','dsh'),'ad'),
+  flu:()=>FMI_COL(`<div class="fmi-k w4"><small class="fmi-ey">Finance workflows · <b class="gr">18 of 24 now run with AI</b></small>${SANK()}</div>`,FMI_CH('Skill reused <b>38×</b>','tr')+FMI_CH('✓ Bank reconciliation now autonomous','bl','g')),
+  nudge:()=>FMI_COL(`<div class="fmi-k fmi-chat">${FMI_CHAT(0,1)}</div>`,FMI_CH('✓ 212 lines matched in 4 minutes','bl','g')+FMI_CH('Runs every Monday','tr')),
+  interv:()=>FMI_COL(`<div class="fmi-fan">${FMI_BN.map(([k,c,t,w],i)=>`<div class="fmi-k f${i}">${FMI_TAG(k,c)}<b>${t}</b><span>${w}</span></div>`).join('')}</div>`,FMI_CH('✓ Clinic booked for Thursday','br','g')),
+  impact:()=>FMI_COL(`<div class="fmi-k fmi-big"><small>Back each month</small><b>$16,600</b><em>for $1,100 of AI spend</em><svg viewBox="0 0 200 50" preserveAspectRatio="none"><path d="M0 40 C40 38 60 36 90 28 S150 12 200 8 V50 H0Z" style="fill:rgba(99,102,241,.1);stroke:none"/><path d="M0 40 C40 38 60 36 90 28 S150 12 200 8" style="fill:none;stroke:#6366F1;stroke-width:2.5" vector-effect="non-scaling-stroke"/></svg></div>`,FMI_CH('Close: <b>7.0 → 3.4 days</b>','tl','g')+FMI_CH('<b>46 hours</b> a week back','br'))},
+ i:{adopt:()=>FMI_COL(`<div class="fmi-k fmi-chat">${FMI_CHAT(1,1)}</div>`,FMI_CH('✓ 212 lines matched in 4 minutes','tl','g')),
+  champ:()=>FMI_COL(`<div class="fmi-k">${FMI_P.champ()}</div>`,FMI_CH('Playbook <b>Workflow redesign</b>','tr')+FMI_CH('✓ 3 workflows changed this month','bl','g')),
+  roi:()=>FMI_COL(`<div class="fmi-k">${FMI_HD('Next steps','Ranked by value to your goals')}${FMI_P.roi()}</div>`,FMI_CH('Goal: <b>close the books in 3 days</b>','tl')+FMI_CH('$32,900 a month in reach','br','g')),
+  human:()=>FMI_COL(`<div class="fmi-k">${FMI_P.dg()}</div><div class="fmi-k fmi-k2">${FMI_P.br()}</div>`,FMI_CH('✓ Clinic booked for Thursday','tr','g'),'hu')}};
+
+/* ---- C: cropped app windows ---- */
+const FMI_C={
+ m:{adopt:()=>FMI_WIN('Teams','Last 28 days',`${FMI_P.adoptRows(4)}<div class="fmi-irow"><span class="ic">!</span><span><b>Customer Success:</b> all active, but 60% use AI like a search engine.</span>${FMI_BT('Share a skill')}</div>`,FMI_NAV),
+  flu:()=>FMI_WIN('Finance workflows','18 of 24 run with AI',`<div class="fmi-frh"><span>Workflow</span><span>8 weeks ago → now</span></div>${FMI_P.flowRows()}`),
+  nudge:()=>FMI_WIN('Claude','',`<div class="fmi-chat c">${FMI_CHAT().replace(/<div class="fmi-app">.*?<\/div>/,'')}</div>`),
+  interv:()=>FMI_WIN('Where to step in','This week',FMI_P.bnRows()),
+  impact:()=>FMI_WIN('Month-end close','Finance',`<div class="fmi-tiles"><div><small>Days to close</small><b>7.0 → 3.4</b><em>Goal: 3</em></div><div><small>Hours back</small><b>46</b><em>a week</em></div><div class="g"><small>Value back</small><b>$16,600</b><em>a month, for $1,100 of AI</em></div></div>`)},
+ i:{adopt:()=>FMI_WIN('Claude','',`<div class="fmi-chat c">${FMI_CHAT(1).replace(/<div class="fmi-app">.*?<\/div>/,'')}</div>`),
+  champ:()=>FMI_WIN('Champion support','Marketing',FMI_P.champ().replace(/<div class="fmi-who">[\s\S]*?<\/div><\/div>/,'')),
+  roi:()=>FMI_WIN('Next steps','Ranked by value',FMI_P.roi()+`<div class="fmi-goal">Goal: close the books in 3 days</div>`),
+  human:()=>FMI_WIN('Where to step in','Procurement',FMI_P.human())}};
+
+/* register visuals so the phone carousel (F8M/F8CV) can use them too */
+[['a',FMI_A],['b',FMI_B],['c',FMI_C]].forEach(([L,S])=>['m','i'].forEach(d=>Object.keys(S[d]).forEach(k=>{V8[`fmi${L}_${d}_${k}`]=S[d][k]})));
+
+const FMI_FEAT=()=>{const k=pk('feat'),L='abc'[k],C=FMI_DATA(dir,k);
+ const F=C.f.map(([key,t,p])=>[V8[`fmi${L}_${dir}_${key}`]?`fmi${L}_${dir}_${key}`:`fmi${L}_${dir}_${FMI_KEYS[dir][0]}`,t,p]);
+ const head=`<div class="ctr"><h2>${C.h}</h2>${LD(C.l)}</div>`;
+ let dk;
+ if(L==='b')dk=`<div class="fmi-tabs fmi-n${F.length} f7-dk" data-run="f7a"><div class="f7-ls">${F.map(([v,t,p],i)=>`<button data-i="${i}"><h3>${t}</h3><p>${p}</p><i><b></b></i></button>`).join('')}</div>
+  <div class="f7-stg">${F.map(([v],i)=>`<div class="f7-sv" data-i="${i}">${F8CV(v)}</div>`).join('')}</div></div>`;
+ else{const card=([v,t,p],i)=>{const tx=`<div class="fmi-t"><h3>${t}</h3><p>${p}</p></div>`,vi=`<div class="fmi-v">${F8CV(v)}</div>`;
+   return `<div class="fmi-c c${i+1}" data-run="f7">${L==='c'?tx+vi:vi+tx}</div>`};
+  dk=`<div class="fmi-g fmi-g${L} fmi-n${F.length} f7-dk">${F.map(card).join('')}</div>`}
+ return `<section class="zs f7 fmi fmiL-${L}">${SEL('feat','Features')}<div class="in">${head}${F8M(F)}${dk}</div></section>`};
+SEC.FEAT=()=>(dir==='m'||dir==='i')?FMI_FEAT():FMI_FEAT0();
+
+/* part: how.js */
+/* ===== HOW IT WORKS (agent: how). Rebel's four steps are the facts; copy rewritten for the buyer. ===== */
+/* ALL visible strings live in HOW_COPY. Swap copy here; markup below reads only from it.
+   steps: shared across directions unless HOW_COPY[dir].steps is set. head[k] = [headline, subhead] for hero letter A/B/C. */
+const HOW_COPY={
+ kicker:'How it works', cta:'See it in action',
+ steps:[
+  ['Set access','We build your dashboard. You choose who sees it.'],
+  ['Connect your AI','The tools you already pay for, cleared by your own IT review.'],
+  ['Set goals','A Champion and a goal for each team, tied to numbers you already track.'],
+  ['Act on progress','See what’s moving, and the next step for every team.']],
+ ui:{ /* words inside the step screens: keep them this short */
+  acc:['Leaders','Champions','Everyone'],
+  tools:['Claude','ChatGPT','Copilot'], approved:'Approved by IT',
+  champ:['Priya Shah','Finance Champion','Goal: close in 3 days'],
+  next:['7.0','3.4','days to close','Next step','Share the close skill with Procurement']},
+ m:{head:[['Prove AI’s impact on the numbers you already report.','Connect your AI tools, give each team a goal, and track the change in one dashboard.'],
+    ['See what AI changes, team by team.','Your AI tools feed one dashboard. Each team gets a Champion and a goal, so every gain ties to a number.'],
+    ['From AI use to proven outcomes.','Connect your tools, set a goal for each team, and watch the numbers move.']]},
+ i:{head:[['Get to results without another rollout.','Connect the AI you already pay for, put a Champion on each team, and act on the next step.'],
+    ['Move from AI rollout to results, faster.','We set it up with you. Your Champions lead, and the Engine shows where to act next.'],
+    ['Less setup. More results.','No new tool for your people. A Champion and a goal for each team, and a clear next step.']]},
+ c:{head:[['Everything an AI leader would set up, without the hire.','Connect your AI tools, give each team a Champion and a goal, and give every leader a view of progress.'],
+    ['AI leadership for every team, not one new hire.','A Champion leads each team. Every leader sees progress and the next step.'],
+    ['Skip the search. Switch on the system.','Connect your AI tools, set goals with your Champions, and track progress in one view.']]},
+ o:{head:[['Everything you need to lead AI change.','Connect your AI tools, give each team a Champion and a goal, and act on what the data shows.'],
+    ['Your AI program, run on one system.','Champions on every team, goals tied to your numbers, and the next step always in view.'],
+    ['Report progress without chasing anyone.','Your AI tools feed one view. Champions lead each team toward a goal you set.']]}};
+const HOW_S=()=>HOW_COPY[dir].steps||HOW_COPY.steps;
+/* keep C5.how in step with what renders, for anyone reading it */
+['m','i','c','o'].forEach(d=>{C5.how[d]=HOW_COPY[d].head.map(([h,l])=>({h,l,st:(HOW_COPY[d].steps||HOW_COPY.steps).map(([t,p])=>[t,p])}))});
+
+/* Step visuals: the action, almost no words. Tarrowline demo data only. */
+const HOW_TG=on=>`<i class="hv-tg ${on?'on':''}"><b></b></i>`;
+const HOW_CK='<svg viewBox="0 0 16 16"><path d="M3.5 8.5l3 3 6-7"/></svg>';
+const HOW_V={
+ acc:()=>`<div class="hv hv-acc">${[['lead',1],['priya',1],['fin',0]].map(([p,o],i)=>`<div style="--i:${i}">${av(p)}<b>${HOW_COPY.ui.acc[i]}</b>${HOW_TG(o)}</div>`).join('')}</div>`,
+ con:()=>`<div class="hv hv-con"><div class="hv-tools">${[['cl','✳'],['gp','◎'],['co','◆']].map(([c,g],i)=>`<span class="hv-tool ${c}" style="--i:${i}"><i>${g}</i>${HOW_COPY.ui.tools[i]}</span>`).join('')}</div><span class="hv-ok">${HOW_CK}${HOW_COPY.ui.approved}</span></div>`,
+ champ:()=>{const [n,r,g]=HOW_COPY.ui.champ;return `<div class="hv hv-ch">${av('priya')}<div><b>${n}</b><span>${r}</span></div><em class="hv-goal">${g}</em></div>`},
+ next:()=>{const [a,b,u,l,t]=HOW_COPY.ui.next;return `<div class="hv hv-nx"><div class="hv-num"><s>${a}</s><svg viewBox="0 0 24 12"><path d="M1 6h20M16 1l5 5-5 5"/></svg><b>${b}</b><span>${u}</span></div><div class="hv-act"><small>${l}</small><b>${t}</b></div></div>`}};
+const HOW_F=['acc','con','champ','next'];
+
+const HOW_HD=k=>{const [h,l]=HOW_COPY[dir].head[k];return `<div class="k"><i></i>${HOW_COPY.kicker}</div><h2>${h}</h2><p class="lds">${l}</p>`};
+const HOW_CTA=()=>`<div class="hw-cta"><span class="btn2">${HOW_COPY.cta}</span></div>`;
+
+/* A: four cards, each with one product moment on top */
+const HOW_A=()=>`<section class="zs dark how how-a">${SEL('how',HOW_COPY.kicker)}<div class="in"><div class="how-hd">${HOW_HD(0)}</div>
+ <div class="how-cards" data-run="field">${HOW_S().map(([t,p],i)=>`<div class="how-card ${RV(i,.12)}"><div class="how-vis">${HOW_V[HOW_F[i]]()}</div><div class="how-tx"><small>0${i+1}</small><b>${t}</b><p>${p}</p></div></div>`).join('')}</div>${HOW_CTA()}</div></section>`;
+
+/* B: horizontal stepper, one large stage below (auto-advances) */
+const HOW_B=()=>`<section class="zs dark how how-b">${SEL('how',HOW_COPY.kicker)}<div class="in"><div class="how-hd ctr">${HOW_HD(1)}</div>
+ <div class="how-tabs" data-run="howB"><div class="how-rail">${HOW_S().map(([t,p],i)=>`<button data-i="${i}"><span class="how-dot">${i+1}</span><b>${t}</b><p>${p}</p><i class="how-pg"><em></em></i></button>`).join('')}</div>
+ <div class="how-stage">${HOW_F.map((x,i)=>`<div class="how-fw" data-i="${i}"><div class="how-step-m"><span class="how-dot">${i+1}</span><b>${HOW_S()[i][0]}</b><p>${HOW_S()[i][1]}</p></div>${HOW_V[x]()}</div>`).join('')}</div></div>
+ <div class="ctr">${HOW_CTA()}</div></div></section>`;
+
+/* C: light. Sticky header left, vertical timeline right, a small moment beside each step */
+const HOW_C=()=>`<section class="zs how how-c">${SEL('how',HOW_COPY.kicker)}<div class="in how-2c"><div class="how-side">${HOW_HD(2)}${HOW_CTA()}</div>
+ <ol class="how-tl" data-run="field">${HOW_S().map(([t,p],i)=>`<li class="${RV(i,.15)}"><span class="how-n">${i+1}</span><div class="how-tx"><b>${t}</b><p>${p}</p></div><div class="how-vis">${HOW_V[HOW_F[i]]()}</div></li>`).join('')}</ol></div></section>`;
+
+SEC.S3=()=>{const k=pk('how');return k===0?HOW_A():k===1?HOW_B():HOW_C()};
+RUN.howB=r=>{const I=[...r.querySelectorAll('.how-rail button')],F=[...r.querySelectorAll('.how-fw')];let k=0,auto=!RM;
+ const set=n=>{k=n;I.forEach((b,j)=>{b.classList.toggle('on',j===n);b.classList.toggle('done',j<n);b.classList.toggle('hold',!auto)});F.forEach((f,j)=>f.classList.toggle('on',j===n));if(auto)TO(()=>{if(auto&&k===n)set((n+1)%I.length)},5000)};
+ I.forEach((b,j)=>b.onclick=()=>{auto=false;set(j)});set(0)};
+
+/* part: proof.js */
+/* ================= PROOF (credibility band) + FAQ (objections) — part: proof =================
+   ALL VISIBLE STRINGS ARE IN PROOF_COPY and FAQ_COPY below, so new copy can drop in.
+   Sources for every fact are in parts/proof.md. No placeholders left.
+   A/B/C follow the hero letter via pk(). */
+
+const PROOF_COPY={
+ kicker:'Why it works',
+ head:{ /* per direction: h = headline, l = line under it */
+  m:{h:'Built on real AI transformations.',l:'The Engine measures what Mindstone’s transformation partners learned to look for while supporting real companies through AI change.'},
+  i:{h:'Built on what works in real AI transformations.',l:'The help it sends comes from what Mindstone’s transformation partners have seen get teams moving at real companies.'},
+  c:{h:'The experience of an AI leader, built in.',l:'The Engine is built on what Mindstone’s transformation partners learned running AI change at real companies.'},
+  o:{h:'Built on what has worked for other AI owners.',l:'The playbooks you and your AI Champions get come from what Mindstone’s transformation partners learned supporting real companies.'}},
+ /* stats (all approved in the Sales Reference Framework → Social Proof Library; see proof.md).
+    pre/n/dec/suf build the numeral (n animates), l = label, who = customer, src = note shown under "Show notes" */
+ stats:[
+  {pre:'',n:10000,dec:0,suf:'+',l:'professionals coached by Mindstone',who:'',src:'mindstone.com/llms.txt “10,000+ professionals coached”. Kofo to confirm figure (Sales Reference Framework has 15,000+, not on mindstone.com)'},
+  {pre:'',n:79,dec:0,suf:'%',l:'daily active users after a 3-week AI Champion phase',who:'Epignosis',src:'Sales Reference Framework → Social Proof Library, Epignosis (approved there). Confirm cleared for external use'},
+  {pre:'',n:50,dec:0,suf:'+',l:'agentic workflows across 12 departments in the first 3 months',who:'Epignosis',src:'Sales Reference Framework → Social Proof Library, Epignosis. Confirm cleared'},
+  {pre:'',n:7,dec:0,suf:'',l:'company-wide skills created by teams in the 3-week Champion phase',who:'Epignosis',src:'Sales Reference Framework → Social Proof Library, Epignosis. Confirm cleared'}],
+ rowStats:[0,1,2], footStats:[1,2,3],
+ caseLabel:'At Epignosis', caseStats:[1,2,3],
+ resultsNote:'Results from Mindstone coaching programs and AI Champion networks. The Engine is built on what they taught us.',
+ learnedLead:'Learned from',
+ learned:[['Coaching programs','for leaders and whole teams'],['AI Champion networks','in every department'],['PACE sessions','with leadership teams']],
+ bigCaption:'professionals coached by Mindstone. What their teams needed to change is built into the Engine.',
+ flowLabel:'What the Engine learned from',
+ engine:'The Transformation Engine'};
+
+const FAQ_COPY={
+ head:{m:'Questions finance and IT will ask.',i:'Before you say yes.',c:'What leaders ask before they bring it in.',o:'What you’ll be asked, and what you can say.'},
+ sub:'Anything else? Ask us when you register.',
+ order:['roi','data','tools','setup','build','champ'],
+ /* q = question, a = answer (HTML allowed). Facts checked: see proof.md */
+ items:{
+  roi:{q:'Can we really prove a return on AI?',a:'Yes, in the numbers you already report. The Engine values the time AI saves at the hourly rates you set and puts it next to what you spend on each AI tool. Each team’s goals are tied to outcomes you already track, like days to close or reply time, against baselines you set. So you see whether AI use is moving them, team by team.'},
+  data:{q:'What data do you see, and who sees it?',a:'Your prompts and replies stay in your environment. The Engine’s collector runs in your own cloud, which you control, and keeps them there, encrypted with a key Mindstone never receives. It only talks outbound to Mindstone; nothing can open a connection into your network. Mindstone receives usage figures: counts, costs, estimated time saved and the names of the tools and skills people use. The one exception is success stories, short filtered write-ups of a piece of work, which people can keep private. In the dashboard, your leaders see usage by person, AI Champions see their own teams, and only each person sees their own tips. <a href="https://transformation.mindstone.com/privacy" target="_blank" rel="noopener">Read exactly what goes where</a>.'},
+  tools:{q:'Which AI tools does it work with?',a:'Claude (Cowork), ChatGPT (Work and Codex), Microsoft 365 Copilot and Rebel, Mindstone’s own AI workspace. Your admins connect each one. For Copilot that’s your own Microsoft Entra app, with nothing installed on anyone’s computer. Your people keep using the tools they already have.'},
+  setup:{q:'How long does setup take, and what do we need to do?',a:'A Mindstone transformation partner runs the kickoff, sets up the Engine with you and maps your baselines. Your IT and security team reviews and approves the connection to each AI tool. You pick one AI Champion per team and set goals from outcomes you already track. The partner then helps you read the signals and prepare leadership reviews, until your team runs it on its own.'},
+  build:{q:'Could we build this in-house?',a:'You can count usage in-house. The hard part is tying it to business goals, finding the step where work is stuck, and getting help to people inside their AI tools. The Engine does that now, and it’s built on what Mindstone’s transformation partners learned at real companies. That isn’t something you can pull from a usage export.'},
+  champ:{q:'Does it replace our AI Champions or coaching?',a:'No. It makes them go further. The Engine handles the routine follow-up inside people’s AI tools, like a tip mid-task or a skill built for work they keep doing by hand. It tells your Champions and coaches where a person is needed, with a playbook for what to do.'}},
+ /* per-direction overrides: only the fields that change */
+ dir:{
+  m:{roi:{a:'Yes, in the numbers you already report. Time saved is valued at the hourly rates you set and shown next to what each AI tool costs. Each team’s goals are tied to outcomes you already track, like days to close, against baselines you set. Every figure traces back to real work in your AI tools, so finance can check it.'}},
+  i:{champ:{a:'No. It gives them a head start. The Engine steps in on its own where a tip or a skill is enough, inside the AI tool people already use. When it takes a person, it tells your Champions and coaches where to go and which play to run, then tracks whether it worked.'}},
+  c:{build:{q:'Could we hire for this, or build it in-house?',a:'You could. But one hire can’t be in every team at once, and an in-house build usually stops at counting usage. The Engine covers every team from day one and puts the view in every leader’s hands. It’s built on what Mindstone’s transformation partners learned running AI change at real companies.'},
+     roi:{a:'Yes. Time saved is valued at the hourly rates you set, next to what each AI tool costs, so your CFO can check the math. Each team’s goals are tied to outcomes you already report, against baselines you set.'}},
+  o:{champ:{q:'Does it do the AI owner’s job, or replace our Champions?',a:'Neither. You own the outcome and make the calls. The Engine gives you the evidence, the priorities and the playbooks, and it handles routine follow-up inside people’s AI tools so your Champions can focus where a person is needed.'}}}};
+
+/* ---------- PROOF render ---------- */
+const PROOF_FMT=x=>x.n.toLocaleString('en-US',{minimumFractionDigits:x.dec,maximumFractionDigits:x.dec});
+const PROOF_B=x=>`<b data-n="${x.n}" data-d="${x.dec}" data-p="${x.pre}">${x.pre}${PROOF_FMT(x)}${x.suf?`<em>${x.suf}</em>`:''}</b>`;
+const PROOF_NUM=(x,i,cls='')=>`<div class="pf-st ${cls} ${RV(i,.15)}">${PROOF_B(x)}<span>${x.who?`<strong>${x.who}</strong> `:''}${x.l}</span><small class="demo">Source: ${x.src}</small></div>`;
+SEC.PROOF=()=>{const k=pk('proof'),P=PROOF_COPY,c=P.head[dir],K=`<div class="k"><i></i>${P.kicker}</div>`;
+ const src=`<p class="pf-src">${P.learnedLead} ${P.learned.map(([a])=>`<span>${a}</span>`).join('<i></i>')}</p>`;
+ if(k===0)return `<section class="zs pf pf-a">${SEL('proof','Credibility')}<div class="in"><div class="pf-hd">${K}<h2>${c.h}</h2><p class="lds">${c.l}</p></div>
+  <div class="pf-row" data-run="pfnum">${P.rowStats.map((j,i)=>PROOF_NUM(P.stats[j],i)).join('')}</div><p class="pf-note">${P.resultsNote}</p>${src}</div></section>`;
+ if(k===1){const s0=P.stats[0];return `<section class="zs pf pf-b">${SEL('proof','Credibility')}<div class="in"><div class="pf-hd">${K}<h2>${c.h}</h2></div>
+  <div class="pf-2" data-run="pfnum"><div class="pf-case ${RV(0)}"><small>${P.caseLabel}</small>${P.caseStats.map((j,i)=>{const x=P.stats[j];return `<div class="pf-cs ${i?'':'big'}">${PROOF_B(x)}<span>${x.l}</span><small class="demo">Source: ${x.src}</small></div>`}).join('')}</div>
+  <div class="pf-col"><p class="lds">${c.l}</p>${PROOF_NUM(s0,1,'h')}<p class="pf-note">${P.resultsNote}</p>${src}</div></div></div></section>`}
+ const s0=P.stats[0];
+ return `<section class="zs pf pf-c">${SEL('proof','Credibility')}<div class="in"><div class="pf-hd">${K}<h2>${c.h}</h2></div>
+  <div class="pf-big" data-run="pfnum"><div class="pf-hero ${RV(0)}">${PROOF_B(s0)}<span>${P.bigCaption}</span><small class="demo">Source: ${s0.src}</small></div>
+  <div class="pf-flow"><small>${P.flowLabel}</small>${P.learned.map(([a,b],i)=>`<div class="${RV(i+1,.15)}"><b>${a}</b><span>${b}</span></div>`).join('')}<div class="pf-eng ${RV(4,.15)}">${P.engine}</div></div></div>
+  <div class="pf-foot" data-run="pfnum">${P.footStats.map(j=>{const x=P.stats[j];return `<div>${PROOF_B(x)}<span><strong>${x.who}</strong> ${x.l}</span></div>`}).join('')}</div><p class="pf-note">${P.resultsNote}</p></div></section>`};
+
+/* count-up for sourced numerals only */
+RUN.pfnum=r=>{r.querySelectorAll('.R').forEach(x=>x.classList.remove('hide'));
+ r.querySelectorAll('b[data-n]').forEach(b=>{const to=+b.dataset.n,d=+b.dataset.d||0,pre=b.dataset.p||'',em=b.querySelector('em'),sx=em?em.outerHTML:'';if(RM||!to)return;let t0=null;
+  const f=t=>{if(!t0)t0=t;const k=Math.min(1,(t-t0)/1200),e=1-Math.pow(1-k,3);b.innerHTML=pre+(to*e).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+sx;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})};
+
+/* ---------- FAQ render (accessible accordion: real buttons, aria-expanded/controls, labelled regions) ---------- */
+const FAQ_LIST=()=>FAQ_COPY.order.map(k=>Object.assign({},FAQ_COPY.items[k],(FAQ_COPY.dir[dir]||{})[k]||{}));
+const PROOF_ITEM=(x,i,open)=>`<div class="pq-i ${open?'on':''}"><h3><button type="button" id="pq-b${i}" aria-expanded="${open}" aria-controls="pq-p${i}"><span>${x.q}</span><i aria-hidden="true"></i></button></h3><div class="pq-p" id="pq-p${i}" role="region" aria-labelledby="pq-b${i}"><div><p>${x.a}</p></div></div></div>`;
+SEC.FAQ=()=>{const k=pk('faq'),Q=FAQ_LIST(),h=FAQ_COPY.head[dir],sub=FAQ_COPY.sub;
+ if(k===0)return `<section class="zs pq pq-a">${SEL('faq','FAQ')}<div class="in pq-2"><div class="pq-hd"><h2>${h}</h2><p class="lds">${sub}</p></div><div class="pq-acc">${Q.map((x,i)=>PROOF_ITEM(x,i,i===0)).join('')}</div></div></section>`;
+ if(k===1)return `<section class="zs pq pq-b">${SEL('faq','FAQ')}<div class="in"><div class="pq-hd"><h2>${h}</h2><p class="lds">${sub}</p></div><div class="pq-grid"><div class="pq-acc">${Q.map((x,i)=>i%2?'':PROOF_ITEM(x,i,i===0)).join('')}</div><div class="pq-acc">${Q.map((x,i)=>i%2?PROOF_ITEM(x,i,false):'').join('')}</div></div></div></section>`;
+ return `<section class="zs pq pq-c">${SEL('faq','FAQ')}<div class="in"><div class="pq-hd ctr"><h2>${h}</h2><p class="lds">${sub}</p></div><div class="pq-acc pq-one">${Q.map((x,i)=>PROOF_ITEM(x,i,i===0)).join('')}</div></div></section>`};
+/* one delegated handler, so the accordion works before it scrolls into view */
+document.addEventListener('click',e=>{const b=e.target.closest('.pq-i button');if(!b)return;const q=b.closest('.pq-i'),o=!q.classList.contains('on');q.classList.toggle('on',o);b.setAttribute('aria-expanded',o)});
+
+ORDER=['BAND','FEAT','PROOF','S3','FAQ','CLOSE'];
+
+/* part: zx_copy.js */
+/* ===== zx_copy: final narrative copy (parts/copy_v2.md). Loads after every section part. Hero + m features stay locked. ===== */
+const CV={
+ how:{
+  m:{h:['Proof built on your goals, with your data kept in your environment.','An expert sets it up on the AI tools you already pay for, measured against numbers you already report.'],
+     st:[['Expert setup, real baseline','A Mindstone transformation partner maps your baseline, so every gain has a starting point.'],
+         ['Your tools, your environment','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
+         ['Goals leadership already trusts','One AI Champion per team, with goals tied to outcomes you already report. No new scorecard.'],
+         ['Prove it, then scale it','See what’s moving against each goal, with next steps ranked by value to spread what works.']]},
+  i:{h:['Start steering without another rollout.','No new tool for your people. The Engine works inside the AI they already use, set up with an expert.'],
+     st:[['Expert setup, real baseline','A Mindstone transformation partner sets it up and maps your baseline. Not another internal project.'],
+         ['Help inside tools people use','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
+         ['A Champion in every team','One AI Champion per team, steering toward goals tied to outcomes you already report.'],
+         ['Act on what’s changing','See where each team is stuck or moving, with the next step ranked by value.']]},
+  c:{h:['The groundwork an AI leader would do, done with you.','An expert sets it up on your tools and goals. Your data stays in your environment.'],
+     st:[['Expert setup, not a search','A Mindstone transformation partner sets up the Engine and maps your baseline with your team.'],
+         ['Your tools, your environment','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
+         ['A Champion in every team','One AI Champion per team, with goals tied to outcomes your leaders already report.'],
+         ['Every leader acts on it','Each leader sees what’s changing in their teams, with next steps ranked by value.']]},
+  o:{h:['You stay in charge, with an expert to get you started.','Your tools, your data, your goals. A transformation partner sets it up, then hands it to you.'],
+     st:[['Expert setup, real baseline','A Mindstone transformation partner sets up the Engine and maps your baseline with you.'],
+         ['Your tools, your environment','Claude, ChatGPT, Microsoft 365 Copilot, Rebel. Your IT approves. Prompts and replies stay in your environment.'],
+         ['Your goals, your Champions','One AI Champion per team, with goals tied to outcomes you already report upward.'],
+         ['You decide what’s next','See what’s changing, with next steps ranked by value. You choose what to back.']]}},
+ proof:{
+  m:{h:'Measured against what real AI change looks like.',l:'The Engine’s signals and playbooks are built on what Mindstone learned coaching people and running AI Champion programs inside real companies.'},
+  i:{h:'Every nudge and playbook comes from real programs.',l:'The Engine’s interventions are built on what Mindstone’s coaching and AI Champion programs showed works inside real companies.'},
+  c:{h:'The experience an AI leader would bring, built in.',l:'The Engine is built on what Mindstone learned coaching people and running AI Champion programs inside real companies.'},
+  o:{h:'Built on what worked in real AI programs.',l:'The Engine gives you what Mindstone learned coaching people and running AI Champion programs inside real companies.'}},
+ who:{
+  m:{h:'One source of truth on AI, at every level.',r:['See the return against your goals, and know what to back next.','See where your team is stuck, and the playbook to move it.','Get tips and ready-made skills inside the AI tools you use.']},
+  i:{h:'The right help, at the right level, at the right time.',r:['Know where to step in, and which next move pays most.','Know what your team needs, with a playbook to deliver it.','Get skills and tips in the moment, inside your AI tools.']},
+  c:{h:'One system the whole company can use.',r:['Every leader gets the view and the next move, not just one.','Each team’s Champion gets playbooks and support to lead the change.','Skills and tips arrive inside the AI tools you already use.']},
+  o:{h:'Built for the AI owner. Useful to everyone you lead.',r:['The overview, the return and what to back next, ready for review.','Playbooks and support to lead the change in their team.','Skills and tips inside the AI tools they already use.']}},
+ stack:{
+  m:['Measures the AI tools you already pay for.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins, with prompts and replies kept in your environment.'],
+  i:['Help shows up where the work happens.','Nudges and tips reach people inside Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins.'],
+  c:['Runs on the AI tools you already pay for.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins and approved by your own IT.'],
+  o:['Works with the AI tools you already own.','Claude, ChatGPT, Microsoft 365 Copilot and Rebel, connected by your own admins and approved by your own IT.']},
+ close:{
+  m:['Show what AI is worth, then grow it.','See how the Engine would measure your teams against the goals you already report.'],
+  i:['Get from AI rollout to results, with less to manage.','See where the Engine would step in first, for your teams and your goals.'],
+  c:['Put AI leadership in every team.','See how the Engine would cover your teams, your tools and your goals.'],
+  o:['Lead AI change with the evidence in hand.','See what the Engine would show you about your teams and your goals.']},
+ ix:{
+  i:{h:'Steer every team past what stalls AI change.',l:'Help for each person, a plan for each Champion, and the next move for you.',f:[
+     ['Drive daily adoption with real-time support','Someone doing a task by hand for weeks gets a nudge: “I built you a skill.” Run once or schedule it. Tips fix weak prompts mid-task.'],
+     ['Give every Champion a plan to redesign work','AI Champions get playbooks for what their team needs next, like a 30-minute coaching session when a team is keen but nothing has changed.'],
+     ['Put effort where ROI comes fastest','Next actions are ranked by value against the goals you already report, so the biggest returns get worked on first.'],
+     ['Bring in a person before a team stalls','The Engine flags technical, cultural and personal blockers early and briefs the leader, so the right person steps in.']]},
+  c:{h:'The reach of a Chief AI Officer, in every team at once.',l:'One hire can’t sit in every team. The Engine can, and your whole leadership team can use it.',f:[
+     ['Cover every team at once, not one by one','The Engine reads how every team uses AI and steps in for all of them together. No search, and no single calendar to wait on.'],
+     ['Give every leader the view, not a briefing','Each leader sees adoption, fluency and impact against goals they already own. Decisions don’t queue behind one person.'],
+     ['Catch problems in the work, with fixes lined up','Nudges and tips reach people inside their AI tools. Blockers are flagged with a brief, and next actions arrive ranked by value.'],
+     ['Keep the know-how when people move on','Playbooks, skills and progress live in the system, not in one person’s head. Whoever picks it up starts where things stand.']]},
+  o:{h:'You own AI success. The Engine equips you to lead it.',l:'You set the direction and make the calls. The Engine brings the evidence and the options.',f:[
+     ['Show leadership what AI is delivering','Report adoption, fluency and impact against goals your company already tracks, with time saved and AI spend side by side.'],
+     ['See what each team needs, without chasing','The Engine shows how each team works with AI and flags where people are stuck, with a brief on the blocker.'],
+     ['Back your AI Champions with tested playbooks','Each Champion gets the next move for their team, built on what worked in real Mindstone programs, like a 30-minute coaching session.'],
+     ['Decide where to invest next, analysis done','Next actions arrive ranked by value against your goals. You choose what to back. Nudges and Champions carry it into the work.']]}}};
+
+/* How it works: per-direction head (same for A/B/C) and steps; screen 1 becomes the baseline */
+['m','i','c','o'].forEach(d=>{HOW_COPY[d].head=[0,1,2].map(()=>CV.how[d].h);HOW_COPY[d].steps=CV.how[d].st;
+ C5.how[d]=HOW_COPY[d].head.map(([h,l])=>({h,l,st:CV.how[d].st}))});
+HOW_COPY.ui.tools=['Claude','ChatGPT','Copilot'];HOW_COPY.ui.approved='Approved by your IT';
+HOW_COPY.ui.champ=['Priya Shah','Finance Champion','Goal: 3 days'];
+HOW_COPY.ui.next=['7.0','3.4','days to close','Next','Share the close skill'];
+HOW_V.acc=()=>`<div class="hv hv-ch">${av('lead')}<div><b>Baseline set</b><span>Finance · month-end close</span></div><em class="hv-goal">7.0 days</em></div>`;
+
+/* Credibility band */
+['m','i','c','o'].forEach(d=>{PROOF_COPY.head[d]=CV.proof[d]});
+PROOF_COPY.kicker='Why it works';
+
+/* FAQ: shared answers (m wording), per-direction overrides from copy_v2 */
+FAQ_COPY.head={m:'Questions to ask before you start.',i:'Questions to ask before you start.',c:'Questions to ask before you start.',o:'Questions to ask before you start.'};
+FAQ_COPY.sub='Anything else? Ask us when you register.';
+FAQ_COPY.order=['roi','data','who','tools','setup','build'];
+FAQ_COPY.items={
+ roi:{q:'How do you prove ROI?',a:'A Mindstone transformation partner maps your baseline against goals you already report. The Engine then tracks each team’s AI use, estimated time saved and AI spend, and progress on those goals. You see value created set against what AI costs, measured from a real starting point.'},
+ data:{q:'Can Mindstone read our people’s conversations?',a:'Prompts, replies and tool calls are read and kept only by a small program, the collector, that runs in your own cloud. You hold its keys and storage, and conversations are encrypted with a key Mindstone never receives. Our dashboard gets usage figures: counts, costs, tokens, estimated time saved.'},
+ who:{q:'Who in our company sees individual data?',a:'Leaders see everyone’s AI usage by name. AI Champions see only their own teams. Admins manage the directory but don’t see per-person usage. Each person’s learning tips are seen only by them.'},
+ tools:{q:'Which AI tools does it work with?',a:'Claude (Claude Cowork), ChatGPT (ChatGPT Work and Codex), Microsoft 365 Copilot, and Rebel, Mindstone’s own AI workspace. Your admins connect each one. Copilot connects through your own Microsoft Entra app, with nothing installed on people’s computers.'},
+ setup:{q:'What does setup involve?',a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then helps read the signals and prepare leadership reviews, until you run it yourselves.'},
+ build:{q:'Why not build it in-house?',a:'You could count usage. Proving ROI also needs a baseline, a collector that keeps conversations in your environment, and a model of what real progress looks like. The Engine brings all three, built on what Mindstone learned coaching 10,000+ professionals, plus a partner to set it up.'}};
+FAQ_COPY.dir={m:{},
+ i:{roi:{a:'Your transformation partner maps a baseline against goals you already report. The Engine tracks AI use, estimated time saved and AI spend per team, and progress on each goal. Because next steps are ranked by value against those goals, you can see which interventions moved the numbers.'},
+    data:{a:'Prompts, replies and tool calls stay in a small program, the collector, that runs in your own cloud. You hold its keys and storage, and conversations are encrypted with a key Mindstone never receives. Nudges are built there. Our dashboard gets usage figures: counts, costs, estimated time saved.'},
+    setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then supports your Champions and workflow redesign, until you run it yourselves.'},
+    build:{a:'A usage dashboard is the easy part. Knowing which intervention to run, for which team, and when, is the hard part. The Engine’s nudges, playbooks and rankings are built on what Mindstone learned coaching 10,000+ professionals, with a transformation partner to step in when a person is needed.'}},
+ c:{roi:{a:'Your transformation partner maps a baseline against goals your leaders already report. The Engine tracks each team’s AI use, estimated time saved and AI spend, and progress on those goals. Every leader sees the same figures for their teams, so the case doesn’t rest on one person’s report.'},
+    setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The partner then helps prepare leadership reviews and supports Champions, until you run it yourselves.'},
+    build:{q:'Why not hire a Chief AI Officer?',a:'One hire has one calendar and can’t sit in every team. When they leave, much of the know-how leaves too. The Engine covers every team at once, every leader can use it, and the playbooks and progress stay in the system.'}},
+ o:{roi:{a:'Your transformation partner maps a baseline against goals you already report. The Engine tracks each team’s AI use, estimated time saved and AI spend, and progress on those goals. You walk into leadership reviews with figures you can trace, and the partner can help prepare them.'},
+    setup:{a:'A named Mindstone transformation partner runs it with you: a stakeholder kickoff, choosing AI Champions, onboarding sessions, Engine setup and baseline mapping. Your admins connect your AI tools. The goal is that you own it: the partner moves you toward running it yourselves.'},
+    build:{a:'You could pull usage data together. You’d still need a baseline, a collector that keeps conversations in your environment, and the know-how to pick the right fix for each team. The Engine brings that, built on what Mindstone learned coaching 10,000+ professionals. You keep the decisions.'}}};
+
+/* Who it's for + stack */
+['m','i','c','o'].forEach(d=>{const w=CV.who[d],A=ARCH_COPY[d];A.whoH=w.h;
+ A.lead=[A.lead[0],w.r[0]];A.champ=[ARCH_COPY._.champ[0],w.r[1]];A.emp=[ARCH_COPY._.emp[0],w.r[2]];
+ A.stackH=CV.stack[d][0];A.stackL=CV.stack[d][1]});
+
+/* Features i/c/o: keep keys (they pick the screens), swap titles and bodies */
+['i','c','o'].forEach(d=>{const X=IX[d],N=CV.ix[d];X.h=N.h;X.l=N.l;X.f=X.f.map((r,j)=>[r[0],N.f[j][0]+'.',N.f[j][1]])});
+
+/* Close: same CTA as the hero */
+['m','i','c','o'].forEach(d=>{C5.close[d]=[0,1,2].map(()=>CV.close[d][0])});
+SEC.CLOSE=()=>`<section class="zs closer2">${SEL('close','Close')}<div class="in"><h2>${CV.close[dir][0]}</h2><p class="lds" style="margin-left:auto;margin-right:auto">${CV.close[dir][1]}</p><div style="margin-top:30px"><span class="btn2">Register for a free trial</span></div></div></section>`;
+
+/* part: zz_order.js */
+ORDER=ARCH_ORDER.filter(n=>SEC[n]);
+
 /* ---------- render ---------- */
 const dirsEl=document.getElementById('dirs'),desEl=document.getElementById('des'),board=document.getElementById('board');
 dirsEl.insertAdjacentHTML('beforeend',DIRS.map(([k,n])=>`<button data-d="${k}">${n}</button>`).join(''));
@@ -2727,7 +3872,7 @@ const show=()=>{const d=HB.D.find(x=>x.id===MAP[dir]),hi=Math.min(HEROPICK[dir],
  document.body.classList.toggle('dc',des==='c');document.body.classList.toggle('notes',NOTES);
  board.innerHTML=`<div class="why2"><span class="nt"><b>Round 27.</b> Fresh pass as a website copywriter: buyer-outcome headlines, one-line subs, feature titles that state the value, bodies that say how. A: jobs, B: capabilities, C: who it’s for. Demo company: Tarrowline (fictional).</span>
  <div class="dirs" style="margin-top:10px"><span style="color:#64748B">Hero</span><span class="hsel">${d.opts.map((o,i)=>`<button data-h="${i}" class="${i===hi?'on':''}">${'ABC'[i]}</button>`).join('')}</span><span class="demo">Locked hero options for this direction.</span></div></div>
- <div class="page">${HB.frame(d,d.opts[hi])}${BAND()}${FEAT()}${S3()}${FLOWW()}${FIELD()}${S5()}${CLOSE()}</div>`;
+ <div class="page">${HB.frame(d,d.opts[hi])}${ORDER.map(n=>SEC[n]()).join('')}</div>`;
  HB.run();arm();try{history.replaceState(null,'','#'+dir+'-'+des)}catch(e){}};
 board.addEventListener('click',e=>{const x=e.target.closest('.xsel button');if(x){const s=x.parentNode.dataset.s,sec=x.closest('section'),top=sec.getBoundingClientRect().top;PICK[dir+'.'+s]=+x.dataset.k;show();const n=document.querySelector(`.xsel[data-s="${s}"]`).closest('section');scrollTo(0,scrollY+n.getBoundingClientRect().top-top);return}const b=e.target.closest('.hsel button');if(b){HEROPICK[dir]=+b.dataset.h;const y=scrollY;show();scrollTo(0,y)}});
 dirsEl.onclick=e=>{const b=e.target.closest('button');if(b){dir=b.dataset.d;show()}};
