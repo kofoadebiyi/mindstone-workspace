@@ -456,3 +456,9 @@ Headers by hero letter:
 - B: "See results without running another project." / "We do the setup. You pick the Champions and the goals, and the Engine shows what's changing and what to do next."
 - C: "Up and running on the goals you already report on." / "Your IT team approves the connection, one Champion per team leads the change, and every result ties back to an outcome you already track."
 New visuals: who sees what, IT approval on the connections card, Champions and goals per team (Legal still open), Finance change card with a next step. Demo data is fictional Tarrowline.
+
+## Round 33: Measurement B, adoption insight and fluency Sankey
+Kofo (on B): likes the UI, but the "60% use it like a search engine" chip doesn't read as an insight or recommendation. Fluency should show the shift from manual to AI workflows as a Sankey, with data like skills reused, agents and automations, kept separate from the "uses AI like a teammate" adoption stages.
+Changes:
+- Adoption: the chip is now an Insight card. "Everyone is active, but 9 of 15 only use AI to look things up." Recommended: "Share the ticket-summary skill with those 9 people." Buttons: Send nudge / Dismiss. On mobile it shows alone.
+- Fluency: Sankey of Finance's 24 workflows, 8 weeks ago → now. Manual 16 / one-off AI help 8 → manual 6, one-off AI help 5, reused skill 7, automation 4, agent 2. Header: "18 of 24 workflows now run on AI". Chips: "Skill reused 38×", "Agent matches bank lines". Fictional Tarrowline demo data.

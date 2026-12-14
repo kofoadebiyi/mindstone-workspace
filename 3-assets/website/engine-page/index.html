@@ -1634,6 +1634,35 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .zs.dark .hw-cta .btn2{background:#fff;color:#111827}
 .qf-kp{grid-template-columns:1fr 1fr 1.25fr;gap:6px}.qf-kp div{padding:8px 7px}.qf-kp b{font-size:14px}
 .qf-acc>div b{white-space:nowrap}
+/* r33 B adoption insight + fluency sankey */
+.ad-ins{position:absolute;left:4%;top:calc(56% - 108px);transform:translateY(-100%);width:min(290px,74%);background:#fff;border:1px solid #E0E7FF;border-radius:14px;padding:12px 14px;box-shadow:0 20px 40px -20px rgba(79,70,229,.45);font:13px/1.4 Figtree,sans-serif;color:#0F172A;z-index:3;animation:f9fl 6s ease-in-out infinite}
+.ad-ins-h{display:flex;align-items:center;gap:6px;font-size:12px}.ad-ins-h b{color:#4F46E5}.ad-ins-h em{font-style:normal;color:#94A3B8;margin-left:auto;font-size:11px}
+.ad-ins-i{width:18px;height:18px;border-radius:50%;background:#EEF2FF;color:#4F46E5;display:grid;place-items:center;font-weight:800;font-size:11px}
+.ad-ins>p{margin:6px 0 8px;font-size:13px}
+.ad-ins-r{background:#F5F7FF;border-radius:10px;padding:8px 10px}.ad-ins-r>span{font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#4F46E5}.ad-ins-r p{margin:2px 0 8px;font-size:12.5px}
+.ad-ins-b{display:flex;gap:6px}.ad-ins-b i{font-style:normal;font-size:11.5px;font-weight:600;background:#4F46E5;color:#fff;border-radius:7px;padding:5px 10px}.ad-ins-b i.g{background:#fff;color:#475569;border:1px solid #E2E8F0}
+.mg-ca .ad-mini{top:calc(56% - 480px)!important}
+.ad-cc.sk{width:min(380px,90%);padding:14px 14px 10px}
+.ad-sk{width:100%!important;height:auto!important;aspect-ratio:310/197;display:block;margin-top:6px;overflow:visible}
+.ad-sk text{font:600 9.5px Figtree,sans-serif;fill:#334155}.ad-sk text.n,.ad-sk tspan.n{fill:#94A3B8;font-weight:600}.ad-sk text.hd{fill:#64748B;font-size:9px;letter-spacing:.03em}
+.ad-sk path{animation:skin .9s ease-out both;animation-delay:calc(var(--i)*70ms)}
+@keyframes skin{from{opacity:0}}
+.mg-cs2 .q4{left:4%;top:6%}.mg-cs2 .q5{right:3%;top:auto;bottom:16%}.mg-cs2 .q6{left:4%;bottom:5%}
+.f7-mob .ad-ins{left:4%;top:4%;transform:none;width:78%}.f7-mob .mg-ca .ad-cc{top:62%}.f7-mob .mg-ca .q1{display:none}
+.ad-sk,.ad-sk *{stroke:none!important}
+.ad-sk path{animation-delay:calc(var(--k)*70ms)}
+.ad-sk text{font-size:11px!important}.ad-sk text.hd{font-size:10px!important}
+.mgg-b .ad-cc.sk{top:47%}
+.mg-cs2 .q4{left:3%;top:3%}.mg-cs2 .q5{right:2%;bottom:5%;top:auto}.mg-cs2 .q6{left:3%;bottom:5%;top:auto}
+.ad-sk path{animation:none!important;opacity:.55!important}
+.mgg-b .mg-cs2 .mg-chip{font-size:12px;padding:6px 11px}
+.mgg-b .mg-cs2 .q5{top:3%;bottom:auto;right:3%}.mgg-b .mg-cs2 .q6{left:auto;right:6%;bottom:5%}
+.mgg-b .mg-cs2 .q5{top:4%;bottom:auto;left:6%;right:auto}
+.f7-mob .mg-ca .ad-cc,.f7-mob .mg-ca .q2{display:none}
+.f7-mob .ad-ins{left:50%;top:50%;transform:translate(-50%,-50%);width:86%;animation:none}
+.f7-mob .ad-ins-b i{white-space:nowrap}
+.f7-mob .ad-cc.sk{width:92%}
+.f7-mob .mgg-b .mg-cs2 .q5{display:none}.f7-mob .mgg-b .mg-cs2 .q6{right:auto;left:50%;transform:translateX(-50%)}
 
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
@@ -2538,9 +2567,20 @@ V8.stick=()=>`<div class="f9-k ad-k">${H9('','Finance, week by week','14 people 
  <div class="ad-st">${[['Active every week','12 of 14'],['Skills reused','38','▲ 11'],['Automations running weekly','9','▲ 3'],['Prompt quality','3.8','▲ 0.6']].map(([t,v,d])=>`<div><span>${t}</span><b>${v}${d?`<em>${d}</em>`:''}</b></div>`).join('')}</div></div>`;
 V8.cAdopt=()=>`<div class="mg-col mg-ca"><div class="ad-mini"><small>Other teams</small>${TM5.slice(1,4).map(([t,a,m])=>`<div><b>${t}</b>${SBAR(m)}</div>`).join('')}</div><div class="ad-cc"><small>Customer Success · 15 people</small>
  <div class="ad-vs"><div class="mu"><span>Active</span><b>100%</b></div><div><span>Using AI as a teammate or more</span><b>27%</b></div></div>${SBAR(TM5[0][2])}</div>
- <span class="mg-chip q1"><i style="background:#C7D2FE"></i>60% use it like a search engine</span><span class="mg-chip q2">Confidence <b>3.4 / 5</b></span><span class="mg-chip dsh q3">Other companies <b>20%</b></span></div>`;
-V8.cStick=()=>`<div class="mg-col mg-cs2"><div class="ad-cc sm">${WCOL()}</div>
- <span class="mg-chip g q4">12 of 14 active every week</span><span class="mg-chip q5">Skill reused <b>38 times</b></span><span class="mg-chip q6">Automation runs every Monday</span></div>`;
+ <div class="ad-ins"><div class="ad-ins-h"><span class="ad-ins-i">!</span><b>Insight</b><em>Customer Success</em></div><p>Everyone is active, but <b>9 of 15</b> only use AI to look things up.</p><div class="ad-ins-r"><span>Recommended</span><p>Share the ticket-summary skill with those 9 people.</p><div class="ad-ins-b"><i>Send nudge</i><i class="g">Dismiss</i></div></div></div>
+ <span class="mg-chip q2">Confidence <b>3.4 / 5</b></span><span class="mg-chip dsh q3">Other companies <b>20%</b></span></div>`;
+const SKN={l:[['Manual',16,'#CBD5E1'],['One-off AI help',8,'#C7D2FE']],r:[['Manual',6,'#CBD5E1'],['One-off AI help',5,'#C7D2FE'],['Reused skill',7,'#818CF8'],['Automation',4,'#6366F1'],['Agent',2,'#3730A3']],
+ f:[[0,0,6],[0,1,4],[0,2,4],[0,3,2],[1,1,1],[1,2,3],[1,3,2],[1,4,2]]};
+const SANK=()=>{const u=6.2,g=7,x0=78,x1=196,w=7,H=SKN.r.reduce((s,n)=>s+n[1]*u,0)+g*(SKN.r.length-1);
+ const lay=(ns,gap)=>{const t=ns.reduce((s,n)=>s+n[1]*u,0)+gap*(ns.length-1);let y=(H-t)/2;return ns.map(n=>{const o={y,h:n[1]*u};y+=o.h+gap;return o})};
+ const L=lay(SKN.l,18),R=lay(SKN.r,g),lo=L.map(n=>n.y),ro=R.map(n=>n.y);
+ const paths=SKN.f.map(([a,b,v],i)=>{const h=v*u,ya=lo[a],yb=ro[b];lo[a]+=h;ro[b]+=h;const m=(x0+w+x1)/2;
+  return `<path d="M${x0+w},${ya} C${m},${ya} ${m},${yb} ${x1},${yb} L${x1},${yb+h} C${m},${yb+h} ${m},${ya+h} ${x0+w},${ya+h}Z" fill="${SKN.r[b][2]}" style="opacity:.55"/>`}).join('');
+ const nl=L.map((n,i)=>`<rect x="${x0}" y="${n.y}" width="${w}" height="${n.h}" rx="2" fill="${SKN.l[i][2]}"/><text x="${x0-6}" y="${n.y+n.h/2-2}" text-anchor="end">${SKN.l[i][0].replace(' AI help','')}</text><text class="n" x="${x0-6}" y="${n.y+n.h/2+10}" text-anchor="end">${SKN.l[i][1]}</text>`).join('');
+ const nr=R.map((n,i)=>`<rect x="${x1}" y="${n.y}" width="${w}" height="${n.h}" rx="2" fill="${SKN.r[i][2]}"/><text x="${x1+w+6}" y="${n.y+n.h/2+4}">${SKN.r[i][0]} <tspan class="n">${SKN.r[i][1]}</tspan></text>`).join('');
+ return `<svg class="ad-sk" viewBox="0 -16 310 ${H+20}"><text class="hd" x="${x0+w/2}" y="-6" text-anchor="middle">8 weeks ago</text><text class="hd" x="${x1+w/2}" y="-6" text-anchor="middle">Now</text>${paths}${nl}${nr}</svg>`};
+V8.cStick=()=>`<div class="mg-col mg-cs2"><div class="ad-cc sk"><small>Finance · <b style="color:#15803D">18 of 24 workflows now run on AI</b></small>${SANK()}</div>
+ <span class="mg-chip q5">Skill reused <b>38×</b></span><span class="mg-chip q6">Agent matches bank lines</span></div>`;
 V8.aTeams=()=>WIN(['Overview','Teams','Workflows','Nudges','Reports'],`<div class="mg-h"><b>Teams</b><span>Last 28 days</span></div><div class="ad-tb wide"><div class="hd"><span>Team</span><span>Active</span><span>How they use it</span><span>Confidence</span></div>
  ${TM5.map(([t,a,m,c],i)=>`<div class="rw${i===0?' hl':''}" style="--i:${i}"><b>${t}</b><span class="ad-ac">${a}%</span>${SBAR(m)}<span class="ad-cf">${c.toFixed(1)}<em>/5</em></span></div>`).join('')}
  <div class="rw ocx"><b>Other companies</b><span class="ad-ac">81%</span>${SBAR(OC5,'dash')}<span class="ad-cf">3.2<em>/5</em></span></div></div>${SLEG()}`,'wide');
