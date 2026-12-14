@@ -365,3 +365,7 @@ Kofo set the headline, "The intelligent way to prove and scale AI ROI", and the 
   - B: the adoption collage leads as the tall card, setting "Active 100%" against "Using AI as a teammate or more 27%".
   - C: the teams window now shows stage mix, confidence and the benchmark.
 - **New titles:** "See how AI is really being used" and "See whether it's sticking".
+
+## Round 28b: Kofo's adoption copy
+
+The adoption card on A, B and C now reads: "Pinpoint where adoption is thriving, stalling, or falling flat." with Kofo's body copy. The visuals are unchanged.
