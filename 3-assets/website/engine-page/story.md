@@ -295,3 +295,14 @@ Kofo: forget the rules and write it as I would for my own site.
   - The Measurement page still includes the in-tool help section, which mixes Intervention into the Measurement test.
   - "Measured against companies that have done this" goes against the "no peer comparison" guidance.
   - "How it works" repeats the feature section using the same Finance example.
+
+## Round 24: How it works explains the Engine, by direction
+Kofo's brief: the section explains how the Engine works so the claims are believable, with setup kept light. It should be about the Engine, not Mindstone people, and it changes with the direction.
+- Mobbin patterns used: the mechanism explained so the output can be trusted (Lightdash, Akai), who does what (Ploy, Runner), and a headline that names the payoff of the mechanism.
+- Measurement: "Every number traces back to real work." Connect tools → map the work → price it at your rates → tie it to goals.
+- Intervention: "It sees where people get stuck, and why." Notice the stall → work out why → help in the flow of work → brief a person when it takes one.
+- Chief AI Officer: "The work of a Chief AI Officer, done every week." Read every team → find what's stuck → act where it can → hand you the rest, ranked.
+- Owner: "It does the legwork. You make the calls." You set goals → it keeps watch → it helps people directly → it tells you where you're needed.
+- Corrected a false claim: the old copy said "Your people don't install anything". It now says people add the Mindstone helper, framed as tips as they work, not surveillance. Gemini added to the tools.
+- Demo numbers lined up with the feature section: close 7.0 → 3.4, return $16,600 a month.
+- Not on the page by choice: IT sign-off, time to first view, and onboarding. Those are for sales.

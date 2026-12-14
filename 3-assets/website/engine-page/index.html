@@ -1322,6 +1322,20 @@ body:not(.notes) .page .demo,body:not(.notes) .page .gap2,body:not(.notes) .why2
 .f9-b{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #F1F5F9}.f9-hd+.f9-b{margin-top:8px}
 .f9-b>div{flex:1}.f9-b b{display:block;font-size:12.5px;font-weight:600;margin-bottom:3px}.f9-b>span{font-size:16px;font-weight:700}
 .f9-who.p{background:#FFF4C2;color:#92590C}.f9-b .f9-who{margin:0}
+.qf-ln{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid #F1F2F6;color:#4B5563}
+.qf-ln b{color:#111827;font-variant-numeric:tabular-nums}
+.qf-ln.t{font-weight:600;color:#111827}
+.qf-ln.o{color:#9CA3AF}.qf-ln.o b{color:#9CA3AF}
+.qf-price .zpl{margin-top:10px;display:inline-block}
+.qf-why>div{display:flex;justify-content:space-between;padding:8px 10px;border-radius:8px;margin-top:5px;background:#F8FAFC}
+.qf-why>div b{font-weight:500}.qf-why>div span{color:#6B7280}
+.qf-why>div.hot{background:#EEF2FF;box-shadow:inset 3px 0 0 #6366F1}.qf-why>div.hot b{font-weight:600}
+.qf-why p,.qf-route p{margin:12px 0 10px;color:#374151;font-size:13px}
+.qf-plan>div{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-top:1px solid #F1F2F6}
+.qf-plan>div b{font-weight:500;font-size:13px}
+.qf-plan>div span{flex:none;font-size:11px;font-weight:600;padding:3px 8px;border-radius:99px}
+.qf-plan .s{background:#EEF2FF;color:#4338CA}.qf-plan .p{background:#FEF3C7;color:#92400E}
+.qf-why>div span,.qf-plan>div span{white-space:nowrap}.qf-why>div{gap:10px}
 
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
@@ -1794,7 +1808,7 @@ const px=(w,v)=>[(w-1)/11*1100,(8-v)/6*300];
 const STEPS=[['','Connect the AI your teams already use.','ChatGPT, Claude, Copilot and your own agents. Nothing new for your people to learn.'],
  ['','See what’s holding a team back.','Finance used AI every day, but month-end close didn’t move. The Engine found why: bank reconciliations, still done by hand, eat most of the week.'],
  ['','Send the right help, in the flow of work.','A skill inside the assistant the team already uses. A coach or Champion when it takes more.'],
- ['','Watch the number move.','Close went from 7 days to 3.1. If it hadn’t moved, you’d know, and the Engine would go after the next cause.']];
+ ['','Watch the number move.','Close went from 7 days to 3.4. If it hadn’t moved, you’d know, and the Engine would go after the next cause.']];
 const CLOSESTEPS=[['Collect',.4,.4,'Changed'],['Reconciliations',4.4,.5,'By hand'],['Intercompany',.9,.9,''],['Commentary',.7,.7,''],['Board pack',.6,.6,'']];
 const canvas=()=>{const X=w=>40+(w-1)/11*560,Y=v=>16+(8-v)/6*170;const P=WK.map((v,i)=>[X(i+1),Y(v)]);
  const dA=smooth(P.slice(0,6)),dB=smooth(P.slice(5));
@@ -1881,17 +1895,17 @@ tour:{
     {h:'Know which team needs help before they ask.',l:'And send it without chasing anyone.',t:['Who needs help','What’s stuck','Your next moves','The payback'],o:[0,1,3,2],s:0},
     {h:'Walk into the board meeting with the return already worked out.',l:'Return, changed work and the plan, ready when you’re asked.',t:['The return','The change','The teams','The plan'],o:[2,1,0,3],s:0}]},
 how:{
- m:[{h:'From AI use to a business result.',l:'Here’s how it works for one team with one goal: Finance, closing the books faster.',f:['src','goal','step','proof'],st:[['Connect the AI your teams use.','It reads usage from tools you already pay for. Your people don’t install anything.'],['Measure it against a goal.','Finance uses AI every day, but days to close haven’t moved in six weeks.'],['Find the step that’s stuck.','Reconciliations are still done by hand. They take 4.4 of the 7 days.'],['Show what changed.','Close drops from 7 days to 3.1, with time saved valued at your rates.']]},
-    {h:'How it measures what AI changed.',l:'One team, one goal: Finance, closing the books faster.'},
-    {h:'Set a goal. See what moved it.'}],
- i:[{h:'From a stalled goal to the fix.',l:'Here’s how it works for one team with one goal: Finance, closing the books faster.',f:['goal','step','help','proof'],st:[['Spot the stall.','Finance uses AI every day, but days to close haven’t moved in six weeks.'],['Find the step behind it.','Reconciliations are still done by hand. They take 4.4 of the 7 days.'],['Send the help.','A reconciliation skill, offered inside the AI tool Finance already uses. A Champion if that isn’t enough.'],['Check it worked.','Close drops from 7 days to 3.1. If it hadn’t, the Engine would try something else.']]},
-    {h:'How it finds what’s stuck, and helps.',l:'One team, one goal: Finance, closing the books faster.'},
+ m:[{h:'Every number traces back to real work.',l:'Here’s how the Engine builds them.',f:['src','step','price','proof'],st:[['Connect the AI tools you already use.','Claude, ChatGPT, Copilot or Gemini. Your people add the Mindstone helper, which gives them tips as they work and shows the Engine how work gets done.'],['Map the work, step by step.','Each workflow is broken into steps, and the Engine sees who does each one: people, people with AI, or AI on its own.'],['Price it at your rates.','Time on each step at the hourly rates you set, plus what you spend on AI, compared with the cost before.'],['Tie it to your goals.','Each workflow links to a goal you already track, so every result can be traced to the work behind it.']]},
+    {h:'How the numbers are built.',l:'From the AI tools your people use to a figure finance can check.'},
+    {h:'From real work to numbers you can check.'}],
+ i:[{h:'It sees where people get stuck, and why.',l:'Then it sends the help that fits.',f:['step','why','help','route'],st:[['Notice the stuck moment.','Through the Mindstone helper in their AI tool, the Engine sees where work stalls, like a step still done by hand.'],['Work out why.','Not knowing how, not seeing where AI fits, or not trusting the output. Each one needs different help.'],['Help in the flow of work.','When it’s a how-to problem, help appears in the AI tool they already use: a better prompt or a colleague’s skill.'],['Brief a person when it takes one.','When the issue is trust or fear, your leaders and AI Champions get the recommendation and the reason. Then the Engine checks what changed.']]},
+    {h:'How it finds what’s stuck, and helps.',l:'From a stalled step to the right help, in four moves.'},
     {h:'It spots the problem. Then it does something about it.'}],
- c:[{h:'The weekly work of an AI leader, done every week.',l:'Here’s what that looks like for one team: Finance, trying to close the books faster.',f:['src','step','help','proof'],st:[['Track every team.','Use, changed work and results, read from the AI tools your teams already have.'],['Find what’s stuck.','Finance uses AI daily, but close hasn’t moved. Reconciliations are still done by hand.'],['Line up the help.','A skill inside the tool they use. A coach or Champion when it takes more.'],['Report the result.','Close went from 7 days to 3.1. It’s in the board pack, with the working.']]},
-    {h:'What it does every Monday.',l:'For one team: Finance, trying to close the books faster.'},
-    {h:'Track. Find. Help. Report.'}],
- o:[{h:'You set the goal. It does the follow-up.',l:'Here’s how it works for one team: Finance, closing the books faster.',f:['goal','step','help','proof'],st:[['Set the goal.','Close the books in 3 days. The Engine tracks it from the AI tools Finance already uses.'],['See what’s in the way.','Reconciliations are still done by hand. They take 4.4 of the 7 days.'],['Help goes out, without you chasing.','A skill inside the tool they use. A Champion when it takes more.'],['Share the result.','Close went from 7 days to 3.1. Ready for your next update.']]},
-    {h:'How it keeps every team moving.',l:'One team, one goal: Finance, closing the books faster.'},
+ c:[{h:'The work of a Chief AI Officer, done every week.',l:'What the Engine does on its own, and what it hands to your people.',f:['src','step','help','plan'],st:[['Read every team, every week.','From the AI tools your company uses, through a helper each person adds. Nobody fills in a survey.'],['Find what’s stuck.','It compares teams and spots the workflows that haven’t moved, and why.'],['Act where it can.','Prompts, skills and ideas go straight to people, inside their AI tool.'],['Hand you the rest, ranked.','What needs a leader or Champion arrives as a short weekly plan, with the evidence behind each step.']]},
+    {h:'What it does every Monday.',l:'The routine of an AI leader, run by the Engine.'},
+    {h:'It runs the program. Your people make the calls.'}],
+ o:[{h:'It does the legwork. You make the calls.',l:'Here’s what the Engine does between your check-ins.',f:['goal','step','help','route'],st:[['You set the goals.','Pick what matters, like closing the books in 3 days. The Engine tracks it from the AI tools your teams use.'],['It keeps watch.','Every week it checks how each team works and spots what’s slowing a goal down.'],['It helps people directly.','Most fixes go straight to employees, inside the AI tool they already use.'],['It tells you where you’re needed.','The rest comes to you or your AI Champions as a clear next step, and your report stays current.']]},
+    {h:'How it keeps every team moving.',l:'You set the goals. The Engine does the follow-up.'},
     {h:'From goal to result, without the spreadsheet.'}]},
 flow:{
  m:[{h:'Help that shows up where people work, and shows up in the numbers.',l:'When someone could do a task a better way, the Engine tells them inside the AI tool they already have open. Then it tracks whether that help moved the goal.'},
@@ -1952,11 +1966,15 @@ const S2=()=>{const c=cp('tour'),o=c.o||[0,1,2,3];return `<section class="zs">${
 
 /* ================= 3. HOW IT WORKS (one small product moment per step, no charts) ================= */
 const FR={
- src:()=>`<div class="qf qf-src"><small>Reading from</small>${[['Claude','612 people'],['ChatGPT','488 people'],['Microsoft 365 Copilot','391 people'],['Your agents','14 agents']].map(([a,b],i)=>`<div style="--i:${i}"><i></i><b>${a}</b><span>${b}</span></div>`).join('')}<em>Nothing for your people to install</em></div>`,
+ src:()=>`<div class="qf qf-src"><small>Connected</small>${[['Claude','612 people'],['ChatGPT','488 people'],['Copilot','391 people'],['Gemini','96 people']].map(([a,b],i)=>`<div style="--i:${i}"><i></i><b>${a}</b><span>${b}</span></div>`).join('')}<em>Mindstone helper on for 1,587 people · tips inside their AI tool</em></div>`,
  goal:()=>`<div class="qf qf-goal"><div class="qf-h">${av('fin')}<div><b>Finance</b><span>Goal: close the books in 3 days</span></div></div><div class="qf-big"><b>7.0</b><span>days to close</span></div><div class="qf-row"><span class="zpl w">No change in 6 weeks</span><span>AI use: daily, 38 of 41 people</span></div></div>`,
  step:()=>`<div class="qf qf-step"><small>Where the 7 days go</small><div class="qf-bar">${CLOSESTEPS.map(([n,d],i)=>`<i class="${i===1?'hot':''}" style="flex-grow:${d};--i:${i}"></i>`).join('')}</div><div class="qf-lg">${CLOSESTEPS.map(([n,d],i)=>`<span class="${i===1?'hot':''}"><b>${d}d</b>${n}</span>`).join('')}</div><p><b>Reconciliations: 4.4 days.</b> Still matched by hand.</p></div>`,
  help:()=>`<div class="qf qf-help"><div class="qf-u">${av('fin')}<p>Match these bank lines to the ledger.</p></div><div class="qf-m"><div class="xd-mh"><span class="m">M</span><b>Mindstone</b><em>A faster way</em></div><p>Your team has a reconciliation skill that does this in one step.</p><div class="bt"><span>Run the skill</span><span class="g">Not now</span></div></div><div class="qf-also">${av('priya')}<span>Priya Shah, Finance Champion, is booked for Thursday</span></div></div>`,
- proof:()=>`<div class="qf qf-proof"><small>Days to close</small><div class="qf-ft"><s>7.0</s><svg viewBox="0 0 24 12"><path d="M1 6h20M16 1l5 5-5 5"/></svg><b class="cnt2" data-to="3.1">3.1</b></div><div class="qf-row"><span><b>$35,700</b> of time back this quarter, at your rates</span></div><span class="zpl g">Ready for the board pack</span></div>`};
+ price:()=>`<div class="qf qf-price"><small>Month-end close · cost per month</small><div class="qf-ln"><span>People’s time, at your rates</span><b>$23,500</b></div><div class="qf-ln"><span>AI spend</span><b>$1,100</b></div><div class="qf-ln t"><span>Now</span><b>$24,600</b></div><div class="qf-ln o"><span>Before AI</span><b>$41,200</b></div><span class="zpl g">Return: $16,600 a month</span></div>`,
+ why:()=>`<div class="qf qf-why"><small>Why Finance is stuck on reconciliations</small>${[['Not sure where AI fits',5,1],['Uses it only for quick searches',4,0],['Doesn’t trust the output',3,0]].map(([t,n,h],i)=>`<div class="${h?'hot':''}"><b>${t}</b><span>${n} people</span></div>`).join('')}<p>Top cause: they don’t know AI can match bank lines.</p></div>`,
+ route:()=>`<div class="qf qf-route"><small>For your AI Champion</small><div class="qf-h">${av('priya')}<div><b>Priya Shah</b><span>Finance Champion</span></div></div><p><b>Talk to the reconciliations team.</b> Three people don’t trust AI’s matches yet. Show them how to check its work.</p><div class="qf-row"><span class="zpl w">Needs a person</span><span>Based on 6 weeks of work</span></div></div>`,
+ plan:()=>`<div class="qf qf-plan"><small>This week’s plan</small>${[['Reconciliation skill sent to Finance','Done by Mindstone','s'],['Prompt tips sent to Sales','Done by Mindstone','s'],['Talk to Procurement about checking AI work','Needs a leader','p'],['Pick an AI Champion for Legal','Needs you','p']].map(([t,w,c])=>`<div><b>${t}</b><span class="${c}">${w}</span></div>`).join('')}</div>`,
+ proof:()=>`<div class="qf qf-proof"><small>Days to close</small><div class="qf-ft"><s>7.0</s><svg viewBox="0 0 24 12"><path d="M1 6h20M16 1l5 5-5 5"/></svg><b class="cnt2" data-to="3.4">3.4</b></div><div class="qf-row"><span>Return on AI: <b>$16,600 a month</b>, at your rates</span></div><span class="zpl g">Ready for the board pack</span></div>`};
 const S3=()=>{const k=pk('how'),c=C5.how[dir][k],base=C5.how[dir][0],st=base.st,f=base.f;
  const hd=`<div class="k"><i></i>How it works</div><h2>${c.h}</h2>${LD(c.l)}`;
  if(k===0)return `<section class="zs dark">${SEL('how','How it works')}<div class="in">${hd}<div class="n5-hw4" data-run="field">${st.map(([t,p],i)=>`<div class="n5-card ${RV(i,.15)}">${FR[f[i]]()}<small>0${i+1}</small><b>${t}</b><p>${p}</p></div>`).join('')}</div></div></section>`;
@@ -2246,7 +2264,7 @@ dirsEl.insertAdjacentHTML('beforeend',DIRS.map(([k,n])=>`<button data-d="${k}">$
 const show=()=>{const d=HB.D.find(x=>x.id===MAP[dir]),hi=Math.min(HEROPICK[dir],d.opts.length-1);
  dirsEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.d===dir));desEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===des));
  document.body.classList.toggle('dc',des==='c');document.body.classList.toggle('notes',NOTES);
- board.innerHTML=`<div class="why2"><span class="nt"><b>Round 23.</b> Fresh pass as a website copywriter: buyer-outcome headlines, one-line subs, feature titles that state the value, bodies that say how. A: jobs, B: capabilities, C: who it’s for. Demo company: Tarrowline (fictional).</span>
+ board.innerHTML=`<div class="why2"><span class="nt"><b>Round 24.</b> Fresh pass as a website copywriter: buyer-outcome headlines, one-line subs, feature titles that state the value, bodies that say how. A: jobs, B: capabilities, C: who it’s for. Demo company: Tarrowline (fictional).</span>
  <div class="dirs" style="margin-top:10px"><span style="color:#64748B">Hero</span><span class="hsel">${d.opts.map((o,i)=>`<button data-h="${i}" class="${i===hi?'on':''}">${'ABC'[i]}</button>`).join('')}</span><span class="demo">Locked hero options for this direction.</span></div></div>
  <div class="page">${HB.frame(d,d.opts[hi])}${BAND()}${FEAT()}${S3()}${FLOWW()}${FIELD()}${S5()}${CLOSE()}</div>`;
  HB.run();arm();try{history.replaceState(null,'','#'+dir+'-'+des)}catch(e){}};
