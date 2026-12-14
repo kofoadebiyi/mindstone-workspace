@@ -24,7 +24,7 @@ Six sections under the locked hero. One idea, one line and one visual each. Sect
 | # | Section | Headline | Line | Visual |
 |---|---|---|---|---|
 | — | Credibility strip | Trusted by teams at | | Five logos from the hero set |
-| 1 | Problem | AI adoption is up. Is the business better for it? | Most companies can count seats and prompts. Few can show what changed. | Usage climbing; three "No data" questions |
+| 1 | Problem | You bought the AI. Now make it count. | Getting people to use it is step one. Then the work has to change, and the business has to feel it. | Usage card; "No data" on adoption, changed work and business outcome |
 | 2 | Product | Know where AI is working. And where it isn't. | Every team in one view, tied to the goals that matter this quarter. | Tour: Who's ahead, who's stuck · Which work has changed · What's paying back · Where to step in |
 | 3 | How it works | Don't just report the problem. Fix it. | Connect the AI you already use · See what's holding a team back · Get help where the work happens · Watch the number move | One Finance canvas that changes per step |
 | 3b | In the flow of work | Help shows up where your people already work. | A tip, a skill or a better prompt inside ChatGPT, Copilot or Claude; a coach or Champion when it takes more. | A chat window per tool with Mindstone help appearing inline |
@@ -66,3 +66,4 @@ Six sections under the locked hero. One idea, one line and one visual each. Sect
 All product views use the fictional Tarrowline demo company. No customer data was used.
 
 - **Help inside ChatGPT, Copilot and Claude** is the vision Kofo described (bet 19). Confirm with product how and where it's delivered.
+- Round 6: "AI adoption is up" alienates buyers still solving adoption. The problem must cover adoption, changed work and outcomes.

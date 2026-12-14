@@ -1104,13 +1104,13 @@ const app=()=>`<div class="app"><aside class="sb"><div class="zws"><b>T</b>Tarro
  <div class="vws">${VIEWS.map((v,i)=>`<div class="vw" data-i="${i}">${v.html()}</div>`).join('')}</div></div></div>`;
 
 /* ---------- sections ---------- */
-const S1=()=>`<section class="zs"><div class="in prob"><div><h2>AI adoption is up. <span class="mu">Is the business better for it?</span></h2>
- <p class="lds">Most companies can count seats and prompts. Few can show what changed: work done faster, costs down, goals hit.</p></div>
+const S1=()=>`<section class="zs"><div class="in prob"><div><h2>You bought the AI. <span class="mu">Now make it count.</span></h2>
+ <p class="lds">Getting people to use it is step one. Then the work has to change, and the business has to feel it.</p></div>
  <div class="zstage" data-run="usage"><div class="usage">
   <div class="uh"><b>AI usage</b><span>Last 12 weeks · demo</span></div>
   <div class="uk"><div><span>Seats</span><b>1,500</b></div><div><span>Weekly active</span><b class="ct" data-v="1204">1,204</b><em>▲ 8%</em></div><div><span>Prompts this week</span><b class="ct" data-v="48310">48,310</b><em>▲ 12%</em></div></div>
   <div class="uchart"><svg viewBox="0 0 400 110" preserveAspectRatio="none"><path d="${smooth([[0,95],[40,90],[80,86],[120,80],[160,74],[200,70],[240,60],[280,52],[320,46],[360,34],[400,24]])}"/></svg></div>
-  <div class="uq"><div>Which teams is it changing?<em>No data</em></div><div>Is the spend paying back?<em>No data</em></div><div>Where should we step in?<em>No data</em></div></div></div></div></div></section>`;
+  <div class="uq"><div>Who’s using it, and who isn’t?<em>No data</em></div><div>Has the work changed?<em>No data</em></div><div>Is the business better for it?<em>No data</em></div></div></div></div></div></section>`;
 const BAND=()=>`<section class="zband"><div class="in"><span>Trusted by teams at</span><div class="zlogos">${['qima','devolutions','epignosis','memrise','risk-ledger'].map(f=>`<img class="lg-${f}" src="${(window.LOGOSRC||{})[f]||'img/'+f+'.svg'}" alt="${f}">`).join('')}</div></div></section>`;
 const QUOTE=()=>`<section class="zs zq"><div class="in"><blockquote>“We are spending a lot of money on this. <span>What does it mean?</span>”</blockquote><cite>A leader we interviewed about their AI program</cite></div></section>`;
 const S2=()=>`<section class="zs"><div class="in"><div class="ctr"><div class="k"><i></i>The Transformation Engine</div><h2>Know where AI is working. <span class="mu">And where it isn’t.</span></h2>
