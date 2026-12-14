@@ -214,3 +214,5 @@ What changed
 - **Feature titles:** verb plus outcome. **Bodies:** use the product's real nouns (prompt, nudge, AI Champion, licence, workflow clinic).
 - **Plain-meaning check:** every line was read for "would a buyer get this on first read?" Example: "every person placed on a stage…" became "See how many people haven't started, are trying AI out, use it daily, or get measurable value from it."
 - Avoided Akai's "numbers you can put in front of a board" wording.
+
+- Follow-up: "From … to …" headlines kept for B only, so the pattern is part of what B tests. A and C rewritten: "Know what AI is worth, and prove it.", "Keep AI change moving long after the launch.", "Your AI update, ready before anyone asks.", "Evidence behind every AI decision you make."
