@@ -232,3 +232,10 @@ Source: Kofo's explanation in chat plus her doc "Transformation Engine: 4-Pillar
 - No comparison with similar-sized companies.
 - Intervention separates what Mindstone does itself (skills into AI tools) from what needs a person (coaching, Champion check-ins), then checks it worked.
 - Vision vs built: execution split, workflow cost and return, goal progress and in-tool skill delivery are from the framework doc, not confirmed as built.
+
+## Round 18 (14 Dec 2026): intervention as an agent in the flow of work
+
+Kofo: intervention is the system acting like an agent inside the AI tools people already use (headless), solving problems in the flow of work, and giving leaders, AI Champions and transformation partners the intelligence on where to step in. Blockers differ: fear, unclear purpose, not knowing how, not using it well, failure of imagination. Intervention covers adoption, changed work and return.
+- New blockers visual: what is holding a team back, each blocker tagged "Mindstone helps in the tool" or "Needs a leader".
+- A: Unblock AI change where the work happens. B: An agent for AI change, working across every team. C: Help for everyone who makes AI work.
+- Vision vs built: blocker diagnosis and in-tool skill or idea delivery are vision (framework doc); prompt suggestions in Rebel are built.
