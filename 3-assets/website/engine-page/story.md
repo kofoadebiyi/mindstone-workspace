@@ -255,3 +255,14 @@ Kofo: step back and write it as a website, not as an echo of her explanations. P
 - Chief AI Officer: A "Everything a Chief AI Officer does, without the hire." B "A running AI program from week one." C "What every leader needs from a Chief AI Officer."
 - Owner: A "Run your AI program from one place." B "Know which teams need you, and why." C "Built for whoever owns AI at your company."
 - Dropped internal phrasing ("live view", "agent for AI change", "guesswork", which repeated the hero sub).
+
+## Round 21: feature copy rebuilt from Mobbin patterns
+Kofo: headlines better, subs and features not; my "good" example still off. Compared with Mobbin: Amplemarket, Apollo, Maze, Givingli, Ploy, Tines, Intercom, Dovetail.
+- What the good ones do:
+  - Job titles are an outcome verb ("Turn hours of prospecting into minutes", "Test any idea").
+  - Capability titles can stay plain labels when the body carries specifics (Givingli, Ploy).
+  - Persona titles pair who it's for with what they get (Amplemarket).
+  - Bodies run one or two lines, 15 to 25 words: what the product does, then what you get.
+  - Subs are one breath.
+- What was wrong with my example: the title's verb was "see". The body narrated demo data that the visual already shows. It ran four sentences and ended on a weak payoff.
+- Applied to all 12 sections. Headlines were kept. A = outcome titles, B = labels with concrete bodies, C = "Role: what they get".
