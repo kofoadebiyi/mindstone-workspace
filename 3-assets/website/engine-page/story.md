@@ -522,3 +522,12 @@ Four QC agents with no prior context reviewed the page: copy, screens, design an
 - The close says what happens next: a short form, then a transformation partner sets it up.
 - Logo label is now "Mindstone works with teams at". FAQ is one column. The close button and the mobile bar are real links.
 - Added aeo-checklist.md (how AI search sees the page).
+
+## Round 38b: visual QC fixes (14 Dec 2026)
+Kofo found misses the QC agents didn't catch: wrong ChatGPT and Copilot logos, initials instead of faces, and the purple proof band sitting right on top of the dark How it works.
+- Real tool logos (lobehub icon set, MIT) for Claude, ChatGPT and Copilot, in How it works and the chat screens.
+- Every person now shows a photo of a fictional face (SFHQ synthetic dataset, MIT), not initials.
+- The proof band is now light, so only How it works and the close are dark. Removed the "learned from" diagram the brief asked to cut. Fixed numbers that were invisible in layout C.
+- Found that the round 37 design fixes (zz_qc.css) never loaded because of how the build pairs files. They now load.
+- c and o features (layout B) are an even 2x2 grid. The mocks fill their cards and nothing is clipped. The Who-it's-for preview is larger.
+- Added qc-checklist.md so visual checks are written down and repeatable.
