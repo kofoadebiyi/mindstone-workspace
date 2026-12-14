@@ -339,7 +339,7 @@ Kofo set the headline, "The intelligent way to prove and scale AI ROI", and the 
   - **C, cropped app windows:** a full-width teams view (active %, how they use AI), then three windows: Finance people by depth, cost before and now, and the nudge in Claude.
   - Card titles name the benefit, not the metric: "See where AI is taking hold", "Know who's getting real value", "Put a dollar figure on AI", "Help people right where they work".
 - Hero subtext is now one sentence:
-  - Measurement: "Take the guesswork out of AI change."
+  - Measurement: "Take the guesswork out of AI change to deliver the outcomes that matter."
   - Intervention and Owner: "Steer AI change in the flow of work to drive the outcomes your business counts on."
   - Chief AI Officer: "…to deliver the returns your business counts on."
 - Fixed: the C grid rendered as a single column because of a class-name clash. The grids are now `.mgg-a/b/c`.
