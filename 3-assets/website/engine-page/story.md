@@ -531,3 +531,26 @@ Kofo found misses the QC agents didn't catch: wrong ChatGPT and Copilot logos, i
 - Found that the round 37 design fixes (zz_qc.css) never loaded because of how the build pairs files. They now load.
 - c and o features (layout B) are an even 2x2 grid. The mocks fill their cards and nothing is clipped. The Who-it's-for preview is larger.
 - Added qc-checklist.md so visual checks are written down and repeatable.
+
+## Round 39: end-to-end QC (14 Dec 2026)
+Kofo: QC means end to end. The Rebel logo was missing, and "How we handle your data", "See it in action" and "Register for a free trial" didn't open anything. The FAQ needed to be far more thorough. Five QC agents (bloat, design, mobile, benchmark against Mobbin pages, function) reviewed every layout. A fix agent took the mocks, and I took the copy, the CTAs and the FAQ.
+- **Real Rebel mark:** the //m mark from the live mindstone.com assets (the Rebel app header reads "//mindstone REBEL"). Every tool icon on the page is now a real logo, including the "Your AI stack" tiles.
+- **Every CTA works:**
+  - Register for a free trial (nav, hero, close, mobile bar) opens a short form. It asks for name, work email, company, job title, company size and AI tools, refuses personal emails, and shows a confirmation.
+  - "See it in action" is now "Book a walkthrough" and opens the same form in walkthrough mode.
+  - "How we handle your data" opens a drawer with the verified data facts and a link to the privacy notice.
+  - **The form isn't wired to HubSpot yet.** It sends nothing. Hidden fields for direction, layout and UTMs are ready.
+- **FAQ rebuilt:** 19 questions (20 for c) in 5 groups: value, data and security, setup, Champions and teams, trial and alternatives. It's collapsed, with topic links and FAQPage structured data. Every answer is checked against the fact pack, including the hard ones: time saved is an estimate, there are no benchmarks, leaders see usage by name, only connected tools are counted, and in-tool tips are on the roadmap.
+- **Cut:**
+  - The Tarrowline goal pill and "Example" tag.
+  - The ten chips that repeated headings, the "Felix" cursor and "Confidence 3.8 / 5".
+  - The "212 lines matched" and "Runs every Monday" chips that contradicted COMING SOON.
+  - Mock subtitles written as notes to ourselves.
+  - The "Where it comes from" and "Who it's for" eyebrows, subs that repeated their headings, and four of six "transformation partner sets it up" lines.
+- **Overclaim fixed:** the i card said "real-time support". It now says weekly tips, with skill building marked "coming soon".
+- **Design and mobile:**
+  - Layout 1 How it works shows all four step screens.
+  - Fixed the proof band's empty corner, the timer dashes and the browser dots, and gave "Your partner" a face.
+  - Section backgrounds now separate.
+  - On phones: 44px tap targets, bigger mock text and wider slides.
+- qc-checklist.md now has an end-to-end section.
