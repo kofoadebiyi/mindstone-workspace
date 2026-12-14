@@ -420,3 +420,26 @@ The adoption card on A, B and C now reads: "Pinpoint where adoption is thriving,
   - What each team needs.
   - Multiply yourself through your AI Champions.
   - A plan drafted for you to approve.
+
+## Round 31: Measurement grid shorter on wide screens; How it works shows what the customer does
+
+- **Measurement grids** now fit in two rows on wide screens, where before they ran three or four rows tall:
+  - A: adoption wide plus fluency, then three cards.
+  - B: adoption tall on the left, four cards beside it.
+  - C: the teams window plus fluency, then three windows.
+  - Phones are unchanged.
+- **How it works**, rebuilt around Kofo's note. The customer connects their tools and sets objectives, the Engine learns, and they act.
+  - Steps:
+    1. Connect your AI tools: choose what the Engine can see; people add the Mindstone helper.
+    2. Set your objectives.
+    3. Let it learn how you work: it draws on what has worked at real companies.
+    4. Changes by direction:
+       - Measurement: see what's working, and prove it.
+       - Intervention: act on what it recommends.
+       - Chief AI Officer: get a plan every week.
+       - Owner: make the calls.
+  - Headline by hero letter:
+    - A: "Connect your tools, set your goals, and the Engine takes it from there."
+    - B: "Getting started takes two steps from you."
+    - C: "You bring the tools and the goals. The Engine brings the know-how."
+  - IT sign-off and setup time are still left to sales.
