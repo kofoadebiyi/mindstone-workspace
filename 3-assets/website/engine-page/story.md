@@ -78,3 +78,31 @@ Each direction (Measurement, Intervention, Chief AI Officer, Owner) now has thre
 - Objections: cards, questions and answers, or a comparison with building in-house and hiring.
 - Accuracy: per the product's privacy doc (transformation.mindstone.com/privacy), the Engine reads Claude, ChatGPT and Microsoft 365 Copilot today, plus Rebel. Gemini is not connected, so the page doesn't claim it. Conversation text stays in the customer's environment, and Mindstone receives usage figures. The exception is success stories, which send short filtered text to Mindstone.
 - Open: real photos of people (needs licensed or team photos), and in-tool delivery of help (bet 19; the Claude Cowork plugin is the closest channel that exists today).
+
+## Round 9: visual sense check (Mobbin study), rebuilt sections, copy rewrite
+
+Kofo's notes: study Mobbin properly; ask whether each section needs a visual at all; stop assuming a graph solves everything; the copy had slipped back into the skill's habits. No skill or plugin was used this round.
+
+**What the study found** (about 85 Mobbin sections across 9 section types):
+- **Problem sections are mostly type.** Ease, Humble and Mixpanel use a statement only. Vizcom, Beside and Twenty use a short list of named pains. Where there is a visual, it is mood or a metaphor of the problem (V7's scattered files, ClickUp's tangle). None of them shows a chart or a product screen before the product has been introduced.
+- **The dashboard appears once.** Akai, Reducto, Dub and Mixpanel show one product view with tabs. Everything else on the page is lighter.
+- **How it works is light.** Clay, Beside and Givingli use text-only steps. Superpower and Flora pair each step with one small product moment. Nobody uses a chart for every step.
+- **Help inside the tools people use is shown as a real work surface with readable content and a person in it.** Examples: the Superhuman Go side panel, Intercom Copilot, Photon's per-use-case conversations. Tools appear as a quiet line or logo row (Grammarly, Pangram), never as the design point.
+- **Credibility comes from people and numbers** (Jasper, Calendly, Intercom). We have none we can publish yet, so this section stays type-led until we do.
+- **Objections use the plainest patterns:** an FAQ accordion with the title on the left (Frontify, metic), a security text grid (Maze, Mural), or a comparison table (Notion, Pitch).
+
+**Section by section: does it need a visual?**
+
+| Section | Job | Visual? | A / B / C (follows the hero letter) |
+|---|---|---|---|
+| Problem | Name the pain in the buyer's words | No product UI, no chart | A statement that lights up as you scroll · B three named problems · C the "pile of reports" around one leader's question (a metaphor, not data) |
+| Product | Show the five outcomes in the product | Yes: the one dashboard | Tabbed tour, copy per direction |
+| How it works | Make the mechanism believable | One small product moment per step | A four cards · B steps with a stage · C text only |
+| Inside the tools | Help arrives mid-task, in any tool | Yes: a real work surface with people | A one assistant, four people · B six mini conversations · C text list |
+| Why it works | Where the know-how comes from | No | A editorial plus sources · B statement · C what it learns |
+| Objections | Return, data, build vs buy | Minimal | A FAQ · B trust grid · C comparison table |
+| Close | One action | No | Headline per direction |
+
+**Copy:** rewritten for each direction and variant. The grey second line on every headline, the check-mark chips and most "X, not Y" lines are gone. Claims removed because no source backs them: "live in weeks" and "takes years to build". The privacy wording follows the privacy doc: conversations stay in your cloud; Mindstone receives usage figures; leaders see who uses AI and how much; success stories are the exception and can be kept private.
+
+**Still open:** real photos of people (photo hosts are blocked here, so the page uses initials), a publishable customer result for the credibility section, and bet 20 (how program data shapes the Engine's benchmarks).
