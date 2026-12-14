@@ -246,3 +246,12 @@ Kofo: "A live view of how AI is changing your work" and "See how well people use
 - A: From AI guesswork to a clear plan of action. Focus your AI program / Make the change stick / Prove the return / Tie AI to business goals.
 - B: AI measurement that tells you what to do next. Capability names with the value in the body.
 - C: The numbers every leader asks you for. CEO, CFO, operations leaders, team leads.
+
+## Round 20 (14 Dec 2026): fresh copywriter pass on all 12 feature sections
+
+Kofo: step back and write it as a website, not as an echo of her explanations. Pattern from Mobbin (Dovetail, Calendly, Runway, Amplemarket): headline = buyer outcome, sub = one line on what the platform does, feature title = the value, body = how plus payoff.
+- Measurement: A "See exactly where AI is paying off." B "Every layer of AI impact, measured." C "Answers for every leader who asks about AI."
+- Intervention: A "Get every team past the AI plateau." B "An AI coach in every tool, for every employee." C "The right help for everyone driving AI change."
+- Chief AI Officer: A "Everything a Chief AI Officer does, without the hire." B "A running AI program from week one." C "What every leader needs from a Chief AI Officer."
+- Owner: A "Run your AI program from one place." B "Know which teams need you, and why." C "Built for whoever owns AI at your company."
+- Dropped internal phrasing ("live view", "agent for AI change", "guesswork", which repeated the hero sub).
