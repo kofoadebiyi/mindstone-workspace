@@ -3026,6 +3026,21 @@ html.r39-lock{overflow:hidden}
  .fq-nav button{flex:none;margin:0;border:1px solid #E2E1EA;border-radius:999px;padding:9px 14px;font-size:14px;background:#fff;min-height:44px;color:#475569}
  .fq-nav button.on{border-color:#0F172A;background:#0F172A;color:#fff}
 }
+/* r42b (Kofo): pills on desktop too. Heading, pill row, then the chosen topic's questions, in one column. */
+@media(min-width:761px){
+ .fq .fq-in{display:block;max-width:960px;margin:0 auto}
+ .fq .fq-main,.fq .fq-more2{max-width:880px;margin-left:auto;margin-right:auto}
+ .fq .fq-side{position:static;display:flex;flex-direction:column;align-items:center;text-align:center;width:auto;max-width:none}
+ .fq .fq-side h2{margin:0 0 28px}
+ .fq .fq-nav{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:10px;border-left:0;margin:0 0 36px}
+ .fq .fq-nav button{margin:0;border:1px solid #E2E1EA;border-radius:999px;padding:10px 18px;font-size:15px;background:#fff;color:#475569;min-height:44px}
+ .fq .fq-nav button:hover{border-color:#94A3B8;color:#0F172A}
+ .fq .fq-nav button.on{border-color:#0F172A;background:#0F172A;color:#fff;font-weight:600}
+ .fq .fq-side .fq-more{order:3;margin:32px 0 0}
+ .fq .fq-main{width:100%}
+}
+.fq-more2{display:none}
+@media(min-width:761px){.fq .fq-side .fq-more{display:none}.fq .fq-more2{display:block;text-align:center;margin:32px 0 0}}
 
 .zs.film{padding:88px 72px 24px;background:#fff}
 .film .in{max-width:1120px;margin:0 auto}
@@ -5045,7 +5060,7 @@ SEC.FAQ=()=>{const G=FAQ2_GROUPS();
  return `<section class="zs fq" id="faq">${SEL('faq','FAQ')}<div class="in fq-in"><div class="fq-side"><h2>${FAQ2.head}</h2>
   <div class="fq-nav" role="tablist" aria-label="FAQ topics" aria-orientation="vertical">${G.map((g,i)=>`<button type="button" role="tab" id="fq-t-${g.id}" aria-controls="fq-g-${g.id}" aria-selected="${i===0}" tabindex="${i===0?0:-1}"${i===0?' class="on"':''}>${g.t}</button>`).join('')}</div>
   <p class="fq-more">Still have a question? <button type="button" class="fq-ask" data-r39="walk">Book a walkthrough</button></p></div>
-  <div class="fq-main">${G.map((g,gi)=>`<div class="fq-g" id="fq-g-${g.id}" role="tabpanel" aria-labelledby="fq-t-${g.id}"${gi?' hidden':''}>${g.ks.map((k,i)=>FAQ2_ITEM(k,i===0)).join('')}</div>`).join('')}</div></div></section>`};
+  <div class="fq-main">${G.map((g,gi)=>`<div class="fq-g" id="fq-g-${g.id}" role="tabpanel" aria-labelledby="fq-t-${g.id}"${gi?' hidden':''}>${g.ks.map((k,i)=>FAQ2_ITEM(k,i===0)).join('')}</div>`).join('')}<p class="fq-more fq-more2">Still have a question? <button type="button" class="fq-ask" data-r39="walk">Book a walkthrough</button></p></div></div></section>`};
 const FQ_SEL=t=>{const nav=t.closest('.fq-nav'),sec=t.closest('.fq');
  nav.querySelectorAll('[role=tab]').forEach(b=>{const on=b===t;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;
   const p=sec.querySelector('#'+b.getAttribute('aria-controls'));if(p)p.hidden=!on});
