@@ -18,32 +18,42 @@ Four landing pages on mindstone.com. Each page comes in two versions, which foll
 - Without `?v=`, visitors see the version their homepage-test cookie says (`ms_variant`).
 - All pages carry noindex, so they stay out of Google. Traffic only arrives through links we send.
 
-## The two tests
+## The test plan
 
-The hypotheses come from `README.md` (Directions and picks) and `story.md`.
+Source: Kofo's test plan, "Engine vs CAIO Test" (Test plan tab), https://claude.ai/artifact/RrAs6Zsrpt63wXou6h1yuS. The page copy has moved on since that plan, but the questions and the method still hold.
 
-**Test 1: Measurement vs Intervention** (/measure-ai vs /ai-adoption)
-- **Measurement bet:** buyers want proof of AI's business impact, beyond usage.
-- **Intervention bet:** buyers want a system that says what to do next and drives AI change in the flow of work.
-- **Question:** which story makes a senior AI owner act, by registering for a free trial or booking a walkthrough?
+**Why:** learn how buyers want the Transformation Engine positioned. The answer shapes what we lead with in sales, ads, the product and the website.
 
-**Test 2: Chief AI Officer in a box vs Enables the owner** (/chief-ai-officer vs /ai-program)
-- **Chief AI Officer bet:** companies without a Chief AI Officer want that role's work done, not another hire.
-- **Owner bet:** the person who already owns AI results wants to be equipped to deliver them, not replaced.
-- **Question:** which framing gets more of those owners to act?
+**Four stories, three questions**
 
-**Fixed across all pages:**
-- the product (the Transformation Engine);
-- the calls to action;
-- the form;
-- the film;
-- the FAQ.
+| Question | Compare | What we think | What it decides |
+|---|---|---|---|
+| Do buyers want proof, or results? | 1 Measurement vs 2 Intervention | Results (2): making AI pay off matters more than proving it. | Whether we lead with measurement or with action. |
+| Position Mindstone as the AI leader, or as what enables the people leading AI? | 3 Chief AI Officer vs 4 Enables the owner | The AI leader (3) for most companies. Where someone already leads AI, enabling them (4) wins. | Which of those two we position Mindstone as. |
+| Product, or a job done? | 2 vs 3 and 4 | A job done (3 or 4) beats describing the product (2). | Whether we talk about the product or the job it does. |
 
-Only the story and its sections change.
+**Stage 1: ads (run by Vion)**
+- Four ads, one per story. Targeting and visuals are identical; only the headline and intro text change.
+- About 30,000 impressions per ad. That's enough to tell 0.45% from 0.6% click-through.
+- The winner is decided by click-through rate, at 95% confidence (two-sided). Cost per sign-up is tracked but doesn't decide.
+- A separate ad set targets the "Head of AI" title, so 3 vs 4 can be read for people who already lead AI. If it can't reach the volume, treat it as directional only.
+- Read once, at the end. If no story wins clearly, pages 1 and 3 (the biggest contrast) go to Stage 2.
 
-**To confirm with Kofo** (not written down anywhere):
-- how traffic is split and sent: ads, email or sales;
-- the sample size or date for calling each test.
+**Stage 2: landing pages**
+- The top two stories from Stage 1 go head to head as landing pages.
+- One neutral ad sends visitors to a single URL, which randomly splits them between the two pages.
+- About 2,000 target buyers per page, from the same audience and channels. Run for at least two weeks, and read once at the end.
+- A page wins only at 95% confidence (two-sided two-proportion test). Otherwise it's a tie, and the Stage 1 winner stands. If both stages tie, the current story (page 2) stays.
+
+**How we pick a winner**
+- **Main measure:** sign-up rate per visitor. A sign-up is a free trial or walkthrough request.
+- **Quality:** the share of sign-ups from target buyers, and calls booked and attended.
+- **Rules:** one UTM per ad and page, and no other traffic to these pages.
+
+**Gaps between the plan and what's live (15 Dec 2026)**
+- The single splitting URL for Stage 2 isn't built yet. Today each story has its own URL. Build the split once the two Stage 2 pages are known, then ask Replit for a route that randomly assigns a visitor to one of the two pages and keeps them there with a cookie.
+- The plan's form asked "Who leads AI at your company?", to read 3 vs 4 by whether someone already leads AI. The live form doesn't ask it; it has job title and company size. Add the question before Stage 2, or rely on the Head of AI ad set.
+- Every page comes in version B and version C (the homepage test). Report results by story first. The version is recorded too.
 
 ## How to read results
 
