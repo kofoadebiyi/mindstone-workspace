@@ -18,7 +18,7 @@ v3=v3.replace("const pk=s=>Math.min(HEROPICK[dir],2);","const pk=s=>(s in PROD_P
 v3=v3.replace("if(h[0]&&'mico'.includes(h[0]))dir=h[0];if(h[1]==='c')des='c'",'',1)
 assert v3.count('PROD_PICK')==3,v3.count('PROD_PICK')
 open(S+'prod/v3_prod.js','w').write(v3)
-pj=open(S+'prod/zzzz_prod.js').read().replace('Measure AI page',LABEL[D])
+pj=open(S+'prod/zzzz_prod.js').read().replace('Measure AI page',LABEL[D]).replace('VERSION_X','Version '+DES.upper())
 open(S+'prod/_prod_part.js','w').write(pj)
 src=src.replace("open(S+'v3.js').read()","open(S+'prod/v3_prod.js').read()")
 src=src.replace("_pf=[p for p in _pf if os.path.exists(p)]","_pf=[p for p in _pf if os.path.exists(p)]+[S+'prod/_prod_part.js']")
