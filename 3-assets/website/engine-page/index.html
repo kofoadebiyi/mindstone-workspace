@@ -3055,6 +3055,11 @@ html.r39-lock{overflow:hidden}
 .film-play:hover{transform:translate(-50%,-50%) scale(1.04)}
 .film-play:focus-visible{outline:3px solid #C4B5FD;outline-offset:3px}
 @media(max-width:760px){.film-play{top:74%;padding:10px 16px 10px 12px;font-size:14px}.film-play svg{width:20px;height:20px}}
+/* v2 poster has text and a timeline mid-frame: button sits bottom-left */
+.film-play{left:32px;top:auto;bottom:28px;transform:none}
+.film-play:hover{transform:scale(1.04)}
+@media(max-width:760px){.film-play{left:12px;bottom:12px;top:auto}}
+@media(max-width:760px){.film-play{left:10px;bottom:10px;padding:7px 12px 7px 9px;font-size:13px;min-height:0}.film-play svg{width:16px;height:16px}}
 
 .hero .lede{max-width:1000px;text-wrap:balance}.hero .lede br{display:none}@media(max-width:760px){.hero .lede br{display:inline}.hero .lede{text-wrap:pretty}}
 </style></head><body>
@@ -5074,7 +5079,7 @@ document.addEventListener('keydown',e=>{const t=e.target.closest&&e.target.close
 /* part: zzz_film.js */
 /* r41: product film section, between the logo band and the features (Kofo, 14 Dec 2026).
    Video and poster are served by mindstone.com from /assets/videos/. */
-const FILM={src:'/assets/videos/transformation-engine-film-v1.mp4',poster:'/assets/videos/transformation-engine-film-v1.jpg'};
+const FILM={src:'/assets/videos/transformation-engine-launch-film-v2.mp4',poster:'/assets/videos/transformation-engine-launch-film-v2.jpg'};
 SEC.FILM=()=>`<section class="zs film" id="film"><div class="in">
  <div class="film-hd"><h2>Meet the Transformation Engine.</h2></div>
  <div class="film-box"><video playsinline preload="none" poster="${FILM.poster}" aria-label="Transformation Engine launch film"><source src="${FILM.src}" type="video/mp4"></video><button class="film-play" type="button" aria-label="Play the Transformation Engine film"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><span>Play the film</span></button></div>
