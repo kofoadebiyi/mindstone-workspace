@@ -1,0 +1,32 @@
+/* focus */
+.fmi-tabs button:focus-visible,.f7-ls button:focus-visible,.ar-tabs button:focus-visible,.ar-tl button:focus-visible,.how-rail button:focus-visible,.f7-trk:focus-visible{outline:2px solid #4F46E5;outline-offset:4px;border-radius:12px}
+.dark .how-rail button:focus-visible{outline-color:#A5B4FC}
+/* contrast: inactive tabs, small mock text, chips, labels */
+.f7-ls button:not(.on) h3,.f7-ls button:not(.on) p,.ar-tl button:not(.on),.ar-tl button:not(.on) *{color:#64748B!important}
+.fmi-k small,.fmi-hd small,.fco small,.fco span,.xw small,.mg-k small{color:#475569}
+.x-tag[style*="F59E0B"],.fmi-tag[style*="D97706"]{color:#92400E!important}
+.x-tag[style*="0EA5E9"],.fmi-tag[style*="0284C7"]{color:#0369A1!important}
+.x-tag[style*="16A34A"]{color:#166534!important}
+.fq-nav a{color:#475569}
+.zm-cap{color:#475569}
+/* How it works layout 1: inactive screens stay readable */
+.how-b .how-fw:not(.on),.how-b .how-fw:not(.on) *{opacity:1!important;filter:none!important}
+.how-b .how-fw.on .hv{box-shadow:0 0 0 2px #A5B4FC}
+.how-b .zm-pl{opacity:1!important;color:#E0E7FF!important}
+/* motion */
+@media (prefers-reduced-motion:reduce),print{.hide{opacity:1!important;transform:none!important}}
+.fmi-ch,.mg-chip,.fco-mini,.mg-cur{animation-iteration-count:3!important}
+/* FAQ: keep the walkthrough route on phones */
+@media(max-width:900px){.fq-more{display:block!important;margin-top:4px}}
+/* r40: proof layout A on the purple background (design C): light text */
+.dc .pf-a h2,.dc .pf-a .pf-st b{color:#fff}
+.dc .pf-a .pf-st b em{color:#C4B5FD}
+.dc .pf-a .lds,.dc .pf-a .pf-st span{color:#E9E3FF}
+.dc .pf-a .zm-cap{color:#DDD6FE}
+.dc .pf-a .pf-hd,.dc .pf-a .zm-row{border-color:rgba(255,255,255,.22)}
+.dc .pf-a .pf-row>*+*,.dc .pf-a .zm-pair>*+*{border-color:rgba(255,255,255,.22)}
+/* r40: every proof layout on the purple band (design C): light text outside the white case card */
+.dc .zs.pf .pf-hd h2{color:#fff}
+.dc .zs.pf .pf-hd .lds{color:#E9E3FF}
+.dc .zs.pf .pf-st b{color:#fff}.dc .zs.pf .pf-st b em{color:#C4B5FD}
+.dc .zs.pf .pf-st span{color:#E9E3FF}

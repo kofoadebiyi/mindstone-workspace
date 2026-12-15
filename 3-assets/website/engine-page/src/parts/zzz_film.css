@@ -1,0 +1,18 @@
+.zs.film{padding:88px 72px 24px;background:#fff}
+.film .in{max-width:1120px;margin:0 auto}
+.film-hd{text-align:center;margin:0 auto 32px;max-width:760px}
+.film-hd h2{margin:0 0 10px}
+.film-hd .lds{margin:0 auto;color:#475569}
+.film-box{position:relative;border-radius:18px;overflow:hidden;background:#140f2e;box-shadow:0 30px 80px -30px rgba(46,16,101,.45),0 0 0 1px rgba(17,24,39,.06);aspect-ratio:16/9}
+.film-box video{display:block;width:100%;height:100%;object-fit:cover;background:#140f2e}
+.dc .zs.film{background:#FAF7F2}
+@media(max-width:760px){.zs.film{padding:56px 20px 8px}.film-hd{margin-bottom:20px}.film-box{border-radius:12px}}
+.film-play{position:absolute;left:50%;top:72%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:10px;padding:14px 22px 14px 18px;border:0;border-radius:999px;background:#fff;color:#2E1065;font-family:inherit;font-size:17px;font-weight:600;line-height:1;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .15s}
+.film-play:hover{transform:translate(-50%,-50%) scale(1.04)}
+.film-play:focus-visible{outline:3px solid #C4B5FD;outline-offset:3px}
+@media(max-width:760px){.film-play{top:74%;padding:10px 16px 10px 12px;font-size:14px}.film-play svg{width:20px;height:20px}}
+/* v2 poster has text and a timeline mid-frame: button sits bottom-left */
+.film-play{left:32px;top:auto;bottom:28px;transform:none}
+.film-play:hover{transform:scale(1.04)}
+@media(max-width:760px){.film-play{left:12px;bottom:12px;top:auto}}
+@media(max-width:760px){.film-play{left:10px;bottom:10px;padding:7px 12px 7px 9px;font-size:13px;min-height:0}.film-play svg{width:16px;height:16px}}

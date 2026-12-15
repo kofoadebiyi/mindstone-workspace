@@ -1,0 +1,143 @@
+/* ===== zz_mock (r39 QC): mocks, chips, layout ===== */
+
+/* ---------- logo band: one grey for every mark ---------- */
+.zb2 .zlogos img{filter:grayscale(1) brightness(0);opacity:.5}
+.zb2 .zlogos .lg-memrise{height:24px}
+
+/* ---------- auto-advance timer bars read as a stray dash in stills: mark the active item instead ---------- */
+.f7-ls i,.ar-tl button i,.how-pg{display:none!important}
+.fmi-tabs .f7-ls button{padding-left:18px;margin-left:-18px}
+.fmi-tabs .f7-ls button::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:2px;border-radius:2px;background:transparent;transition:background .3s}
+.fmi-tabs .f7-ls button.on::before{background:var(--ui,#6D28D9)}
+.zm-how .how-rail button{padding-bottom:0}
+.zm-how .how-rail button.on .how-dot{box-shadow:0 0 0 4px rgba(165,180,252,.25)}
+
+/* ---------- features, layout 2 (m/i/c/o): no fake browser chrome ---------- */
+.fmi-wt,.mg-wt{display:none!important}
+/* i2: windows fit their content, no blank white bottoms */
+.fmiL-c .fmi-c{display:flex;flex-direction:column}
+.fmiL-c .fmi-v{margin-top:auto}
+.fmiL-c .fmi-w{height:auto!important}
+/* COMING SOON on the i lead card: a quiet label, not a bright badge */
+.zyf-soon.q{background:none;border:0;color:#64748B;padding:0;letter-spacing:.06em}
+/* m1 / i1 tab stage: mock centred and larger */
+@media(min-width:901px){
+ .fmi .fmi-tabs .f7-cv.f9-cv{padding:36px}
+ .fmi-tabs .fmi-an{zoom:1.14}
+ .fmi-tabs .fmi-col.ad .fmi-an{zoom:1.1}
+ .fmi-tabs .f7-stg,.fmi-tabs .f7-sv{height:500px}
+ .fmi-tabs.fmi-n4 .f7-stg,.fmi-tabs.fmi-n4 .f7-sv{height:440px}
+}
+
+/* ---------- c1 / o1: mocks anchored to the card bottom, larger, no floating gap ---------- */
+@media(min-width:901px){
+ .page .fco.mgg-b.mg4 .mg-c{overflow:hidden}
+ .page .fco.mgg-b.mg4 .mg-v,.page .fco.mgg-b.mg4 .c1 .mg-v,.page .fco.mgg-b.mg4 .c4 .mg-v{min-height:0!important;flex:1;display:flex;align-items:flex-end;justify-content:center;padding:28px 0 0!important}
+ .page .fco.mgg-b.mg4 .mg-v .f7-cv.f9-cv{position:relative!important;inset:auto;width:100%;padding:0!important;align-items:flex-end}
+ .page .fco.mgg-b.mg4 .mg-v .f9-fr{width:100%}
+ .page .fco.mgg-b.mg4 .fco-col{width:100%}
+ .page .fco.mgg-b.mg4 .fco-col,.page .fco.mgg-b.mg4 .c1 .fco-col,.page .fco.mgg-b.mg4 .c4 .fco-col{height:auto;padding:0!important;justify-content:flex-end!important;align-items:center}
+ .page .fco.mgg-b.mg4 .fco-cc,.page .fco.mgg-b.mg4 .c1 .fco-cc{width:min(480px,86%);zoom:1;margin:0 auto;align-self:center!important;font-size:13px;border-bottom:0;border-radius:18px 18px 0 0;padding-bottom:22px;box-shadow:0 -10px 40px -24px rgba(15,23,42,.35)}
+ .page .fco.mgg-b.mg4 .fco-cc .mg-chip{top:14px!important;right:16px!important;bottom:auto!important;left:auto!important}
+ .page .fco.mgg-b.mg4 .fco-col.fco-has>.fco-mini{margin:0 0 -12px -40%}
+ /* c0 / o0 and c2 / o2 bottom rows: no tall empty band around short mocks */
+ .page .fco.mgg-a .mg-v{min-height:0!important}
+ .page .fco.mgg-a .c3 .mg-v,.page .fco.mgg-a .c4 .mg-v{height:auto!important;min-height:260px!important;padding:32px 0 8px}
+ .page .fco.mgg-a .c3 .f7-cv.f9-cv,.page .fco.mgg-a .c4 .f7-cv.f9-cv{position:relative!important;inset:auto}
+}
+/* c1 "Customer Success" label never runs into its tag */
+.fco-tm>div{gap:8px;min-width:0}
+.fco-tm>div>b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap!important}
+
+/* ---------- credibility band ---------- */
+section.zs.pf{background:#F6F4FF}
+.zm-pf .zm-hd2{max-width:none}
+.zm-hd2{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:64px;align-items:end}
+.zm-hd2.zm-solo{grid-template-columns:1fr}
+.zm-pf .zm-hd2 h2{margin-bottom:0;max-width:none}
+.zm-pf .zm-hd2 .lds{margin:0 0 6px;max-width:520px}
+/* A: three columns share one top; first column gets room before the divider */
+.zm-row>.pf-st{padding:62px 40px 8px 0}
+.zm-grp{align-self:stretch}
+.zm-pf .zm-row .pf-st b{margin-left:-.04em}
+/* B: Epignosis card left, Mindstone-wide number centred beside it */
+.zm-2b{align-items:center!important}
+.zm-2b .pf-col{display:flex;flex-direction:column;justify-content:center;padding-left:24px}
+.zm-2b .pf-col .pf-st{border:0!important;padding:0!important;display:block!important}
+.zm-pf .zm-2b .pf-col .zm-own b{font-size:clamp(56px,6.4vw,96px);line-height:1}
+.zm-2b .pf-col .zm-own span{display:block;margin-top:10px;font-size:17px;max-width:280px}
+/* C: heading left, 10,000+ right */
+.zm-c2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end}
+.zm-c2 .pf-big{margin-top:0!important;display:block}
+.zm-c2 .pf-hero b{margin-left:-.04em;font-size:clamp(64px,8vw,124px)!important;line-height:1}
+.zm-c2 .pf-hero span{max-width:420px}
+@media(max-width:900px){
+ .zm-hd2,.zm-c2{grid-template-columns:1fr;gap:16px}
+ .zm-row>.pf-st{padding:20px 0 8px}
+ .zm-2b .pf-col{padding:24px 0 0}
+ .zm-c2 .pf-big{margin-top:28px!important}
+}
+
+/* ---------- How it works ---------- */
+.zm-how .how-tx b,.zm-how .how-rail b,.zm-how .how-step-m b,.how-card>.how-tx b{line-height:1.25}
+.zm-how .zm-pl{padding:11px 0;margin:-1px 0 -11px}
+/* A: every card's screen band fits the tallest screen */
+.zm-how.how-a .how-vis{height:236px;display:flex;align-items:center;justify-content:center}
+.zm-how.how-a .how-cards{align-items:stretch}
+/* B: the four screens fill the stage, each under its own step */
+@media(min-width:901px){
+ .zm-how.how-b .how-stage{height:auto!important;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:28px 24px;align-items:center}
+ .zm-how.how-b .how-fw{position:relative;inset:auto;opacity:.55;transform:none;pointer-events:auto;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0!important;transition:opacity .4s,transform .4s}
+ .zm-how.how-b .how-fw.on{opacity:1;transform:translateY(-4px)}
+ .zm-how.how-b .how-fw .hv{transform:none!important;width:100%;max-width:none;box-sizing:border-box}
+ .zm-how.how-b .how-fw>.zm-pl{position:static;transform:none;margin-top:6px;white-space:normal}
+ .zm-how.how-b .how-step-m{display:none}
+}
+/* C: wider left column, heading in 2 lines, column travels with the steps; light slate so it separates from the white Who it's for */
+section.zs.how-c{background:#F5F5F9}
+.dc section.zs.how-c{background:#f3f1ec}
+@media(min-width:901px){
+ .zm-how .how-2c{grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:56px}
+ .zm-how.how-c .how-side h2{font-size:clamp(30px,2.6vw,38px);text-wrap:balance}
+ .zm-how.how-c .how-side{position:sticky;top:120px}
+ .zm-how.how-c .how-tl li{grid-template-columns:40px minmax(0,1fr) 240px}
+ .zm-how.how-c .how-vis .hv{width:240px}
+}
+
+/* Step 1: real face for the partner */
+.zv-pair .xav-img{background:#E5E7EB}
+
+/* ---------- Who it's for ---------- */
+/* layout 1: heading in one column, panel fits its card */
+.ar-wb .ar-2h{display:block}
+.ar-wb .ar-2h h2{max-width:820px;text-wrap:balance}
+.ar-wb .ar-2h .lds{margin-top:16px;max-width:640px}
+@media(min-width:641px){
+ .ar-wb .ar-tabs{align-items:center}
+ .ar-wb .ar-tv{min-height:0!important;display:grid;padding:32px}
+ .ar-wb .ar-pane{position:relative;inset:auto;grid-area:1/1;padding:0}
+}
+.ar-wb .ar-tl button{padding-left:22px}
+.ar-wb .ar-tl button.on{box-shadow:inset 3px 0 0 var(--ui,#4F46E5),0 18px 40px -30px rgba(15,23,42,.4)}
+/* layout 2: own background (white) so it separates from the FAQ; no goal pill, no numbers, no centre line */
+section.zs.ar-wc,.dc section.zs.ar-wc{background:#fff}
+.ar-goal{display:none!important}
+.ar-rows::before{display:none!important}
+@media(min-width:901px){
+ .ar-wc .ar-rows{margin-top:48px;gap:20px}
+ .ar-wc .ar-row{gap:48px}
+ .ar-wc .ar-row .ar-stage{padding:24px;background:radial-gradient(90% 90% at 20% 0%,#EEF0FF 0,transparent 70%),#F7F7FB}
+}
+
+/* ---------- phones ---------- */
+@media(max-width:520px){
+ .f7-sl{flex:0 0 calc(100% - 48px)!important}
+ .f7-ct{display:none!important}
+ .f7{padding-bottom:40px!important}
+ .zyf-soon{font-size:10.5px!important}
+ .fmi-tag{font-size:11px!important}
+ .fmi-ins .rc small{font-size:10.5px}
+ .zb2 .zlogos{grid-template-columns:repeat(2,130px)!important;gap:20px 16px!important}
+ .zb2 .zlogos img{max-width:120px;height:20px;object-fit:contain}
+ .zb2 .zlogos .lg-memrise{height:26px}
+}

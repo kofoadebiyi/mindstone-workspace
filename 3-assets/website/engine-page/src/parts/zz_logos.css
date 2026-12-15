@@ -1,0 +1,9 @@
+.zv-t.cl i,.zv-t.gp i,.zv-t.co i,.zv-t.rb i{background:#fff!important;box-shadow:inset 0 0 0 1px #E5E7EB}
+.zv-t.cl i svg,.zv-t.gp i svg,.zv-t.co i svg,.zv-t.rb i svg{width:20px!important;height:20px!important;stroke:none!important;stroke-width:0!important}
+.zv-t.gp i svg{fill:#111827!important}
+.zv-t.rb i svg path:first-child{fill:#8B5CF6!important}.zv-t.rb i svg path:last-child{fill:#6366F1!important}
+.ar-ti{color:#111827;background:#fff!important;box-shadow:inset 0 0 0 1px #E5E7EB}
+.ar-ti svg{stroke:none!important}
+.ar-ti.gp svg,.ar-ti svg[data-gp]{fill:#111827}
+.fmi-cl-ic svg{width:14px;height:14px;display:inline-block;vertical-align:-2px;stroke:none}
+.fmi-cl-ic{color:inherit}

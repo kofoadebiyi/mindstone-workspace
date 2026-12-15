@@ -1,0 +1,105 @@
+/* ===== How it works (agent: how) ===== */
+.how .how-hd h2{max-width:860px}
+.how .how-hd.ctr h2,.how .how-hd.ctr .lds{margin-left:auto;margin-right:auto}
+.how .how-hd.ctr{text-align:center}
+
+/* --- shared step visuals: white UI moments, few words --- */
+.hv{background:#fff;color:#111827;border-radius:14px;padding:14px;font-size:13px;width:100%;max-width:260px;box-shadow:0 24px 48px -24px rgba(0,0,0,.45),0 0 0 1px rgba(17,24,39,.06);text-align:left}
+.hv .xav{width:28px;height:28px;font-size:10px;border-radius:8px;flex:none;display:grid;place-items:center;color:#fff;font-weight:600}
+.hv-acc>div{display:flex;align-items:center;gap:10px;padding:7px 0}
+.hv-acc>div+div{border-top:1px solid #F1F2F5}
+.hv-acc b{flex:1;font-weight:600;font-size:13.5px}
+.hv-tg{width:32px;height:18px;border-radius:9px;background:#E5E7EB;position:relative;flex:none;transition:background .3s}
+.hv-tg b{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .3s}
+.hv-tg.on{background:#16A34A}.hv-tg.on b{transform:translateX(14px)}
+.hv-con{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 14px}
+.hv-tools{display:flex;gap:10px;justify-content:center}
+.hv-tool{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;font-weight:600;color:#374151}
+.hv-tool i{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-style:normal;font-size:19px;color:#fff;position:relative}
+.hv-tool i::after{content:"";position:absolute;right:-3px;bottom:-3px;width:12px;height:12px;border-radius:50%;background:#16A34A;border:2px solid #fff}
+.hv-tool.cl i{background:#D97757}.hv-tool.gp i{background:#111827}.hv-tool.co i{background:linear-gradient(135deg,#2563EB,#7C3AED 55%,#DB2777)}
+.hv-ok{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#15803D;background:#F0FDF4;border:1px solid #BBF7D0;border-radius:999px;padding:4px 10px}
+.hv-ok svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hv-ch{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;padding:16px}
+.hv-ch .xav{width:40px;height:40px;font-size:13px;border-radius:12px}
+.hv-ch b{display:block;font-size:14px}.hv-ch span{display:block;font-size:12px;color:#6B7280}
+.hv-goal{grid-column:1/-1;margin-top:10px;justify-self:start;font-style:normal;font-weight:600;font-size:12.5px;color:#4338CA;background:#EEF2FF;border-radius:999px;padding:5px 11px}
+.hv-nx{padding:14px}
+.hv-num{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.hv-num s{color:#9CA3AF;font-size:16px}
+.hv-num svg{width:20px;height:10px;fill:none;stroke:#9CA3AF;stroke-width:1.6;align-self:center}
+.hv-num b{font-size:26px;letter-spacing:-.02em;color:#15803D}
+.hv-num span{font-size:12px;color:#6B7280}
+.hv-act{margin-top:12px;border-left:3px solid #6366F1;background:#F5F6FF;border-radius:0 8px 8px 0;padding:8px 10px}
+.hv-act small{display:block;font-size:11px;font-weight:600;color:#4F46E5;margin-bottom:2px}
+.hv-act b{font-size:13px;font-weight:600;line-height:1.35}
+
+/* --- A: four cards --- */
+.how-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:52px}
+.how-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.how-a .how-vis{height:236px;display:grid;place-items:center;padding:20px;background:radial-gradient(90% 90% at 50% 0%,rgba(129,140,248,.22),transparent 70%)}
+.how-card .how-tx{padding:20px 22px 24px;border-top:1px solid rgba(255,255,255,.08)}
+.how-card>.how-tx small{font:600 12px ui-monospace,Menlo,monospace;color:#A5B4FC}
+.how-card>.how-tx b{display:block;font-size:19px;color:#fff;margin:8px 0 6px;letter-spacing:-.01em}
+.how-card>.how-tx p{margin:0;color:#A3ACC2;font-size:15px;line-height:1.5}
+
+/* --- B: stepper + stage --- */
+.how-tabs{margin-top:52px}
+.how-rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.how-rail button{all:unset;cursor:pointer;display:block;position:relative;padding-bottom:18px}
+.how-dot{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.25);color:#A3ACC2;transition:all .3s}
+.how-rail b{display:block;font-size:18px;color:#6B7699;margin:14px 0 6px;transition:color .3s}
+.how-rail p{margin:0;font-size:14.5px;line-height:1.5;color:#6B7699;transition:color .3s}
+.how-pg{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+.how-pg em{display:block;height:100%;width:0;background:#A5B4FC}
+.how-rail .on em{width:100%;transition:width 5s linear}.how-rail .on.hold em{transition:none}.how-rail .done em{width:100%}
+.how-rail .on .how-dot,.how-rail .done .how-dot{background:#fff;color:#111827;border-color:#fff}
+.how-rail .on b{color:#fff}.how-rail .on p{color:#A3ACC2}
+.how-stage{position:relative;height:340px;margin-top:28px;border-radius:24px;background:radial-gradient(70% 80% at 50% 30%,rgba(129,140,248,.25),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.08);overflow:hidden}
+.how-fw{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.how-fw.on{opacity:1;transform:none;pointer-events:auto}
+.how-fw .hv{transform:scale(1.3)}
+.how-step-m{display:none}
+.how-b .hw-cta{margin-top:36px}
+
+/* --- C: sticky header + timeline --- */
+.how-2c{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:start}
+.how-side{position:sticky;top:96px}
+.how-tl{list-style:none;margin:0;padding:0;position:relative}
+.how-tl::before{content:"";position:absolute;left:19px;top:20px;bottom:20px;width:2px;background:var(--line,#E5E7EB)}
+.how-tl li{display:grid;grid-template-columns:40px minmax(0,1fr) 250px;gap:20px;align-items:center;padding:22px 0;position:relative}
+.how-tl li+li{border-top:1px solid var(--line,#E5E7EB)}
+.how-n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--ui);color:#fff;font-weight:600;font-size:16px;position:relative;z-index:1;box-shadow:0 0 0 6px var(--bg,#fff)}
+.dc .how-n{box-shadow:0 0 0 6px #faf9f6}
+.how-c .how-tx b{display:block;font-size:19px;color:var(--ink);letter-spacing:-.01em}
+.how-c .how-tx p{margin:6px 0 0;color:var(--body);font-size:15px;line-height:1.5}
+.how-c .how-vis{display:flex;justify-content:flex-end}.how-c .how-vis .hv{width:250px}
+.how-c .hv{box-shadow:0 16px 36px -22px rgba(17,24,39,.35),0 0 0 1px rgba(17,24,39,.08)}
+
+@media (max-width:1100px){
+ .how-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .how-tl li{grid-template-columns:40px minmax(0,1fr);align-items:start}.how-c .how-vis{grid-column:2;justify-content:flex-start}
+}
+@media (max-width:900px){
+ .how-cards{grid-template-columns:1fr;gap:14px;margin-top:36px}
+ .how-a .how-vis{height:auto;padding:24px 20px}.how-c .how-vis .hv{width:100%;max-width:300px}
+ .how-a .how-card{display:grid;grid-template-columns:1fr}
+ .how-rail{display:none}
+ .how-tabs{margin-top:36px}
+ .how-stage{height:auto;background:none;border:0;border-radius:0;overflow:visible;display:grid;gap:14px}
+ .how-fw{position:static;opacity:1;transform:none;pointer-events:auto;display:block;padding:20px;border-radius:20px;background:radial-gradient(90% 90% at 50% 0%,rgba(129,140,248,.2),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.1)}
+ .how-fw .hv{transform:none;margin:16px auto 0}
+ .how-step-m{display:block;text-align:left}
+ .how-step-m b{display:block;font-size:18px;color:#fff;margin:10px 0 4px}
+ .how-step-m p{margin:0;color:#A3ACC2;font-size:15px;line-height:1.5}
+ .how-step-m .how-dot{background:#fff;color:#111827;border-color:#fff}
+ .how-b .ctr{text-align:left}
+ .how-2c{grid-template-columns:1fr;gap:36px}
+ .how-side{position:static}
+ .how-c .hw-cta{margin-top:28px}
+ .how-tl li{gap:14px;padding:20px 0;align-items:start}
+ .how-tl li .how-n{grid-row:1/3}
+ .how-tl::before{top:36px}
+ .how-b .how-hd.ctr{text-align:left}.how-b .how-hd.ctr h2,.how-b .how-hd.ctr .lds{margin-left:0}
+ .how-c .how-vis{margin-top:4px}
+}

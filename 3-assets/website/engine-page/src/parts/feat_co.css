@@ -1,0 +1,79 @@
+/* ===== feat_co: Chief AI Officer + Owner feature grids ===== */
+/* shared screen parts */
+.fco-s .xav{display:grid;place-items:center;line-height:1;flex:none;color:#fff!important;font-weight:700;border-radius:50%}
+.fco-s .mg-t h3{text-wrap:balance}
+.fco-tr{display:block;width:100%!important;height:44px!important;max-width:none!important;margin:4px 0 8px}
+.mg-win .fco-big{max-width:420px}
+.fco-tm{display:grid;grid-template-columns:1fr;gap:6px;margin-top:12px}
+.fco-tm>div{display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid #EEF2F7;background:#F8FAFC;border-radius:10px;padding:8px 11px}.fco-tm .x-tag{min-width:62px;text-align:center}
+.fco-tm b{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mg-win .fco-tm{grid-template-columns:repeat(3,minmax(0,1fr));max-width:640px}
+.fco-ld{margin-top:10px}
+.fco-ld .r{display:flex;align-items:center;gap:10px;padding:9px 8px;border-radius:10px}
+.fco-ld .r.on{background:#F5F3FF}
+.fco-ld .xav{width:30px;height:30px;font-size:10px}
+.fco-ld b{display:block;font-size:13px;font-weight:600}.fco-ld span{font-size:11.5px;color:#64748B}
+.fco-ld em{margin-left:auto;font:600 10.5px Figtree,sans-serif;font-style:normal;border-radius:99px;padding:3px 9px;white-space:nowrap}
+.fco-ld em.ok{color:#15803D;background:#DCFCE7}.fco-ld em.st{color:#B45309;background:#FEF3C7}
+.fco-sig{margin-top:10px;border:1px solid #FDE68A;background:#FFFBEB;border-radius:12px;padding:12px 13px}
+.fco-sig b{display:block;font-size:14px;line-height:1.35;margin-top:7px}
+.fco-s .x-tl .on:last-child i{background:#22C55E}
+.fco-sk{display:flex;align-items:center;gap:12px;margin-top:10px;border:1px solid #DDD6FE;background:#F5F3FF;border-radius:12px;padding:12px}
+.fco-sk .ic{width:34px;height:34px;border-radius:9px;background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 1px 2px rgba(15,23,42,.08)}
+.fco-sk b{display:block;font-size:14px}.fco-sk span{font-size:11.5px;color:#64748B}
+.fco-path{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px}.fco-path small{width:100%;font-size:11px;color:#64748B}
+.fco-path span{font:600 12px Figtree,sans-serif;background:#fff;border:1px solid #E2E8F0;border-radius:99px;padding:5px 10px;white-space:nowrap}
+.fco-path i{font-style:normal;color:#A78BFA;font-weight:700}
+.fco-big{margin-top:10px}.fco-big small{display:block;font-size:11px;color:#64748B}
+.fco-big b{display:block;font-size:34px;letter-spacing:-.02em;line-height:1.1;margin:2px 0 6px;color:#0F172A}
+.fco-big span{font-size:12.5px;color:#15803D;font-weight:600}
+.fco-nd{margin-top:6px}.fco-nd .r{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #F1F5F9}
+.fco-nd .r:last-child{border-bottom:0}.fco-nd b{font-size:13px;font-weight:600}.fco-nd .x-tag{min-width:70px;text-align:center}
+.fco-ch .p{display:flex;align-items:center;gap:10px;margin-top:10px}.fco-ch .xav{width:32px;height:32px;font-size:10.5px}
+.fco-ch .p b{display:block;font-size:13px}.fco-ch .p span{font-size:12px;color:#B45309}
+.fco-br{margin-top:12px;background:#F5F3FF;border-radius:12px;padding:11px 12px}
+.fco-br small{display:flex;align-items:center;gap:6px;font-size:10.5px;color:#6D28D9;font-weight:600}
+.fco-br b{display:block;font-size:13px;margin:5px 0 10px;line-height:1.4}
+.fco-pl{margin-top:6px}.fco-pl .r{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid #F1F5F9}
+.fco-pl .r>i{width:18px;height:18px;border-radius:5px;border:1.5px solid #CBD5E1;flex:none;font-style:normal;font-size:11px;display:flex;align-items:center;justify-content:center;color:#fff}
+.fco-pl .r>i.on{background:#6366F1;border-color:#6366F1}.fco-pl b{font-size:13px;font-weight:600}
+.fco-s .x-act{margin-top:14px}
+/* A: product cards */
+.fco.mgg-a .mg-v{min-height:380px}
+.fco-k.f9-k{width:min(100%,360px);padding:18px}
+/* B: floating card, chips pinned to the card */
+.fco-col{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.fco-cc{position:relative;width:min(380px,86%);background:#fff;border:1px solid #E8EDF5;border-radius:18px;padding:18px 20px;box-shadow:0 24px 48px -24px rgba(15,23,42,.35);color:#0F172A;text-align:left;font-size:12px}
+.fco-cc .mg-chip{z-index:3}
+.fco-cc .fco-k1{left:-22px;top:-18px}
+.fco-cc .fco-k2{right:-22px;bottom:-18px}
+.fco-cc .fco-k1:last-child{left:auto;top:auto;right:-22px;bottom:-18px}
+.fco.mgg-b .mg-v{min-height:380px}
+.fco.mgg-b.mg4 .c1 .mg-v{min-height:440px}
+.fco.mgg-b.mg4 .c2 .mg-v,.fco.mgg-b.mg4 .c3 .mg-v{min-height:340px}
+.fco.mgg-b.mg4 .c4 .mg-v{min-height:340px}
+.fco.mgg-b .c1 .fco-cc{width:min(400px,80%);zoom:1.2}
+/* C: cropped app windows, content kept inside the visible area */
+.fco.mgg-c.mg4 .c2 .mg-v,.fco.mgg-c.mg4 .c3 .mg-v,.fco.mgg-c.mg4 .c4 .mg-v{flex:none;height:300px;min-height:0}
+.fco.mgg-c.mg4 .c2 .mg-t,.fco.mgg-c.mg4 .c3 .mg-t,.fco.mgg-c.mg4 .c4 .mg-t{flex:1}
+.fco.mgg-c.mg4 .c1 .mg-v{min-height:280px}
+.fco.mgg-c .c2 .mg-win,.fco.mgg-c .c3 .mg-win,.fco.mgg-c .c4 .mg-win{width:112%}
+.fco.mgg-c .c2 .mg-main,.fco.mgg-c .c3 .mg-main,.fco.mgg-c .c4 .mg-main{padding-right:calc(11% + 18px)}
+/* mobile carousel */
+.fco-s .f7-mob .fco-col{min-height:300px;padding:28px 0}
+.fco-s .f7-mob .fco-cc{width:90%;zoom:1;padding:16px}
+.fco-s .f7-mob .fco-tm .x-tag{min-width:0}.fco-s .f7-mob .fco-tm>div{padding:7px 9px}
+.fco-s .f7-mob .fco-cc .mg-chip{font-size:11px;padding:6px 10px}
+.fco-s .f7-mob .fco-cc .fco-k1{left:-6px;top:-16px}.fco-s .f7-mob .fco-cc .fco-k2,.fco-s .f7-mob .fco-cc .fco-k1:last-child{right:-6px;bottom:-16px;left:auto;top:auto}
+.fco-s .f7-mob .mg-win .fco-tm{grid-template-columns:1fr}
+.fco-s .f7-mob .fco-big b{font-size:28px}
+
+.mg-win .fco-tm b{white-space:normal;line-height:1.25}
+/* B tall card: a second, smaller floating card makes the collage */
+.fco-col.fco-has{flex-direction:column;gap:26px}
+.fco-mini{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #E8EDF5;border-radius:14px;padding:10px 14px;box-shadow:0 18px 36px -20px rgba(15,23,42,.35);font-size:12px;text-align:left;align-self:flex-start;margin-left:6%;animation:f9fl 7s ease-in-out infinite}
+.fco-mini b{display:block;font-size:12.5px}.fco-mini span{color:#64748B;font-size:11.5px}
+.fco-mini .stk{display:flex}.fco-mini .stk .xav{width:26px;height:26px;font-size:9px;margin-left:-7px;border:2px solid #fff}.fco-mini .stk .xav:first-child{margin-left:0}
+.fco-mini .f9-mk{color:#7C3AED}
+.fco-has .fco-cc{align-self:flex-end;margin-right:6%}
+.fco-s .f7-mob .fco-mini{display:none}.fco-s .f7-mob .fco-has .fco-cc{align-self:center;margin-right:0}

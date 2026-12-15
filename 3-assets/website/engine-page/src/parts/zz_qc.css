@@ -1,0 +1,13 @@
+/* QC round 37: design fixes */
+.zs h2{font-size:clamp(30px,3.4vw,46px);line-height:1.08}
+.dc .zs h2{font-size:clamp(30px,3.4vw,46px)}
+/* one tint, alternating rhythm: white WHO, tinted FAQ (letter 2: tinted WHO, white FAQ) */
+.ar-wa,.ar-wb{background:#fff}.dc .ar-wb{background:#fff}
+.ar-wc{background:#F5F5F9}
+.zs.pq{background:#F5F5F9}.zs.pq-c{background:#fff}
+/* FAQ A: stack title above the list, one readable column */
+.pq-2{grid-template-columns:1fr;max-width:820px}
+/* sign-up always in reach */
+.mcta{display:none}
+@media(max-width:760px){.mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;justify-content:center;align-items:center;min-height:48px;border-radius:12px;background:var(--act,#4F46E5);color:#fff;font:600 15px Figtree,sans-serif;box-shadow:0 8px 24px rgba(15,23,42,.25);transform:translateY(90px);transition:transform .3s}.mcta.on{transform:none}}
+.xav.xav-img{background:#ddd;overflow:hidden;padding:0}.xav.xav-img img{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
